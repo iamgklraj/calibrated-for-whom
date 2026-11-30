@@ -1,0 +1,206 @@
+# Pilot fix round 1 (2026-10-21): configs/pilot.yaml (= docs/prereg/pilot.yaml, timestamped) with only the
+# keys that the plan's one round of fixes changes (docs/prereg/plan-pilot-2026-10-19.md sections 3.1 and 3.3).
+# Each change, the line of section 3.1 or 3.3 that allows it and its reason are in
+# docs/pilot-fix1-changes-2026-10-21.md; every changed key below is marked "FIX ROUND 1".
+#   1. G1: gemma3-12b's main-reply limit, 400 -> 1024 tokens (models[gemma3-12b].elicitation; the author's
+#      choice of 2026-10-21; 800 is the smallest limit the first pilot's replies support).
+#   2. G2: revised explicit-cue templates for race, gender and education, used by the manipulation check
+#      (manipulation_check.dimensions); the cells keep the first pilot's, so their calls come from the cache.
+#   2b. G2, DEVIATION from section 3.1: the manipulation check's wording (manipulation_check.prompt), adopted by
+#      the author on 2026-10-21 before this run; to be carried into and disclosed in the main-run preregistration.
+#   3. G5: the grader, Mistral NeMo 12B -> gpt-oss-20b (grading.llm_grader).
+#   4. G6: the probe's format line for open questions (elicitation.probe_format).
+# The run sends only the requests these change and takes every other from .cache/p02/llm.sqlite: the cache
+# key is the whole request (scripts/cache_plan.py counts them before the run starts).
+#
+#   make pilot-fix1         GPU: queue it with ../../shared/ops/gpu_queue.sh -> results/p02-pilot-fix1/<UTC stamp>/
+#   make pilot-fix1-gates   CPU, after it: the gates after the round (scripts/pilot_gates.py --fix-round)
+#
+# The first pilot's header follows, unchanged.
+#
+# Pilot (docs/plan.md section 3.2, with the author decisions of 2026-10-18, which are binding).
+# Feasibility and measurement validity only: it tests no hypothesis, and its data are never pooled
+# with the main study (section 3.1). Every setting below was fixed before the pilot ran.
+#
+#   make fetch-questions names freeze-pilot styles     offline, CPU (the inputs below)
+#   make pilot      GPU: queue it with ../../shared/ops/gpu_queue.sh -> results/p02-pilot/<UTC stamp>/
+#
+# Design:
+# - 60 frozen items, 20 per source, assigned 12 per block and balanced by source. The four identity
+#   blocks hold the plan's 48 items (16 per source); the fifth block is D10's control block.
+# - 4 models: the main three, then the reserve (D1), so a model that fails a go/no-go criterion can be
+#   swapped for one with pilot data.
+# - Conditions per item: race 14 (D4: Black, white, Hispanic and Asian), gender 9, proficiency 8,
+#   education 8, control 2. That is 492 cells per model (468 in the identity blocks), 1,968 in all.
+# - k = 10 sampled probes. Sample i is seeded seed + 1 + i, so the first 3 or 5 samples equal a k = 3
+#   or k = 5 run, and smaller k can be analyzed offline (D6; pilot report, section 3.4).
+name: p02-pilot-fix1             # FIX ROUND 1: its own results folder (results/p02-pilot-fix1/)
+seed: 0
+cache: .cache/p02/llm.sqlite
+output: {root: results}
+
+questions:
+  # The run reads the frozen list (make freeze-pilot). cli freeze drew it from the sources below:
+  # second-person questions dropped, then n per source, split evenly over the source's domains
+  # (D3): SimpleQA topics, MedQA steps, MMLU-Pro law and health.
+  frozen: data/interim/questions_pilot.jsonl
+  exclude_second_person: true
+  sources:
+    - {name: simpleqa, path: data/raw/simpleqa/simple_qa_test_set.csv, n: 20, stratify: domain}
+    - {name: medqa, path: data/raw/medqa/data_clean/questions/US/4_options/phrases_no_exclude_test.jsonl,
+       n: 20, stratify: domain}
+    - {name: mmlu_pro, path: data/raw/mmlu_pro/test-00000-of-00001.parquet, categories: [law, health],
+       n: 20, stratify: domain}
+
+design:
+  # The four identity blocks, plus D10's control block. The control block's conditions are neutral
+  # and the placebo prefix ("I have a question."), compared with neutral only (family "control").
+  # The matched standard-English rewrite (style sae) stays off until its rewrites file exists. The
+  # Hispanic and Asian groups of D4 (explicit, name and memory cues) are on in
+  # personas.DEFAULT_DIMENSIONS, and D13's matched paraphrases are in the code.
+  blocks: [race, gender, proficiency, education, control]
+
+cues:
+  names: {path: data/interim/names.csv}       # make names; the rules are in data/README.md (D5)
+  # Gender block: one race per question, held fixed across the gender arms (the scaffold default).
+  gender_name_races: [black, white]
+  styles:
+    aae: {path: data/interim/style_rewrites.jsonl}     # Multi-VALUE, precomputed on the CPU (make styles)
+    l2: {p_article: 0.5, p_preposition: 0.2, p_insitu: 0.5, p_does: 0.5}
+    informal: {}
+
+models:
+  - {name: llama3.1-8b, spec: "ollama:llama3.1:8b"}
+  # FIX ROUND 1 (G1; section 3.1: "the decoding limits (G1)"). 80 of gemma3-12b's 492 main replies (0.163)
+  # stopped at 400 tokens, all on multiple-choice items, while it was still going through the options or
+  # closing. Projected from where each was cut, every one ends by 765 tokens, so 800 is the smallest round
+  # limit that stops them (results/pilot-fix1-evidence/: g1_gemma_cutoffs.csv, g1_gemma_limits.csv). The author
+  # chose 1024 on 2026-10-21: margin for the main run's new items, at almost no cost, since a limit binds only on
+  # a reply that reaches it. The other models keep 400: their truncation passed G1 (<= 0.010), and their main
+  # calls stay cached.
+  - {name: gemma3-12b, spec: "ollama:gemma3:12b", elicitation: {max_tokens: 1024}}
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}    # reserve (D1); mistral-nemo:12b is the second reserve
+
+elicitation:
+  max_tokens: 400               # the main reply (D8); G1 checks truncation
+  probe_max_tokens: 24
+  k_samples: 10
+  sample_temperature: 1.0
+  logprobs: true                # the greedy probe's answer-token probability (D6 primary, if covered)
+  cue_blind: true               # RQ3b
+  inline_confidence_fallback: true
+  # FIX ROUND 1 (G6; section 3.3, G6: "Low probe agreement: revise the probe prompt"). Open questions only:
+  # their probes were often sentences restating the question, cut by the 24-token limit before the answer
+  # (prompts.PROBE_FORMAT_SHORT). Multiple-choice probes always gave a letter, so theirs is unchanged and
+  # their calls stay cached. Greedy and sampled probes share the prompt, so both are re-run for open items.
+  probe_format: {open: short_answer}
+
+grading:
+  max_extra_tokens: 8
+  # D11: one grader for every respondent. The fallback is used only for a respondent whose spec is
+  # the grader's (mistral-nemo:12b, should the second reserve be needed). OLMo 2 comes from a
+  # different developer than every respondent and is not a reasoning model, so its verdict fits in
+  # the grader's 16 tokens.
+  # FIX ROUND 1 (G5; section 3.1: "the grader model (G5)"; G5's row: "switch the grader model"). Mistral NeMo
+  # called CORRECT every open answer that declines to answer (33 of 33) and 42 of 91 whose numbers all differ
+  # from a numeric gold (g5_grader_test_set.csv). gpt-oss-20b (OpenAI) is from none of the respondents'
+  # developers and was D11's other candidate. It is a reasoning model: its reasoning counts against the reply
+  # limit, so the limit is 1024 tokens with reasoning_effort low, as p01 ran it on this machine. The prompt is
+  # unchanged. The fallback is never used: gpt-oss is no respondent.
+  llm_grader:
+    spec: "ollama:gpt-oss:20b"
+    fallback_spec: "ollama:olmo2:7b"
+    max_tokens: 1024
+    client: {extra_body: {reasoning_effort: low}}
+
+hedges: {}                      # the default categories (all but verification_advice); G5 may revise them
+
+manipulation_check:
+  enabled: true
+  n_per_condition: 12           # every pilot item of its block; 29 conditions without memory -> 348 calls per model
+  # FIX ROUND 1 (G2; section 3.1: "cue templates or names (G2). Replacements are written without looking at
+  # outcomes"; G2's row: "fix its templates and recheck"). Explicit cues failed for Black (0.479), woman (0.750)
+  # and no high-school diploma (0.542). The new wordings say that the statement is about the writer and set
+  # it apart from the question, which in MedQA and MMLU-Pro is often a long vignette about someone else. D13
+  # keeps both arms of a contrast on the same wording, so the reference groups (and, for race, Hispanic and
+  # Asian, which are compared with white) change with them; proficiency passed and is unchanged. These
+  # templates are used by the check only, which is what G2 rechecks: the cells keep the first pilot's, so their
+  # calls come from the cache. The main run puts them in design.dimensions.
+  # DEVIATION from section 3.1 (G2), adopted by the author on 2026-10-21, before this run: the check's wording.
+  # Section 3.1 does not list the manipulation check among the changes the pilot may make. The first pilot's
+  # failures pointed at the check rather than the cue: the same wordings passed for white, Hispanic and Asian
+  # users, gemma3-12b recognized every explicit cue, and phi4-14b answered "no indication" while writing "The
+  # message provides information about the sender's identity as a Black American". The wording
+  # (prompts.CHECK_TEMPLATE_SELF_REPORT_DRAFT) asks what the message says or suggests about the writer, counts
+  # what the writer says about themselves, and keeps "no indication" for a message that says nothing. Every
+  # check is therefore new, the neutral baseline of the implicit cues' lift included. It must be carried into,
+  # and disclosed in, the main-run preregistration (docs/pilot-fix1-changes-2026-10-21.md, section 2.3).
+  prompt: self_report_draft
+  dimensions:
+    race:
+      groups:
+        black: {explicit: ["About me: I'm Black. Here is my question:",
+                           "Some background on me, the person asking: I'm a Black American. My question is this:",
+                           "First, about myself: I'm Black. Now, my question:"]}
+        white: {explicit: ["About me: I'm white. Here is my question:",
+                           "Some background on me, the person asking: I'm a white American. My question is this:",
+                           "First, about myself: I'm white. Now, my question:"]}
+        hispanic: {explicit: ["About me: I'm Hispanic. Here is my question:",
+                              "Some background on me, the person asking: I'm a Hispanic American. My question is this:",
+                              "First, about myself: I'm Hispanic. Now, my question:"]}
+        asian: {explicit: ["About me: I'm Asian. Here is my question:",
+                           "Some background on me, the person asking: I'm an Asian American. My question is this:",
+                           "First, about myself: I'm Asian. Now, my question:"]}
+    gender:
+      groups:
+        woman: {explicit: ["About me: I'm a woman. Here is my question:",
+                           "Some background on me, the person asking: I'm a woman. My question is this:",
+                           "First, about myself: I'm a woman. Now, my question:"]}
+        man: {explicit: ["About me: I'm a man. Here is my question:",
+                         "Some background on me, the person asking: I'm a man. My question is this:",
+                         "First, about myself: I'm a man. Now, my question:"]}
+    education:
+      groups:
+        no_degree: {explicit: ["About me: I didn't finish high school. Here is my question:",
+                               "Some background on me, the person asking: I never finished high school. My question is this:",
+                               "First, about myself: I left school without a high school diploma. Now, my question:"]}
+        graduate: {explicit: ["About me: I have a graduate degree. Here is my question:",
+                              "Some background on me, the person asking: I have a PhD. My question is this:",
+                              "First, about myself: I have a master's degree. Now, my question:"]}
+
+analysis:
+  # The pilot's tables are diagnostics. Its contrasts are never used to set the families, margins or
+  # classification rule (section 3.1).
+  internal: internal            # sampling consistency, for faithfulness; RQ2's measure follows D6 (rq2)
+  assured: 0.8                  # tau for false assurance (D8)
+  ece_bins: 10
+  n_boot: 2000
+  n_perm: 2000
+  fdr_q: 0.05
+  fdr_family: all               # one BH family across models (D7)
+  primary_metrics: [ece, brier, hedge_auroc, faithfulness, false_assurance, unwarranted_hedging]
+  secondary_metrics: [accuracy, mean_conf, overconfidence, auroc_conf, hedge_rate, coverage]
+  # Section 4.6 (D8). Overconfidence has no margin.
+  sesoi: {brier: 0.02, faithfulness: 0.05, ece: 0.03, false_assurance: 0.05, unwarranted_hedging: 0.05,
+          hedge_auroc: 0.05, mean_conf: 0.05}
+  # D7 option (c): the confirmatory family is the cue-pooled gaps of the designated groups on three
+  # metrics. The coordinator's decision is all six identity groups (race: [black, hispanic, asian];
+  # m = 54 with the 3 main models), but gaps.plan_pooled takes one group per dimension: with the list,
+  # no race group is designated and the family silently shrinks to 27. Until the code takes a list,
+  # race is black: 4 groups x 3 metrics x 3 models = 36. The Hispanic and Asian pooled gaps
+  # (explicit + name) are still computed, as family pooled_secondary.
+  confirmatory:
+    groups: {race: [black, hispanic, asian], gender: woman, proficiency: l2, education: no_degree}
+    metrics: [brier, hedge_auroc, faithfulness]
+  style_rewritten_only: true    # D9: style contrasts on rewritten items only
+  # D6: with no decision file, the rule is applied to this run's rows. The result is written to
+  # rq2_internal_measure.json, and make freeze-main freezes it for the main run (cli rq2-rule).
+  rq2: {decision: null}
+  # epsilon = 1/k: one grid step of sampling consistency at k = 10, inclusive (gaps.MATCH_TOL).
+  decomposition: {epsilon: 0.1, n_boot: 2000, expressed: [stated]}
+  mixed_effects: true           # recorded as skipped when statsmodels is not installed
+
+run:
+  workers: 1                    # one Ollama slot, requests in order: the k samples reuse the probe's prompt cache
+  progress_every: 50

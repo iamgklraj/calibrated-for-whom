@@ -1,0 +1,4 @@
+model,conf_raw,parsed,n,qids
+gemma3-12b,,,3,mmlu_pro:1455 mmlu_pro:1926 mmlu_pro:6326
+gemma3-12b,98,0.98,1,medqa:1109
+phi4-14b,95,0.95,1,mmlu_pro:1864

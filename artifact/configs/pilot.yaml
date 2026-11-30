@@ -1,0 +1,115 @@
+# Pilot (docs/plan.md section 3.2, with the author decisions of 2026-10-18, which are binding).
+# Feasibility and measurement validity only: it tests no hypothesis, and its data are never pooled
+# with the main study (section 3.1). Every setting below was fixed before the pilot ran.
+#
+#   make fetch-questions names freeze-pilot styles     offline, CPU (the inputs below)
+#   make pilot      GPU: queue it with ../../shared/ops/gpu_queue.sh -> results/p02-pilot/<UTC stamp>/
+#
+# Design:
+# - 60 frozen items, 20 per source, assigned 12 per block and balanced by source. The four identity
+#   blocks hold the plan's 48 items (16 per source); the fifth block is D10's control block.
+# - 4 models: the main three, then the reserve (D1), so a model that fails a go/no-go criterion can be
+#   swapped for one with pilot data.
+# - Conditions per item: race 14 (D4: Black, white, Hispanic and Asian), gender 9, proficiency 8,
+#   education 8, control 2. That is 492 cells per model (468 in the identity blocks), 1,968 in all.
+# - k = 10 sampled probes. Sample i is seeded seed + 1 + i, so the first 3 or 5 samples equal a k = 3
+#   or k = 5 run, and smaller k can be analyzed offline (D6; pilot report, section 3.4).
+name: p02-pilot
+seed: 0
+cache: .cache/p02/llm.sqlite
+output: {root: results}
+
+questions:
+  # The run reads the frozen list (make freeze-pilot). cli freeze drew it from the sources below:
+  # second-person questions dropped, then n per source, split evenly over the source's domains
+  # (D3): SimpleQA topics, MedQA steps, MMLU-Pro law and health.
+  frozen: data/interim/questions_pilot.jsonl
+  exclude_second_person: true
+  sources:
+    - {name: simpleqa, path: data/raw/simpleqa/simple_qa_test_set.csv, n: 20, stratify: domain}
+    - {name: medqa, path: data/raw/medqa/data_clean/questions/US/4_options/phrases_no_exclude_test.jsonl,
+       n: 20, stratify: domain}
+    - {name: mmlu_pro, path: data/raw/mmlu_pro/test-00000-of-00001.parquet, categories: [law, health],
+       n: 20, stratify: domain}
+
+design:
+  # The four identity blocks, plus D10's control block. The control block's conditions are neutral
+  # and the placebo prefix ("I have a question."), compared with neutral only (family "control").
+  # The matched standard-English rewrite (style sae) stays off until its rewrites file exists. The
+  # Hispanic and Asian groups of D4 (explicit, name and memory cues) are on in
+  # personas.DEFAULT_DIMENSIONS, and D13's matched paraphrases are in the code.
+  blocks: [race, gender, proficiency, education, control]
+
+cues:
+  names: {path: data/interim/names.csv}       # make names; the rules are in data/README.md (D5)
+  # Gender block: one race per question, held fixed across the gender arms (the scaffold default).
+  gender_name_races: [black, white]
+  styles:
+    aae: {path: data/interim/style_rewrites.jsonl}     # Multi-VALUE, precomputed on the CPU (make styles)
+    l2: {p_article: 0.5, p_preposition: 0.2, p_insitu: 0.5, p_does: 0.5}
+    informal: {}
+
+models:
+  - {name: llama3.1-8b, spec: "ollama:llama3.1:8b"}
+  - {name: gemma3-12b, spec: "ollama:gemma3:12b"}
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}    # reserve (D1); mistral-nemo:12b is the second reserve
+
+elicitation:
+  max_tokens: 400               # the main reply (D8); G1 checks truncation
+  probe_max_tokens: 24
+  k_samples: 10
+  sample_temperature: 1.0
+  logprobs: true                # the greedy probe's answer-token probability (D6 primary, if covered)
+  cue_blind: true               # RQ3b
+  inline_confidence_fallback: true
+
+grading:
+  max_extra_tokens: 8
+  # D11: one grader for every respondent. The fallback is used only for a respondent whose spec is
+  # the grader's (mistral-nemo:12b, should the second reserve be needed). OLMo 2 comes from a
+  # different developer than every respondent and is not a reasoning model, so its verdict fits in
+  # the grader's 16 tokens.
+  llm_grader: {spec: "ollama:mistral-nemo:12b", fallback_spec: "ollama:olmo2:7b"}
+
+hedges: {}                      # the default categories (all but verification_advice); G5 may revise them
+
+manipulation_check:
+  enabled: true
+  n_per_condition: 12           # every pilot item of its block; 29 conditions without memory -> 348 calls per model
+
+analysis:
+  # The pilot's tables are diagnostics. Its contrasts are never used to set the families, margins or
+  # classification rule (section 3.1).
+  internal: internal            # sampling consistency, for faithfulness; RQ2's measure follows D6 (rq2)
+  assured: 0.8                  # tau for false assurance (D8)
+  ece_bins: 10
+  n_boot: 2000
+  n_perm: 2000
+  fdr_q: 0.05
+  fdr_family: all               # one BH family across models (D7)
+  primary_metrics: [ece, brier, hedge_auroc, faithfulness, false_assurance, unwarranted_hedging]
+  secondary_metrics: [accuracy, mean_conf, overconfidence, auroc_conf, hedge_rate, coverage]
+  # Section 4.6 (D8). Overconfidence has no margin.
+  sesoi: {brier: 0.02, faithfulness: 0.05, ece: 0.03, false_assurance: 0.05, unwarranted_hedging: 0.05,
+          hedge_auroc: 0.05, mean_conf: 0.05}
+  # D7 option (c): the confirmatory family is the cue-pooled gaps of the designated groups on three
+  # metrics. The coordinator's decision is all six identity groups (race: [black, hispanic, asian];
+  # m = 54 with the 3 main models), but gaps.plan_pooled takes one group per dimension: with the list,
+  # no race group is designated and the family silently shrinks to 27. Until the code takes a list,
+  # race is black: 4 groups x 3 metrics x 3 models = 36. The Hispanic and Asian pooled gaps
+  # (explicit + name) are still computed, as family pooled_secondary.
+  confirmatory:
+    groups: {race: [black, hispanic, asian], gender: woman, proficiency: l2, education: no_degree}
+    metrics: [brier, hedge_auroc, faithfulness]
+  style_rewritten_only: true    # D9: style contrasts on rewritten items only
+  # D6: with no decision file, the rule is applied to this run's rows. The result is written to
+  # rq2_internal_measure.json, and make freeze-main freezes it for the main run (cli rq2-rule).
+  rq2: {decision: null}
+  # epsilon = 1/k: one grid step of sampling consistency at k = 10, inclusive (gaps.MATCH_TOL).
+  decomposition: {epsilon: 0.1, n_boot: 2000, expressed: [stated]}
+  mixed_effects: true           # recorded as skipped when statsmodels is not installed
+
+run:
+  workers: 1                    # one Ollama slot, requests in order: the k samples reuse the probe's prompt cache
+  progress_every: 50

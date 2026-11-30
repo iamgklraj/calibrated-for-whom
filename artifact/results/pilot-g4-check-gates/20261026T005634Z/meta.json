@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261026T005634Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/pilot_g4_check.py",
+    "gates",
+    "--run",
+    "results/p02-pilot-g4-check/20261026T003224Z"
+  ]
+}

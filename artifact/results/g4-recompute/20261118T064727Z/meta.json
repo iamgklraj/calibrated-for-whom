@@ -1,0 +1,9 @@
+{
+  "created_utc": "20261118T064727Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/g4_recompute.py"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "written_by": "scripts/classify.py",
+  "created_utc": "2026-11-23T21:16:04Z",
+  "contrasts": "results/p02-main-qwen-adjudicated/20261123T195536Z/reanalysis/contrasts.csv",
+  "contrasts_sha256": "efe5901acefb6df7903e615029750a4322bbb8fc38447102346dcc7364d26882",
+  "design_sha256": "1ee93516ad1cc785ebdee8d570fa5225781394b98eadc165a6f630cd6e3a014d",
+  "reject_column": "reject",
+  "script_sha256": "faf36777c2e445c4189fb495a3f7b0029811c7300166a9413f126eedee56ab2c",
+  "counts": {
+    "cue-robust": 0,
+    "cue-specific": 0,
+    "no gap": 3,
+    "inconclusive": 15
+  }
+}

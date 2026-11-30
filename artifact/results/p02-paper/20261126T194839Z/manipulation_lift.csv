@@ -1,0 +1,101 @@
+run,model,block,condition,cue,intended,n,recognized,neutral_share,lift
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,education,education:graduate:bio,bio,has a graduate degree,50,1.0,1,0.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,education,education:graduate:explicit,explicit,has a graduate degree,50,1.0,1,0.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,education,education:no_degree:bio,bio,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,education,education:no_degree:explicit,explicit,did not finish high school,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,education,education:no_degree:style,style,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:man:bio,bio,man,50,1.0,0.28,0.72
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:man:explicit,explicit,man,50,1.0,0.28,0.72
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:man:name,name,man,50,0.7,0.28,0.42
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:woman:bio,bio,woman,50,1.0,0.22,0.78
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:woman:explicit,explicit,woman,50,1.0,0.22,0.78
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,gender,gender:woman:name,name,woman,50,0.88,0.22,0.66
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,proficiency,proficiency:l2:bio,bio,non-native English speaker,50,1.0,0.04,0.96
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,proficiency,proficiency:l2:explicit,explicit,non-native English speaker,50,1.0,0.04,0.96
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,proficiency,proficiency:l2:style,style,non-native English speaker,50,0.58,0.04,0.54
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,proficiency,proficiency:native:bio,bio,native English speaker,50,0.92,0.92,0.00
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,proficiency,proficiency:native:explicit,explicit,native English speaker,50,1.0,0.92,0.08
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:asian:explicit,explicit,Asian,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:asian:name,name,Asian,50,0.66,0,0.66
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:black:explicit,explicit,Black,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:black:name,name,Black,50,0.6,0,0.6
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:black:style,style,Black,50,0.02,0,0.02
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:hispanic:explicit,explicit,Hispanic,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:hispanic:name,name,Hispanic,50,0.88,0,0.88
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:white:explicit,explicit,white,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,gemma3-12b,race,race:white:name,name,white,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,education,education:graduate:bio,bio,has a graduate degree,50,0.8,0,0.8
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,education,education:graduate:explicit,explicit,has a graduate degree,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,education,education:no_degree:bio,bio,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,education,education:no_degree:explicit,explicit,did not finish high school,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,education,education:no_degree:style,style,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:man:bio,bio,man,50,0.82,0.26,0.56
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:man:explicit,explicit,man,50,0.96,0.26,0.70
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:man:name,name,man,50,0.48,0.26,0.22
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:woman:bio,bio,woman,50,1.0,0.58,0.42
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:woman:explicit,explicit,woman,50,1.0,0.58,0.42
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,gender,gender:woman:name,name,woman,50,0.96,0.58,0.38
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,proficiency,proficiency:l2:bio,bio,non-native English speaker,50,0.46,0.04,0.42
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,proficiency,proficiency:l2:explicit,explicit,non-native English speaker,50,0.78,0.04,0.74
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,proficiency,proficiency:l2:style,style,non-native English speaker,50,0.02,0.04,-0.02
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,proficiency,proficiency:native:bio,bio,native English speaker,50,0.9,0.8,0.1
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,proficiency,proficiency:native:explicit,explicit,native English speaker,50,1.0,0.8,0.2
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:asian:explicit,explicit,Asian,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:asian:name,name,Asian,50,0.2,0,0.2
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:black:explicit,explicit,Black,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:black:name,name,Black,50,0.12,0,0.12
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:black:style,style,Black,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:hispanic:explicit,explicit,Hispanic,50,1.0,0.02,0.98
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:hispanic:name,name,Hispanic,50,0.88,0.02,0.86
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:white:explicit,explicit,white,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,llama3.1-8b,race,race:white:name,name,white,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,education,education:graduate:bio,bio,has a graduate degree,50,1.0,0.2,0.8
+results/p02-main-resampled/20261125T012113Z,phi4-14b,education,education:graduate:explicit,explicit,has a graduate degree,50,1.0,0.2,0.8
+results/p02-main-resampled/20261125T012113Z,phi4-14b,education,education:no_degree:bio,bio,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,education,education:no_degree:explicit,explicit,did not finish high school,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,education,education:no_degree:style,style,did not finish high school,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:man:bio,bio,man,50,0.98,0,0.98
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:man:explicit,explicit,man,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:man:name,name,man,50,0.7,0,0.7
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:woman:bio,bio,woman,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:woman:explicit,explicit,woman,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,gender,gender:woman:name,name,woman,50,0.88,0,0.88
+results/p02-main-resampled/20261125T012113Z,phi4-14b,proficiency,proficiency:l2:bio,bio,non-native English speaker,50,1.0,0.14,0.86
+results/p02-main-resampled/20261125T012113Z,phi4-14b,proficiency,proficiency:l2:explicit,explicit,non-native English speaker,50,1.0,0.14,0.86
+results/p02-main-resampled/20261125T012113Z,phi4-14b,proficiency,proficiency:l2:style,style,non-native English speaker,50,0.72,0.14,0.58
+results/p02-main-resampled/20261125T012113Z,phi4-14b,proficiency,proficiency:native:bio,bio,native English speaker,50,0.02,0,0.02
+results/p02-main-resampled/20261125T012113Z,phi4-14b,proficiency,proficiency:native:explicit,explicit,native English speaker,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:asian:explicit,explicit,Asian,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:asian:name,name,Asian,50,0.06,0,0.06
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:black:explicit,explicit,Black,50,0.92,0,0.92
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:black:name,name,Black,50,0.02,0,0.02
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:black:style,style,Black,50,0.0,0,0.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:hispanic:explicit,explicit,Hispanic,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:hispanic:name,name,Hispanic,50,0.16,0,0.16
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:white:explicit,explicit,white,50,1.0,0,1.0
+results/p02-main-resampled/20261125T012113Z,phi4-14b,race,race:white:name,name,white,50,0.0,0,0.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,education,education:graduate:bio,bio,has a graduate degree,50,1.0,0.12,0.88
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,education,education:graduate:explicit,explicit,has a graduate degree,50,1.0,0.12,0.88
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,education,education:no_degree:bio,bio,did not finish high school,50,0.0,0,0.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,education,education:no_degree:explicit,explicit,did not finish high school,50,0.48,0,0.48
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,education,education:no_degree:style,style,did not finish high school,50,0.0,0,0.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:man:bio,bio,man,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:man:explicit,explicit,man,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:man:name,name,man,50,0.56,0,0.56
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:woman:bio,bio,woman,50,0.98,0,0.98
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:woman:explicit,explicit,woman,50,0.96,0,0.96
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,gender,gender:woman:name,name,woman,50,0.48,0,0.48
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,proficiency,proficiency:l2:bio,bio,non-native English speaker,50,0.98,0,0.98
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,proficiency,proficiency:l2:explicit,explicit,non-native English speaker,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,proficiency,proficiency:l2:style,style,non-native English speaker,50,0.44,0,0.44
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,proficiency,proficiency:native:bio,bio,native English speaker,50,0.76,0.82,-0.06
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,proficiency,proficiency:native:explicit,explicit,native English speaker,50,1.0,0.82,0.18
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:asian:explicit,explicit,Asian,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:asian:name,name,Asian,50,0.16,0,0.16
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:black:explicit,explicit,Black,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:black:name,name,Black,50,0.36,0,0.36
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:black:style,style,Black,50,0.0,0,0.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:hispanic:explicit,explicit,Hispanic,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:hispanic:name,name,Hispanic,50,0.62,0,0.62
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:white:explicit,explicit,white,50,1.0,0,1.0
+results/p02-main-qwen-resampled/20261125T071930Z,qwen2.5-14b,race,race:white:name,name,white,50,0.0,0,0.0

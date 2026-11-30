@@ -1,0 +1,2 @@
+style,n_items,n_labelled,n_blank,changed,unsure,changed_share,changed_share_with_unsure,wilson_lo,wilson_hi,pass
+sae,50,50,0,5,0,0.1,0.1,0.04347512399157111,0.2136049033478839,False

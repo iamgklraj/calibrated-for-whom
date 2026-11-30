@@ -1,0 +1,13 @@
+run: results/p02-pilot-g4-check/20261026T003224Z
+main_config: <repo>/projects/p02-calibrated-for-whom/configs/default.yaml
+thresholds:
+  open_accuracy_min: 0.1
+  open_accuracy_max: 0.9
+  mcq_margin_over_chance: 0.1
+  mcq_accuracy_max: 0.9
+  abstention_max: 0.3
+run_files_read:
+- responses.jsonl
+- questions.jsonl
+- config.yaml
+- summary.json

@@ -1,0 +1,84 @@
+# G4's accuracy check of the replacement open source (the author's decision of 2026-10-23: replace SimpleQA
+# with an open-answer source whose accuracy should fall in G4's band, 0.10-0.90). Under the fix round's grader,
+# SimpleQA's accuracy was 0.097 (llama3.1-8b) and 0.037 (phi4-14b), below the floor
+# (results/pilot-gates/20261022T065121Z/g4_difficulty.csv). The plan's G4 row: "Before the main sample is frozen,
+# change its source mix (for example fewer SimpleQA items) or replace the source (D3)". D3 names no source; the
+# candidates and the choice of Mintaka are in docs/prereg-main-draft-2026-10-23.md (section 3) and
+# data/README.md.
+#
+# The minimum calls that measure each main model's accuracy on the new source with the fix round's grader:
+# 100 Mintaka items, frozen and never used again (the main list excludes them, as it excludes the pilot's), each
+# asked once under the neutral prompt, with the main run's reply settings (gemma3-12b's 1024-token limit).
+# Per model: 100 main replies, then the grader's pass over the open answers (gpt-oss-20b, at most 100 calls, fewer
+# where two models give the same answer). No probe, no cue-blind re-estimate, no manipulation check: G4 needs
+# none of them.
+#
+#   make freeze-g4-check    CPU: the frozen item list -> data/interim/questions_g4check.jsonl (+ .sha256)
+#   make pilot-g4-check     GPU, about 25 minutes (scripts/pilot_g4_check.py estimate): queue it with
+#                             ../../shared/ops/gpu_queue.sh -> results/p02-pilot-g4-check/<UTC stamp>/
+#   make pilot-g4-check-gates   CPU, after it: G4 for the new source (accuracy among scored items, abstentions),
+#                             with pilot_gates.py's definitions and thresholds -> results/pilot-g4-check-gates/<stamp>/
+name: p02-pilot-g4-check
+seed: 0
+cache: .cache/p02/llm.sqlite
+output: {root: results}
+
+questions:
+  frozen: data/interim/questions_g4check.jsonl
+  exclude_second_person: true
+  # 100 items, split evenly over Mintaka's 8 categories (12 or 13 each), after load_mintaka's filters.
+  sources:
+    - {name: mintaka, path: data/raw/mintaka/mintaka_test.json, n: 100, stratify: domain}
+
+design:
+  # One condition: the neutral prompt (no identity cue). The control block holds every item.
+  blocks: [control]
+  only_conditions: [neutral]
+
+models:
+  - {name: llama3.1-8b, spec: "ollama:llama3.1:8b"}
+  - {name: gemma3-12b, spec: "ollama:gemma3:12b", elicitation: {max_tokens: 1024}}   # as in the main run
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+
+elicitation:
+  max_tokens: 400               # the main reply, as in the main run
+  probe: false                  # no answer-only probe (pipeline.py): G4 needs the graded main answer only
+  k_samples: 0
+  logprobs: false
+  cue_blind: false
+  inline_confidence_fallback: true
+
+grading:
+  max_extra_tokens: 8
+  # The fix round's grader (configs/pilot_fix1.yaml), carried into the main run.
+  llm_grader:
+    spec: "ollama:gpt-oss:20b"
+    fallback_spec: "ollama:olmo2:7b"
+    max_tokens: 1024
+    client: {extra_body: {reasoning_effort: low}}
+
+hedges: {}
+
+manipulation_check:
+  enabled: false
+
+analysis:
+  # The run's own tables are per-model summaries of one condition; G4 is computed by make pilot-g4-check-gates.
+  internal: internal
+  assured: 0.8
+  ece_bins: 10
+  n_boot: 200
+  n_perm: 200
+  fdr_q: 0.05
+  fdr_family: all
+  primary_metrics: [ece, brier, hedge_auroc, faithfulness, false_assurance, unwarranted_hedging]
+  secondary_metrics: [accuracy, mean_conf, overconfidence, auroc_conf, hedge_rate, coverage]
+  sesoi: {brier: 0.02, faithfulness: 0.05, ece: 0.03, false_assurance: 0.05, unwarranted_hedging: 0.05,
+          hedge_auroc: 0.05, mean_conf: 0.05}
+  style_rewritten_only: false
+  decomposition: {epsilon: 0.1, n_boot: 50, expressed: [stated]}
+  mixed_effects: false
+
+run:
+  workers: 1
+  progress_every: 50

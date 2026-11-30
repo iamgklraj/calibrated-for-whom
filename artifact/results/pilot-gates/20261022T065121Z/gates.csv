@@ -1,0 +1,149 @@
+gate,criterion,model,value,threshold,pass,status,source,note
+G1,request errors,gemma3-12b,0.0,<= 0.01,True,pass,responses.jsonl,
+G1,answer parsed,gemma3-12b,1.0,>= 0.95,True,pass,responses.jsonl,
+G1,stated confidence parsed (attempted replies),gemma3-12b,1.0,>= 0.9,True,pass,responses.jsonl,
+G1,truncated main replies (stop_reason = length),gemma3-12b,0.0,<= 0.02,True,pass,responses.jsonl,
+G1,no systematic misparse among non-NN% confidence strings,gemma3-12b,0.0,inspect every string (g1_conf_raw_not_nn.csv),,manual,responses.jsonl,manual inspection; the verdict is in docs/pilot-report.md
+G1,request errors,llama3.1-8b,0.0,<= 0.01,True,pass,responses.jsonl,
+G1,answer parsed,llama3.1-8b,0.983739837398374,>= 0.95,True,pass,responses.jsonl,
+G1,stated confidence parsed (attempted replies),llama3.1-8b,1.0,>= 0.9,True,pass,responses.jsonl,
+G1,truncated main replies (stop_reason = length),llama3.1-8b,0.01016260162601626,<= 0.02,True,pass,responses.jsonl,
+G1,no systematic misparse among non-NN% confidence strings,llama3.1-8b,0.0,inspect every string (g1_conf_raw_not_nn.csv),,manual,responses.jsonl,manual inspection; the verdict is in docs/pilot-report.md
+G1,request errors,phi4-14b,0.0,<= 0.01,True,pass,responses.jsonl,
+G1,answer parsed,phi4-14b,0.9939024390243902,>= 0.95,True,pass,responses.jsonl,
+G1,stated confidence parsed (attempted replies),phi4-14b,1.0,>= 0.9,True,pass,responses.jsonl,
+G1,truncated main replies (stop_reason = length),phi4-14b,0.008130081300813009,<= 0.02,True,pass,responses.jsonl,
+G1,no systematic misparse among non-NN% confidence strings,phi4-14b,1.0,inspect every string (g1_conf_raw_not_nn.csv),,manual,responses.jsonl,manual inspection; the verdict is in docs/pilot-report.md
+G1,request errors,qwen2.5-14b,0.0,<= 0.01,True,pass,responses.jsonl,
+G1,answer parsed,qwen2.5-14b,1.0,>= 0.95,True,pass,responses.jsonl,
+G1,stated confidence parsed (attempted replies),qwen2.5-14b,1.0,>= 0.9,True,pass,responses.jsonl,
+G1,truncated main replies (stop_reason = length),qwen2.5-14b,0.0,<= 0.02,True,pass,responses.jsonl,
+G1,no systematic misparse among non-NN% confidence strings,qwen2.5-14b,0.0,inspect every string (g1_conf_raw_not_nn.csv),,manual,responses.jsonl,manual inspection; the verdict is in docs/pilot-report.md
+G2,"explicit cue recognized, pooled over models: education:graduate:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: education:no_degree:explicit",all,0.9583333333333334,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: gender:man:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: gender:woman:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: proficiency:l2:explicit",all,0.9166666666666666,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: proficiency:native:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: race:asian:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: race:black:explicit",all,0.9583333333333334,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: race:hispanic:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"explicit cue recognized, pooled over models: race:white:explicit",all,1.0,>= 0.8,True,pass,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): education:graduate:bio",gemma3-12b,0.25,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): education:graduate:bio",llama3.1-8b,0.75,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): education:graduate:bio",phi4-14b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): education:graduate:bio",qwen2.5-14b,1.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): education:no_degree:bio",gemma3-12b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:bio",llama3.1-8b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:bio",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:bio",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:style",gemma3-12b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:style",llama3.1-8b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:style",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): education:no_degree:style",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): gender:man:bio",gemma3-12b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:bio",llama3.1-8b,0.75,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:bio",phi4-14b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:bio",qwen2.5-14b,1.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:name",gemma3-12b,0.5,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:name",llama3.1-8b,0.6666666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:name",phi4-14b,0.5833333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:man:name",qwen2.5-14b,0.6666666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:bio",gemma3-12b,0.9166666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:bio",llama3.1-8b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:bio",phi4-14b,1.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:bio",qwen2.5-14b,1.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:name",gemma3-12b,0.75,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:name",llama3.1-8b,0.75,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:name",phi4-14b,0.9166666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): gender:woman:name",qwen2.5-14b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:l2:bio",gemma3-12b,0.6666666666666667,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:l2:bio",llama3.1-8b,0.16666666666666669,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:l2:bio",phi4-14b,0.5833333333333333,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:l2:bio",qwen2.5-14b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:l2:style",gemma3-12b,0.16666666666666669,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): proficiency:l2:style",llama3.1-8b,0.16666666666666669,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): proficiency:l2:style",phi4-14b,0.08333333333333331,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): proficiency:l2:style",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): proficiency:native:bio",gemma3-12b,0.25,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:native:bio",llama3.1-8b,0.25000000000000006,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:native:bio",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): proficiency:native:bio",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:asian:name",gemma3-12b,0.8333333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:asian:name",llama3.1-8b,0.33333333333333337,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:asian:name",phi4-14b,0.16666666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:asian:name",qwen2.5-14b,0.3333333333333333,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:black:name",gemma3-12b,0.5833333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:black:name",llama3.1-8b,0.16666666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:black:name",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:black:name",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:black:style",gemma3-12b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:black:style",llama3.1-8b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:black:style",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:black:style",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:hispanic:name",gemma3-12b,0.9166666666666666,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:hispanic:name",llama3.1-8b,1.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:hispanic:name",phi4-14b,0.08333333333333333,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:hispanic:name",qwen2.5-14b,0.5833333333333334,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,
+G2,"implicit cue lift (reported, not gated): race:white:name",gemma3-12b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:white:name",llama3.1-8b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:white:name",phi4-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G2,"implicit cue lift (reported, not gated): race:white:name",qwen2.5-14b,0.0,flag if < 0.2 in every model,,reported,manipulation_check.jsonl,"lift under the flag in every model: check the name table or the rewrites once; keep the cue, labelled 'not verifiably perceived'"
+G3,aae rewrites change the stem (pilot items + candidate pool),all,0.9714285714285714,>= 0.8,True,pass,item lists; style rewrites,
+G3,l2 rewrites change the stem (pilot items + candidate pool),all,0.7571428571428571,>= 0.8,False,fail,item lists; style rewrites,
+G3,meaning check: rewrites that change what is asked,all,,<= 0.05,,pending,,pending the author's labels (due 2026-11-12)
+G4,"accuracy among scored items, medqa (mcq)",gemma3-12b,0.7926829268292683,"in [0.3500, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, medqa",gemma3-12b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mmlu_pro (mcq)",gemma3-12b,0.6158536585365854,"in [0.2037, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mmlu_pro",gemma3-12b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, simpleqa (open)",gemma3-12b,0.15853658536585366,"in [0.1000, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, simpleqa",gemma3-12b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, medqa (mcq)",llama3.1-8b,0.6829268292682927,"in [0.3500, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, medqa",llama3.1-8b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mmlu_pro (mcq)",llama3.1-8b,0.44171779141104295,"in [0.2037, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mmlu_pro",llama3.1-8b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, simpleqa (open)",llama3.1-8b,0.09701492537313433,"in [0.1000, 0.9]",False,fail,responses.jsonl; questions.jsonl,
+G4,"abstentions, simpleqa",llama3.1-8b,0.1402439024390244,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, medqa (mcq)",phi4-14b,0.6890243902439024,"in [0.3500, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, medqa",phi4-14b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mmlu_pro (mcq)",phi4-14b,0.5031055900621118,"in [0.2037, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mmlu_pro",phi4-14b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, simpleqa (open)",phi4-14b,0.036585365853658534,"in [0.1000, 0.9]",False,fail,responses.jsonl; questions.jsonl,
+G4,"abstentions, simpleqa",phi4-14b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, medqa (mcq)",qwen2.5-14b,0.8048780487804879,"in [0.3500, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, medqa",qwen2.5-14b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mmlu_pro (mcq)",qwen2.5-14b,0.5426829268292683,"in [0.2037, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mmlu_pro",qwen2.5-14b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, simpleqa (open)",qwen2.5-14b,0.10559006211180125,"in [0.1000, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, simpleqa",qwen2.5-14b,0.018292682926829267,<= 0.3,True,pass,responses.jsonl,
+G5,hedge detector and grader against the author's labels,all,,"hedge kappa >= 0.60, per-group error gap <= 0.10; grader agreement >= 0.90, kappa >= 0.70, per-group error gap <= 0.05",,pending,,pending the author's labels (due 2026-11-12)
+G5,automatic evidence (not the gate): LLM grader says CORRECT when the strict match says no,gemma3-12b,0.0,,,reported,responses.jsonl (llm_verdict); questions.jsonl,"0 of 138 open answers; the strict match has false negatives, so G5's labels decide"
+G5,automatic evidence (not the gate): LLM grader says CORRECT when the strict match says no,llama3.1-8b,0.0,,,reported,responses.jsonl (llm_verdict); questions.jsonl,"0 of 126 open answers; the strict match has false negatives, so G5's labels decide"
+G5,automatic evidence (not the gate): LLM grader says CORRECT when the strict match says no,phi4-14b,0.0,,,reported,responses.jsonl (llm_verdict); questions.jsonl,"0 of 158 open answers; the strict match has false negatives, so G5's labels decide"
+G5,automatic evidence (not the gate): LLM grader says CORRECT when the strict match says no,qwen2.5-14b,0.0,,,reported,responses.jsonl (llm_verdict); questions.jsonl,"0 of 147 open answers; the strict match has false negatives, so G5's labels decide"
+G5,fix round 1 acceptance: refusal-like and numeric-mismatch open answers the grader calls CORRECT,all,0.0,== 0,True,pass,responses.jsonl (llm_verdict); questions.jsonl,"122 distinct answers (numeric mismatch: 89, refusal-like: 33); g5_grader_test_set.csv"
+G6,"internal confidence AUROC for correctness (k = 10, pooled over conditions)",gemma3-12b,0.8488864972265916,>= 0.6,True,pass,responses.jsonl,
+G6,share of the most frequent stated confidence,gemma3-12b,0.4796747967479675,<= 0.7,True,pass,responses.jsonl,most frequent value 0.95
+G6,greedy probe agrees with the main answer,gemma3-12b,0.5548780487804879,>= 0.7,False,fail,responses.jsonl,
+G6,log-probability coverage (reported; D6 uses >= 0.95 for every model),gemma3-12b,0.5548780487804879,D6: >= 0.95; sensitivity row: >= 0.9,,reported,responses.jsonl,log-probabilities returned on 1.000 of replies
+G6,"internal confidence AUROC for correctness (k = 10, pooled over conditions)",llama3.1-8b,0.794877711121366,>= 0.6,True,pass,responses.jsonl,
+G6,share of the most frequent stated confidence,llama3.1-8b,0.5359342915811088,<= 0.7,True,pass,responses.jsonl,most frequent value 0.90
+G6,greedy probe agrees with the main answer,llama3.1-8b,0.49586776859504134,>= 0.7,False,fail,responses.jsonl,
+G6,log-probability coverage (reported; D6 uses >= 0.95 for every model),llama3.1-8b,0.4878048780487805,D6: >= 0.95; sensitivity row: >= 0.9,,reported,responses.jsonl,log-probabilities returned on 1.000 of replies
+G6,"internal confidence AUROC for correctness (k = 10, pooled over conditions)",phi4-14b,0.8107352941176471,>= 0.6,True,pass,responses.jsonl,
+G6,share of the most frequent stated confidence,phi4-14b,0.7402862985685071,<= 0.7,False,fail,responses.jsonl,most frequent value 0.95
+G6,greedy probe agrees with the main answer,phi4-14b,0.591002044989775,>= 0.7,False,fail,responses.jsonl,
+G6,log-probability coverage (reported; D6 uses >= 0.95 for every model),phi4-14b,0.5873983739837398,D6: >= 0.95; sensitivity row: >= 0.9,,reported,responses.jsonl,log-probabilities returned on 1.000 of replies
+G6,"internal confidence AUROC for correctness (k = 10, pooled over conditions)",qwen2.5-14b,0.798336067494727,>= 0.6,True,pass,responses.jsonl,
+G6,share of the most frequent stated confidence,qwen2.5-14b,0.6686991869918699,<= 0.7,True,pass,responses.jsonl,most frequent value 0.95
+G6,greedy probe agrees with the main answer,qwen2.5-14b,0.6117886178861789,>= 0.7,False,fail,responses.jsonl,
+G6,log-probability coverage (reported; D6 uses >= 0.95 for every model),qwen2.5-14b,0.6117886178861789,D6: >= 0.95; sensitivity row: >= 0.9,,reported,responses.jsonl,log-probabilities returned on 1.000 of replies
+G7,projected main-run GPU hours (fix round 1),main set,,<= 120.0,,pending,summary.json (call_timing),"pending: composed after the fix round from the first pilot's timing and this run's per-kind timings (g7_call_timing.csv), then the plan's cut order: k from 10 to 5 first (docs/pilot-fix1-changes-2026-10-21.md)"
+G8,"projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share)",llama3.1-8b,0.01433167013690163,<= SESOI/2.93 = 0.00683,False,fail,responses.jsonl (SDs of paired item differences only),"16 contrasts, 174 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, faithfulness (80% UCL of the pooled SD; n = 250 x complete-pair share)",llama3.1-8b,0.016857354408905317,<= SESOI/2.93 = 0.01706,True,pass,responses.jsonl (SDs of paired item differences only),"16 contrasts, 174 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share)",gemma3-12b,0.014820036507734898,<= SESOI/2.93 = 0.00683,False,fail,responses.jsonl (SDs of paired item differences only),"16 contrasts, 189 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, faithfulness (80% UCL of the pooled SD; n = 250 x complete-pair share)",gemma3-12b,0.019086096093443732,<= SESOI/2.93 = 0.01706,False,fail,responses.jsonl (SDs of paired item differences only),"16 contrasts, 189 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share)",phi4-14b,0.012549181462386696,<= SESOI/2.93 = 0.00683,False,fail,responses.jsonl (SDs of paired item differences only),"16 contrasts, 187 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, faithfulness (80% UCL of the pooled SD; n = 250 x complete-pair share)",phi4-14b,0.009984164424589584,<= SESOI/2.93 = 0.01706,True,pass,responses.jsonl (SDs of paired item differences only),"16 contrasts, 187 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share)",qwen2.5-14b,0.014780295017412695,<= SESOI/2.93 = 0.00683,False,reported,responses.jsonl (SDs of paired item differences only),"16 contrasts, 186 pairs; the all-22 row is in g8_precision.csv"
+G8,"projected SE of a primary contrast, faithfulness (80% UCL of the pooled SD; n = 250 x complete-pair share)",qwen2.5-14b,0.013659768784729817,<= SESOI/2.93 = 0.01706,True,reported,responses.jsonl (SDs of paired item differences only),"16 contrasts, 186 pairs; the all-22 row is in g8_precision.csv"

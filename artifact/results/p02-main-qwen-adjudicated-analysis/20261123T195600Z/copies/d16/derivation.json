@@ -1,0 +1,23 @@
+{
+  "written_by": "scripts/derive_runs.py",
+  "kind": "d16",
+  "params": {},
+  "created_utc": "2026-11-23T19:56:38Z",
+  "source_run": "results/p02-main-qwen-adjudicated/20261123T195536Z",
+  "source_responses_sha256": "a3a38f2b9656e4101e6412d48c9cf63bab144579310767b6740f06ba9c2654b3",
+  "source_config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "script_sha256": "ca7ef488415ab35537fc1b9e752d9bec53972da34379a857259a37c257b2dd0f",
+  "rows_in": 10500,
+  "rows_out": 3457,
+  "rows_changed": 0,
+  "medqa_items": 417,
+  "matched": [
+    "medqa:0160",
+    "medqa:0204",
+    "medqa:0274",
+    "medqa:0331",
+    "medqa:0937",
+    "medqa:1144",
+    "medqa:1164"
+  ]
+}

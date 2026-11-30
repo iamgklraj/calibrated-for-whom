@@ -1,0 +1,8 @@
+{
+  "written_by": "scripts/reports.py",
+  "created_utc": "2026-11-25T11:59:38Z",
+  "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "responses_sha256": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+  "script_sha256": "d03b1b068e78a782327a5c8f3e1d8e29446b70ef771eec0743afd144f9ad87e1",
+  "rows": 10500
+}

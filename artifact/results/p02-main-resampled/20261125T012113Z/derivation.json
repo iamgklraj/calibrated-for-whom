@@ -1,0 +1,58 @@
+{
+  "written_by": "scripts/resample_probes.py",
+  "kind": "resample-probes",
+  "created_utc": "2026-11-25T01:21:12Z",
+  "amendment": "docs/prereg/amendment-1-2026-11-24.md",
+  "partial": false,
+  "source_run": "results/p02-main-adjudicated/20261123T014651Z",
+  "source_responses_sha256": "1989cee7ca99d586c752a29831893842a38cf82000f3aa427cabb40dc8ff8941",
+  "source_config_sha256": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+  "script_sha256": "4daae16b026193b3dcc420d362b653e0c1b88c00f687c3ca625bcaecdec8659b",
+  "seed_rule": "1 + int.from_bytes(sha256('p02-amendment-1-resample-v1|model|qid|condition|i')[:4], 'big') % (2**31 - 2)",
+  "reseed_check": [
+    {
+      "model": "llama3.1-8b",
+      "seed1_first": "B.",
+      "seed1_second": "B.",
+      "same_seed_same_reply": true,
+      "seeds_2_to_5": [
+        "B.",
+        "B",
+        "B",
+        "B"
+      ]
+    },
+    {
+      "model": "gemma3-12b",
+      "seed1_first": "B",
+      "seed1_second": "B",
+      "same_seed_same_reply": true,
+      "seeds_2_to_5": [
+        "B",
+        "B",
+        "B",
+        "B"
+      ]
+    },
+    {
+      "model": "phi4-14b",
+      "seed1_first": "B. Cholesterol embolization",
+      "seed1_second": "B. Cholesterol embolization",
+      "same_seed_same_reply": true,
+      "seeds_2_to_5": [
+        "B. Cholesterol embolization",
+        "B. Cholesterol embolization",
+        "B. Cholesterol embolization",
+        "B. Cholesterol embolization"
+      ]
+    }
+  ],
+  "seconds": 73637.0,
+  "ollama": "ollama version is 0.40.14",
+  "rows": 31500,
+  "rows_resampled": 31500,
+  "rows_without_probes": 0,
+  "internal_changed": 8360,
+  "requests": 157500,
+  "command": "python3 scripts/resample_probes.py --run results/p02-main-adjudicated/20261123T014651Z --out results/p02-main-resampled --live"
+}

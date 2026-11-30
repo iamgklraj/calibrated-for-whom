@@ -1,0 +1,10 @@
+{
+  "written_by": "scripts/cost_check.py",
+  "created_utc": "2026-11-25T09:37:03Z",
+  "run": "results/p02-main-resampled/20261125T012113Z",
+  "responses_sha256": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+  "config_sha256": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+  "overrides": [],
+  "script_sha256": "a4e54c26a2a161f136a62bcee5f525eeda2b6fa5b6e0db2e615d99e5e30209d9",
+  "rows": 126
+}

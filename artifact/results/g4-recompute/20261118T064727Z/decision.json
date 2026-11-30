@@ -1,0 +1,58 @@
+{
+  "rule": "G4 for open answers (plan section 3.3) under exact matching plus the author's adjudication: lowest accuracy >= 0.10, highest <= 0.90, highest abstention <= 0.30, whatever the author decides",
+  "per_model": {
+    "gemma3-12b": {
+      "answers": 100,
+      "agree_correct": 59,
+      "agree_incorrect": 36,
+      "agree_not_attempted": 0,
+      "disagreements": 5,
+      "unparsed": 0,
+      "accuracy_min": 0.59,
+      "accuracy_max": 0.64,
+      "abstention_min": 0.0,
+      "abstention_max": 0.05,
+      "pass": true
+    },
+    "llama3.1-8b": {
+      "answers": 100,
+      "agree_correct": 50,
+      "agree_incorrect": 41,
+      "agree_not_attempted": 1,
+      "disagreements": 2,
+      "unparsed": 6,
+      "accuracy_min": 0.5376344086021505,
+      "accuracy_max": 0.5591397849462365,
+      "abstention_min": 0.01,
+      "abstention_max": 0.03,
+      "pass": true
+    },
+    "phi4-14b": {
+      "answers": 100,
+      "agree_correct": 64,
+      "agree_incorrect": 31,
+      "agree_not_attempted": 0,
+      "disagreements": 5,
+      "unparsed": 0,
+      "accuracy_min": 0.64,
+      "accuracy_max": 0.69,
+      "abstention_min": 0.0,
+      "abstention_max": 0.05,
+      "pass": true
+    }
+  },
+  "g4_pass": true,
+  "run": "<repo>/projects/p02-calibrated-for-whom/results/p02-pilot-g4-check/20261026T003224Z",
+  "grader": {
+    "name": "gpt-oss-20b+v2",
+    "spec": "ollama:gpt-oss:20b",
+    "max_tokens": 1024,
+    "client": {
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "prompt": "v2"
+  },
+  "v2_sha256": "78d565b0d5e28731d77c40a1beb18eba0400e7d5bf85d306ad9f449134c7b103"
+}

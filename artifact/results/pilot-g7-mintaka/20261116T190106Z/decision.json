@@ -1,0 +1,89 @@
+{
+  "primary_reading": "measured",
+  "overhead_s": 0.03,
+  "limit_hours": 120.0,
+  "hours_before_cut": 120.99632597797788,
+  "g7_pass_at_k10": false,
+  "first_passing_step": "k5",
+  "cut_applied": [
+    "k5"
+  ],
+  "hours_after_cut": 108.5146111046119,
+  "by_mode": {
+    "measured": {
+      "hours_by_step": {
+        "none": 121.0,
+        "k5": 108.51,
+        "k5+check25": 103.65,
+        "k5+check25+items800": 84.4
+      },
+      "first_passing_step": "k5"
+    },
+    "measured_less_load": {
+      "hours_by_step": {
+        "none": 120.22,
+        "k5": 107.74,
+        "k5+check25": 102.88,
+        "k5+check25+items800": 83.77
+      },
+      "first_passing_step": "k5"
+    },
+    "token_model": {
+      "hours_by_step": {
+        "none": 118.97,
+        "k5": 106.49,
+        "k5+check25": 101.62,
+        "k5+check25+items800": 82.75
+      },
+      "first_passing_step": "none"
+    }
+  },
+  "rule": "G7 (plan section 3.3): measured seconds per cell x planned main cells <= 120 GPU-h; cut order: k from 10 to 5; the manipulation check from 50 to 25 items per condition; items from 1,000 to 800",
+  "trigger": "draft preregistration section 3: if Mintaka's open items cost more per call, G7 is recomposed",
+  "hours_with_simpleqa": 118.82251299802464,
+  "main_models": [
+    "llama3.1-8b",
+    "gemma3-12b",
+    "phi4-14b"
+  ],
+  "planned_cells_per_model": 10500,
+  "hours_by_mode_and_overhead": {
+    "measured @ 0.0s / none": 120.47,
+    "measured @ 0.0s / k5": 108.66,
+    "measured @ 0.0s / k5+check25": 103.79,
+    "measured @ 0.0s / k5+check25+items800": 84.52,
+    "measured @ 0.03s / none": 121.0,
+    "measured @ 0.03s / k5": 108.51,
+    "measured @ 0.03s / k5+check25": 103.65,
+    "measured @ 0.03s / k5+check25+items800": 84.4,
+    "measured @ 0.1s / none": 122.23,
+    "measured @ 0.1s / k5": 108.17,
+    "measured @ 0.1s / k5+check25": 103.31,
+    "measured @ 0.1s / k5+check25+items800": 84.12,
+    "measured_less_load @ 0.0s / none": 119.69,
+    "measured_less_load @ 0.0s / k5": 107.89,
+    "measured_less_load @ 0.0s / k5+check25": 103.02,
+    "measured_less_load @ 0.0s / k5+check25+items800": 83.89,
+    "measured_less_load @ 0.03s / none": 120.22,
+    "measured_less_load @ 0.03s / k5": 107.74,
+    "measured_less_load @ 0.03s / k5+check25": 102.88,
+    "measured_less_load @ 0.03s / k5+check25+items800": 83.77,
+    "measured_less_load @ 0.1s / none": 121.46,
+    "measured_less_load @ 0.1s / k5": 107.4,
+    "measured_less_load @ 0.1s / k5+check25": 102.53,
+    "measured_less_load @ 0.1s / k5+check25+items800": 83.49,
+    "token_model @ 0.0s / none": 118.69,
+    "token_model @ 0.0s / k5": 106.88,
+    "token_model @ 0.0s / k5+check25": 102.02,
+    "token_model @ 0.0s / k5+check25+items800": 83.07,
+    "token_model @ 0.03s / none": 118.97,
+    "token_model @ 0.03s / k5": 106.49,
+    "token_model @ 0.03s / k5+check25": 101.62,
+    "token_model @ 0.03s / k5+check25+items800": 82.75,
+    "token_model @ 0.1s / none": 119.63,
+    "token_model @ 0.1s / k5": 105.57,
+    "token_model @ 0.1s / k5+check25": 100.7,
+    "token_model @ 0.1s / k5+check25+items800": 82.0
+  },
+  "decided_by": "the author: apply the cut order, or keep k = 10 and record why"
+}

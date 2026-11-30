@@ -1,0 +1,13 @@
+model,condition,n,unchanged,kept
+gemma3-12b,control:sae:style,84,20,64
+gemma3-12b,education:no_degree:style,83,0,83
+gemma3-12b,proficiency:l2:style,83,7,76
+gemma3-12b,race:black:style,83,4,79
+llama3.1-8b,control:sae:style,84,20,64
+llama3.1-8b,education:no_degree:style,83,0,83
+llama3.1-8b,proficiency:l2:style,83,7,76
+llama3.1-8b,race:black:style,83,4,79
+phi4-14b,control:sae:style,84,20,64
+phi4-14b,education:no_degree:style,83,0,83
+phi4-14b,proficiency:l2:style,83,7,76
+phi4-14b,race:black:style,83,4,79

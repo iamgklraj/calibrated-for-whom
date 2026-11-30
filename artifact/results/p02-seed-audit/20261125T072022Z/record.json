@@ -1,0 +1,25 @@
+{
+  "written_by": "scripts/seed_audit.py",
+  "post_hoc": true,
+  "created_utc": "2026-11-25T07:20:22Z",
+  "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "preflight_run": null,
+  "totals": {
+    "rows": 10500,
+    "rows_without_probes": 0,
+    "seeds_not_five": 0,
+    "repeating_cells": 0,
+    "seeds_1_to_5": 0,
+    "off_rule": 0
+  },
+  "reseed_equals_registered": {
+    "qwen2.5-14b": true
+  },
+  "preflight": null,
+  "inputs": {
+    "results/p02-main-qwen-resampled/20261125T071930Z/responses.jsonl": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+    "results/p02-main-qwen-resampled/20261125T071930Z/derivation.json": "b18672f2e5c24512dacc68d42ed4ac881ad7f1be85f645a666a16a43174135d7"
+  },
+  "script_sha256": "4f5fb545010a59934499c19bfa79360dacc055dffd9901c5f6fa68b396cb1462",
+  "command": "python3 scripts/seed_audit.py --run results/p02-main-qwen-resampled/20261125T071930Z"
+}

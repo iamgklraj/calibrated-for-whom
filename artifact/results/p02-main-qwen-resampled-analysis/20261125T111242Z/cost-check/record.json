@@ -1,0 +1,10 @@
+{
+  "written_by": "scripts/cost_check.py",
+  "created_utc": "2026-11-25T11:59:38Z",
+  "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "responses_sha256": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+  "config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "overrides": [],
+  "script_sha256": "a4e54c26a2a161f136a62bcee5f525eeda2b6fa5b6e0db2e615d99e5e30209d9",
+  "rows": 42
+}

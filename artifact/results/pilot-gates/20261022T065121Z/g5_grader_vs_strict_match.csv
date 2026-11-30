@@ -1,0 +1,5 @@
+model,graded,llm_correct,llm_incorrect,llm_not_attempted,strict_correct,llm_correct_strict_no,llm_not_correct_strict_yes,share_llm_correct_when_strict_no
+gemma3-12b,164,26,138,0,26,0,0,0.0
+llama3.1-8b,139,13,121,5,13,0,0,0.0
+phi4-14b,164,6,158,0,6,0,0,0.0
+qwen2.5-14b,164,17,144,3,17,0,0,0.0

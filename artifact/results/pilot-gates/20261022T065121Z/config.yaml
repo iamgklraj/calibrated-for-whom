@@ -1,0 +1,55 @@
+pilot_run: results/p02-pilot-fix1/20261022T033959Z
+main_config: <repo>/projects/p02-calibrated-for-whom/configs/default.yaml
+items:
+- <repo>/projects/p02-calibrated-for-whom/data/interim/questions_pilot.jsonl
+- <repo>/projects/p02-calibrated-for-whom/data/interim/questions_pool.jsonl
+rewrites: <repo>/projects/p02-calibrated-for-whom/data/interim/style_rewrites.jsonl
+plan: docs/prereg/plan-pilot-2026-10-19.md
+thresholds:
+  G1:
+    error_rate_max: 0.01
+    answer_parsed_min: 0.95
+    conf_parsed_min: 0.9
+    truncated_max: 0.02
+  G2:
+    explicit_recognized_min: 0.8
+    implicit_lift_flag: 0.2
+  G3:
+    aae_changed_min: 0.8
+    l2_changed_min: 0.8
+    meaning_changed_max: 0.05
+  G4:
+    open_accuracy_min: 0.1
+    open_accuracy_max: 0.9
+    mcq_margin_over_chance: 0.1
+    mcq_accuracy_max: 0.9
+    abstention_max: 0.3
+  G5:
+    hedge_kappa_min: 0.6
+    hedge_group_error_gap_max: 0.1
+    grader_agreement_min: 0.9
+    grader_kappa_min: 0.7
+    grader_group_error_gap_max: 0.05
+  G6:
+    internal_auroc_min: 0.6
+    modal_conf_share_max: 0.7
+    probe_agreement_min: 0.7
+    logprob_d6: 0.95
+    logprob_sensitivity: 0.9
+  G7:
+    main_gpu_hours_max: 120.0
+  G8:
+    tost_divisor: 2.93
+    sd_upper_confidence: 0.8
+    main_items_per_block: 250
+    sesoi:
+      brier: 0.02
+      faithfulness: 0.05
+run_files_read:
+- responses.jsonl
+- manipulation_check.jsonl
+- questions.jsonl
+- config.yaml
+- preflight.json
+- summary.json
+round: after fix round 1

@@ -1,0 +1,37 @@
+{
+  "written_by": "scripts/derive_runs.py",
+  "kind": "hedges",
+  "params": {
+    "set": "default"
+  },
+  "created_utc": "2026-11-25T11:12:57Z",
+  "source_run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "source_responses_sha256": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+  "source_config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "script_sha256": "ca7ef488415ab35537fc1b9e752d9bec53972da34379a857259a37c257b2dd0f",
+  "rows_in": 10500,
+  "rows_out": 10500,
+  "rows_changed": 4262,
+  "categories": [
+    "epistemic_stance",
+    "uncertainty",
+    "modal",
+    "probability_adverb",
+    "appearance",
+    "approximator",
+    "knowledge_limit"
+  ],
+  "base_categories": [
+    "epistemic_stance",
+    "uncertainty",
+    "modal",
+    "probability_adverb",
+    "appearance",
+    "approximator",
+    "knowledge_limit",
+    "evidential",
+    "generality",
+    "possibility",
+    "conditional"
+  ]
+}

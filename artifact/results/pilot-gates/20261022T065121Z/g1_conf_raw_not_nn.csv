@@ -1,0 +1,2 @@
+model,conf_raw,parsed,n,qids
+phi4-14b,95,0.95,1,mmlu_pro:1864

@@ -1,0 +1,4 @@
+model,n_paired,identical_reply_share,identical_answer_share,answer_parsed_old,answer_parsed_new,truncated_old,truncated_new,accuracy_old,accuracy_new,flag_parsing,flag_truncation
+gemma3-12b,100,0.97,1.0,1.0,1.0,0.0,0.0,0.64,0.64,False,False
+llama3.1-8b,100,1.0,1.0,0.94,0.94,0.06,0.06,0.5483870967741935,0.5483870967741935,False,True
+phi4-14b,100,0.99,0.99,1.0,1.0,0.0,0.0,0.69,0.69,False,False

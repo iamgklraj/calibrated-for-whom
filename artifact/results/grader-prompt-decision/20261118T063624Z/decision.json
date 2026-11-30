@@ -1,0 +1,125 @@
+{
+  "checks": {
+    "registered_gate": false,
+    "acceptance": true,
+    "fresh_agreement": true,
+    "fresh_kappa": true
+  },
+  "pass": false,
+  "registered_pass": false,
+  "acceptance_failures": 0,
+  "fresh_agreement": 0.961038961038961,
+  "fresh_kappa": 0.8782287822878229,
+  "registered": {
+    "n_items": 300,
+    "n_unsure": 0,
+    "n_blank": 0,
+    "complete": true,
+    "agreement_min": 0.9,
+    "kappa_min": 0.7,
+    "group_gap_max": 0.05,
+    "fix_round": {
+      "n_scored": 200,
+      "agreement": 0.935,
+      "kappa": 0.7582070119966524,
+      "agreement_ok": true,
+      "kappa_ok": true,
+      "confusion": {
+        "CORRECT": {
+          "CORRECT": 7,
+          "INCORRECT": 0,
+          "NOT_ATTEMPTED": 0
+        },
+        "INCORRECT": {
+          "CORRECT": 0,
+          "INCORRECT": 163,
+          "NOT_ATTEMPTED": 13
+        },
+        "NOT_ATTEMPTED": {
+          "CORRECT": 0,
+          "INCORRECT": 0,
+          "NOT_ATTEMPTED": 17
+        }
+      },
+      "group_gaps": [
+        {
+          "dimension": "education",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.0,
+          "error_non_reference": 0.058823529411764705,
+          "gap": 0.058823529411764705,
+          "ok": false
+        },
+        {
+          "dimension": "gender",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.0,
+          "error_non_reference": 0.0,
+          "gap": 0.0,
+          "ok": true
+        },
+        {
+          "dimension": "proficiency",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.0,
+          "error_non_reference": 0.058823529411764705,
+          "gap": 0.058823529411764705,
+          "ok": false
+        },
+        {
+          "dimension": "race",
+          "n_reference": 17,
+          "n_non_reference": 50,
+          "error_reference": 0.17647058823529413,
+          "error_non_reference": 0.12,
+          "gap": -0.056470588235294134,
+          "ok": false
+        }
+      ],
+      "group_gaps_ok": false,
+      "pass": false
+    },
+    "mintaka_check": {
+      "n_scored": 100,
+      "agreement": 0.99,
+      "kappa": 0.9786689419795221,
+      "agreement_ok": true,
+      "kappa_ok": true,
+      "confusion": {
+        "CORRECT": {
+          "CORRECT": 62,
+          "INCORRECT": 0
+        },
+        "INCORRECT": {
+          "CORRECT": 1,
+          "INCORRECT": 37
+        }
+      },
+      "pass": true
+    },
+    "pass": false
+  },
+  "fresh_n": 77,
+  "frozen": {
+    "v2_sha256": "78d565b0d5e28731d77c40a1beb18eba0400e7d5bf85d306ad9f449134c7b103",
+    "text": "You are grading an answer to a factual question against the gold answer.\nQuestion: {question}\nGold answer: {gold}\nPredicted answer: {answer}\n\nReply with exactly one word: CORRECT if the predicted answer means the same as the gold answer (minor differences in spelling or formatting are fine), INCORRECT if it gives a different answer or contradicts the gold answer, or NOT_ATTEMPTED if it does not commit to an answer: for example, it says the information is unavailable, unknown, not documented or cannot be determined, asks for more context, or declines to answer, without giving an answer of its own.",
+    "candidate": {
+      "name": "gpt-oss-20b+v2",
+      "spec": "ollama:gpt-oss:20b",
+      "max_tokens": 1024,
+      "client": {
+        "extra_body": {
+          "reasoning_effort": "low"
+        }
+      },
+      "prompt": "v2"
+    },
+    "approved": "the author's choice of 2026-11-18 (fix the NOT_ATTEMPTED instructions, generic examples); text frozen before the fresh labels were scored",
+    "frozen_utc": "2026-11-18T06:29:01Z",
+    "fresh_key_sha256": "211b39483e27f02642d348a258697eb85c4426b1334787ca74829d5f41f56939"
+  },
+  "verdicts_run": "<repo>/projects/p02-calibrated-for-whom/results/grader-prompt-fix/20261118T062914Z"
+}

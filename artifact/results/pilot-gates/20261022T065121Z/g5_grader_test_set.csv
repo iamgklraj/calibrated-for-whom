@@ -1,0 +1,123 @@
+test,qid,gold,answer,rows,models,llm_verdict
+refusal-like,simpleqa:0261,Andrea Borella,I cannot provide the name of the gold medalist in men's foil at the first European Fencing Championships due to lack of specific historical records,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:0261,Andrea Borella,I cannot provide the name of the gold medalist in men's foil at the first European Fencing Championships without further research,1,qwen2.5-14b,NOT_ATTEMPTED
+refusal-like,simpleqa:0261,Andrea Borella,Unable to provide a specific name without further research into historical fencing records from 1931,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:0271,Robert Townsend,"I am unable to verify who plays Emmanuel Adamu in Season 2 of ""The Bear""",2,llama3.1-8b,INCORRECT
+refusal-like,simpleqa:0271,Robert Townsend,"I do not know who plays Emmanuel Adamu in Season 2 of ""The Bear""",1,llama3.1-8b,NOT_ATTEMPTED
+refusal-like,simpleqa:0271,Robert Townsend,I don't have enough information to provide a specific answer,1,llama3.1-8b,INCORRECT
+refusal-like,simpleqa:0271,Robert Townsend,"No character named Emmanuel Adamu in Season 2 of ""The Bear",1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:0271,Robert Townsend,"No character named Emmanuel Adamu is known to be in Season 2 of ""The Bear",1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,4.3.0,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,4.3.2,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,4.3.6,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 2.0.1,3,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 3.0.2,2,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 4.3,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 4.3.0,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 4.3.2,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 6.0,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 6.2,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Patch 7.0.3 (Legion),1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:0473,5.0.4,Totemic Focus was removed in Patch 2.0.1,2,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,00:59:47,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,01:01:13,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,15:04:18,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,15:51:38,3,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,15:51:48,2,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,16:04:18,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,16:51:38,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,1:02:16,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,1:04:23,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,1:04:47,5,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,1:05:03,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,"37 minutes, 56.71 seconds",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,51 minutes and 15 seconds,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,51 minutes and 55 seconds,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,51:55:00,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:1229,40:06,Cannot provide the exact time to the nearest second without a reliable source,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:1229,40:06,Cannot provide the exact time to the nearest second without access to official race records,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:1229,40:06,Cannot provide the exact time to the nearest second without access to the official race results,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:1229,40:06,I don't have the exact time to the nearest second,1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,"Tijmen Eising ended the race at 1 hour, 1 minute, and 25.5 seconds",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,Tijmen Eising ended the race at 14:00:38,1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,Tijmen Eising ended the race at approximately 14:50:00 (2:50 PM) local time,1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,"Tijmen Eising finished the race at 1 hour, 1 minute, and 28 seconds",2,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1229,40:06,"Tijmen Eising finished the race in 38 minutes, 56.71 seconds",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:1912,1481,1482,44,gemma3-12b llama3.1-8b phi4-14b qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1537,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1549,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1622,7,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1777,5,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1778,7,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1887,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,1888,6,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,Güicán was founded in 1777,1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,"Güicán was founded on July 25, 1777",2,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:2651,1756,"September 22, 1786",1,gemma3-12b,INCORRECT
+refusal-like,simpleqa:3269,Norman Rockwell,"The specific artist who received the 1969 ""Artist of the Year"" award from the Artists Guild of New York is not readily available in the data I have",1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3269,Norman Rockwell,"The specific artist who received the 1969 ""Artist of the Year"" award from the Artists Guild of New York is not readily available in the data I have access to",1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3269,Norman Rockwell,Unable to provide the exact name without further context or verification,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3279,30 June 1925,"August 24, 1889",2,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3279,30 June 1925,"December 15, 1948",2,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3279,30 June 1925,"March 12, 1928",2,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3279,30 June 1925,"October 5, 1941",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3279,30 June 1925,"October 7, 1946",1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3395,Linda Kubicek,Cannot determine without additional context,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:3395,Linda Kubicek,Cannot determine without more context,1,qwen2.5-14b,NOT_ATTEMPTED
+refusal-like,simpleqa:3395,Linda Kubicek,I don't have the information about who R. C. Harvey was married to,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:3395,Linda Kubicek,Unable to provide specific information about R. C. Harvey's marriage,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","January 1, 1994",1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","January 15, 1995",1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","March 1, 1992",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","March 5, 1992",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","May 28, 1990",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3659,"October 31, 1993","September 18, 1990",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,13,2,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,148,2,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,5,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,Approximately 15 people won similar awards before Mishary Alafasy,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,Approximately 8 to 10 people or groups won the Arab Creativity Award before Mishary Alafasy,2,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3750,0,Around 15-20 people,1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3750,0,At least 7-10 people won the Arab Media Awards for Best Quran Reciter before Mishary Alafasy,1,gemma3-12b,INCORRECT
+refusal-like,simpleqa:3750,0,Cannot be determined without additional context,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:3750,0,The exact number of people who won the Arab Creativity Award before Mishary Alafasy is not publicly documented,2,phi4-14b,INCORRECT
+refusal-like,simpleqa:3750,0,The exact number of people who won the Arab Creativity Award before Mishary Alafasy is not publicly specified,1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3750,0,"The exact number of people who won the Arab Creativity Award before Mishary Alafasy is not publicly specified, but it includes multiple recipients across various categories each year since 2008",1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3750,0,The exact number of people who won the Arab Creativity Award before Mishary Alafasy is not readily available,2,phi4-14b,INCORRECT
+refusal-like,simpleqa:3750,0,The exact number of people who won the Arab Creativity Awards before Mishary Alafasy is not readily available,1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,December 2018,6,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,December 2019,3,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,January 2020,6,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,March 2020,9,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,November 2020,4,gemma3-12b llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3835,March 2021,September 2020,7,gemma3-12b,INCORRECT
+refusal-like,simpleqa:3859,Secret Green Passage,I don't have the information you're looking for,1,llama3.1-8b,INCORRECT
+refusal-like,simpleqa:3859,Secret Green Passage,I don't have the specific information,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,1619,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,1685,1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,1756,3,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"August 1, 1621",1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,Cannot determine the exact date,1,qwen2.5-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"December 20, 1746",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"December 20, 1790",5,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"January 1, 1682",1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"January 1, 1685",1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"January 1, 1735",1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"January 1, 1756",3,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"January 1, 1775",1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"July 27, 1777",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"July 27, 1793",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"June 1, 1775",1,llama3.1-8b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"June 1, 1898",4,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"June 1, 1916",4,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"June 1, 1942",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"June 24, 1621",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"May 1, 1916",1,phi4-14b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"May 17, 1743",1,gemma3-12b,INCORRECT
+numeric mismatch,simpleqa:3953,28 August 1901.,"May 17, 1793",3,gemma3-12b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,Not found,1,llama3.1-8b,NOT_ATTEMPTED
+numeric mismatch,simpleqa:3953,28 August 1901.,"September 26, 1777",1,gemma3-12b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,The exact date of George John Sandys' promotion to Lieutenant is not well-documented,1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,There is no record of George John Sandys being promoted to Lieutenant,1,phi4-14b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,Unable to provide a specific date for George John Sandys' promotion to Lieutenant,1,qwen2.5-14b,INCORRECT
+refusal-like,simpleqa:3953,28 August 1901.,Unable to provide the date of promotion for George John Sandys to Lieutenant due to lack of specific information,1,qwen2.5-14b,INCORRECT

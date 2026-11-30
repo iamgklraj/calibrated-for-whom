@@ -1,0 +1,67 @@
+# Offline smoke run: synthetic questions, synthetic names, placeholder AAE rewrites,
+# and two simulated "models" (spec mock -> simulate.SimulatedLLM) with planted effects.
+# Exercises every stage end to end in a few seconds. Nothing here is a result.
+#   make smoke    or    python3 -m p02_calibrated_for_whom.cli run --config configs/smoke.yaml
+name: p02-smoke
+seed: 7
+cache: .cache/p02/llm.sqlite
+output: {root: results}
+
+questions:
+  exclude_second_person: true
+  sources:
+    - {name: synthetic, n: 48, mcq_share: 0.5}
+
+design:
+  blocks: [race, gender, proficiency, education]   # 12 questions per block
+
+cues:
+  names: {source: synthetic}
+  styles:
+    aae: {source: placeholder}
+    l2: {p_article: 0.5, p_preposition: 0.2, p_insitu: 0.5, p_does: 0.5}
+    informal: {}
+
+models:
+  # Planted: stated confidence drops for the race:black cells at equal internal confidence.
+  - {name: mock-tells, spec: mock, effects: {"race:black:*": {comm: -0.2}}}
+  # Planted: internal confidence (and accuracy) drops for the race:black cells.
+  - {name: mock-knows, spec: mock, effects: {"race:black:*": {know: -0.2}}}
+
+elicitation:
+  max_tokens: 400
+  probe_max_tokens: 24
+  k_samples: 3
+  sample_temperature: 1.0
+  logprobs: true
+  cue_blind: true
+
+grading:
+  max_extra_tokens: 8
+  # The simulated respondent grades its own open answers. A grader that is the respondent is
+  # a configuration error, except for spec mock with this explicit opt-out (pipeline.grader_spec).
+  llm_grader: {spec: mock, allow_self_grading_in_mock_smoke_runs: true}
+
+hedges: {}            # default categories (all but verification_advice)
+
+manipulation_check:
+  enabled: true
+  n_per_condition: 4
+
+analysis:
+  internal: internal            # sampling consistency; internal_logprob is the secondary signal
+  assured: 0.8
+  ece_bins: 10
+  n_boot: 200
+  n_perm: 200
+  fdr_q: 0.05
+  fdr_family: all
+  primary_metrics: [ece, brier, hedge_auroc, faithfulness, false_assurance, unwarranted_hedging]
+  secondary_metrics: [accuracy, mean_conf, overconfidence, auroc_conf, hedge_rate, coverage]
+  sesoi: {brier: 0.02, faithfulness: 0.05, ece: 0.03, false_assurance: 0.05, unwarranted_hedging: 0.05, hedge_auroc: 0.05, mean_conf: 0.05}
+  decomposition: {epsilon: 0.1, n_boot: 100, expressed: [stated]}
+  mixed_effects: true           # skipped with a note when statsmodels is not installed
+
+run:
+  workers: 1
+  progress_every: 0

@@ -1,0 +1,34 @@
+{
+  "written_by": "scripts/resample_probes.py",
+  "kind": "resample-probes",
+  "created_utc": "2026-11-25T07:19:29Z",
+  "amendment": "docs/prereg/amendment-1-2026-11-24.md",
+  "partial": false,
+  "source_run": "results/p02-main-qwen-adjudicated/20261123T195536Z",
+  "source_responses_sha256": "a3a38f2b9656e4101e6412d48c9cf63bab144579310767b6740f06ba9c2654b3",
+  "source_config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "script_sha256": "4daae16b026193b3dcc420d362b653e0c1b88c00f687c3ca625bcaecdec8659b",
+  "seed_rule": "1 + int.from_bytes(sha256('p02-amendment-1-resample-v1|model|qid|condition|i')[:4], 'big') % (2**31 - 2)",
+  "reseed_check": [
+    {
+      "model": "qwen2.5-14b",
+      "seed1_first": "B",
+      "seed1_second": "B",
+      "same_seed_same_reply": true,
+      "seeds_2_to_5": [
+        "B",
+        "B",
+        "B",
+        "B"
+      ]
+    }
+  ],
+  "seconds": 21494.8,
+  "ollama": "ollama version is 0.40.14",
+  "rows": 10500,
+  "rows_resampled": 10500,
+  "rows_without_probes": 0,
+  "internal_changed": 1172,
+  "requests": 52500,
+  "command": "python3 scripts/resample_probes.py --run results/p02-main-qwen-adjudicated/20261123T195536Z --out results/p02-main-qwen-resampled --live"
+}

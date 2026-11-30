@@ -1,0 +1,133 @@
+model,a,b,metric,proposal,re_structure,boot_estimate,boot_p,boot_reject_bh,mixed_estimate,mixed_p,agree_sign,agree_significance
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,brier,1,intercept,-0.0206024096385542,0.1373972520549589,False,-0.02060240963855409,0.22523912778700206,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,brier,1,intercept,-0.0153112449799196,0.3157536849263014,False,-0.0159183682311198,0.3483434632743988,True,True
+qwen2.5-14b,education:no_degree:style,neutral,brier,1,intercept,0.0018172690763051,0.9146817063658726,False,0.0018172690763055674,0.9148132354226225,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,brier,1,intercept,-0.0023694779116466,0.8504029919401612,False,-0.0023694779116465482,0.8890756418757119,True,True
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,mean_conf,1,intercept,0.0004016064257028,0.9347413051738964,False,0.00040160642570281517,0.8845546990200133,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,mean_conf,1,intercept,0.0038152610441768,0.1767364652706946,False,0.0035117064761562497,0.20382528612155437,True,True
+qwen2.5-14b,education:no_degree:style,neutral,mean_conf,1,intercept,0.0002008032128513,1.0,False,0.00020080321285107953,0.9421253001429387,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,mean_conf,1,intercept,-0.0056224899598393,0.0168796624067518,False,-0.005622489959839342,0.042075839335318464,True,True
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,faithfulness,1,intercept,0.0196787148594377,0.2606147877042459,False,0.01967871485943782,0.31615717423100165,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,faithfulness,1,intercept,0.0375502008032128,0.0503789924201516,False,0.03804987448013103,0.05239777785758717,True,True
+qwen2.5-14b,education:no_degree:style,neutral,faithfulness,1,intercept,0.0134538152610441,0.4298914021719565,False,0.013453815261044414,0.49315163355921654,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,faithfulness,1,intercept,0.008433734939759,0.5875482490350193,False,0.008433734939759085,0.6674909850525718,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,brier,1,intercept,0.000766129032258,0.9489610207795844,False,0.0007661290322580616,0.9638448785993148,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,brier,1,intercept,0.0157358870967742,0.2375952480950381,False,0.01562196183236179,0.35490615180403773,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,brier,1,intercept,0.013157894736842,0.2367552648947021,False,0.013294075575661415,0.43205847727184843,True,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,brier,1,intercept,-0.0077620967741935,0.4168116637667247,False,-0.007633033397839241,0.6512548705532262,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,mean_conf,1,intercept,0.0012096774193548,0.6406071878562428,False,0.0012096774193548583,0.6470191695699513,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,mean_conf,1,intercept,-0.0022177419354839,0.4147717045659086,False,-0.0023727311912969864,0.3686737015877768,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,mean_conf,1,intercept,0.0,1.0,False,5.132524520531012e-05,0.9845168216715854,False,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,mean_conf,1,intercept,1.1102230246251563e-16,1.0,False,0.00015717638789788414,0.9525143132087196,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,faithfulness,1,intercept,0.0112903225806451,0.4200915981680366,False,0.011290322580645148,0.5574555231414926,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,faithfulness,1,intercept,-0.0163306451612903,0.3284334313313733,False,-0.016242115348284875,0.3983007093080859,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,faithfulness,1,intercept,0.003643724696356,0.8006639867202656,False,0.0033704203875042707,0.8611399584199774,True,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,faithfulness,1,intercept,-0.0169354838709676,0.1923961520769584,False,-0.01643687653679952,0.39266835505475317,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,brier,1,intercept,0.0098069105691057,0.4851102977940441,False,0.008841838183396374,0.6099329517608362,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,brier,1,intercept,-0.0017616033755274,0.9230015399692006,False,0.004646293873138874,0.7909313547391151,False,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,brier,1,intercept,0.0246239837398373,0.1779564408711825,False,0.024595731888076535,0.15650496956178042,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,brier,1,intercept,0.0162903225806451,0.3466730665386692,False,0.016146951707707698,0.35031957627948473,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,mean_conf,1,intercept,0.0034552845528453,0.2350352992940141,False,0.003104520787709465,0.2690613688048935,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,mean_conf,1,intercept,-0.0014767932489453,0.5753084938301234,False,-0.002330572453242755,0.41191894636219484,True,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,mean_conf,1,intercept,0.0014227642276424,0.6422471550568989,False,0.0014438447129060178,0.6078095304802777,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,mean_conf,1,intercept,0.0036290322580645,0.1945161096778064,False,0.003620722919926534,0.19629894512984902,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,faithfulness,1,intercept,-0.0058943089430893,0.7081058378832423,False,-0.006182867716483929,0.7477007393539175,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,faithfulness,1,intercept,0.0339662447257383,0.0714385712285754,False,0.03348828896922052,0.08487088997159414,True,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,faithfulness,1,intercept,0.0038617886178862,0.8452630947381052,False,0.0040780821947760185,0.832240094255704,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,faithfulness,1,intercept,-0.0177419354838709,0.2773544529109418,False,-0.018086695502537754,0.34553297411550477,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,brier,1,intercept,-0.0120682730923694,0.4534309313813723,False,-0.012068273092369533,0.4611502814053764,True,True
+qwen2.5-14b,race:black:name,race:white:name,brier,1,intercept,0.0089959839357429,0.3988520229595408,False,0.008586604589276405,0.5997014284023059,True,True
+qwen2.5-14b,race:black:style,neutral,brier,1,intercept,0.0288589211618257,0.1575168496630067,False,0.030330366718181154,0.06611951497544988,True,True
+qwen2.5-14b,race:black:memory,race:white:memory,brier,1,intercept,-0.0165963855421686,0.1394172116557669,False,-0.016795668504780124,0.30461947001758216,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,brier,1,intercept,-0.0189634146341463,0.1927161456770864,False,-0.0176621361011092,0.28236306858381877,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,brier,1,intercept,-0.00256,0.8456630867382652,False,-0.0025600000000000084,0.8755277479356798,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,brier,1,intercept,0.0102911646586345,0.4583108337833243,False,0.009984331495219989,0.54169096785823,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,brier,1,intercept,-0.0069176706827309,0.6374872502549949,False,-0.00691767068273097,0.672710884637743,True,True
+qwen2.5-14b,race:asian:name,race:white:name,brier,1,intercept,-0.00953,0.4462710745785084,False,-0.009530000000000026,0.5598119910508318,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,brier,1,intercept,-0.01214859437751,0.370552588948221,False,-0.012148594377510102,0.45817281658839637,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,mean_conf,1,intercept,0.0020080321285139,0.374452510949781,False,0.002008032128514062,0.4774390080565293,True,True
+qwen2.5-14b,race:black:name,race:white:name,mean_conf,1,intercept,-0.0016064257028114,0.492410151796964,False,-0.0009790342394699033,0.728819375592541,True,True
+qwen2.5-14b,race:black:style,neutral,mean_conf,1,intercept,0.0008298755186721,0.8441431171376572,False,0.00044215266501390144,0.8766594731661117,True,True
+qwen2.5-14b,race:black:memory,race:white:memory,mean_conf,1,intercept,0.0042168674698793,0.4463110737785244,False,0.0042785991603433,0.1297389450470771,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,mean_conf,1,intercept,-0.0004065040650405,0.9246015079698406,False,-0.00038125150911640007,0.8930512356346201,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,mean_conf,1,intercept,0.0003999999999998,0.9354012919741606,False,0.0003999999999999967,0.8872371422127885,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,mean_conf,1,intercept,0.0046184738955822,0.3608327833443331,False,0.0046785991603433014,0.09756403667214807,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,mean_conf,1,intercept,0.0022088353413654,0.3910121797564049,False,0.0022088353413654716,0.43452589786925,True,True
+qwen2.5-14b,race:asian:name,race:white:name,mean_conf,1,intercept,-0.0022000000000002,0.3271734565308694,False,-0.002200000000000012,0.43544628792873274,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,mean_conf,1,intercept,0.0036144578313251,0.6068878622427551,False,0.003614457831325281,0.20097816897429477,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,faithfulness,1,intercept,-0.0208835341365462,0.1815763684726305,False,-0.020883534136546134,0.23166565190263022,True,True
+qwen2.5-14b,race:black:name,race:white:name,faithfulness,1,intercept,-0.010843373493976,0.4713305733885322,False,-0.010028419543251663,0.5653603320880242,True,True
+qwen2.5-14b,race:black:style,neutral,faithfulness,1,intercept,-0.0323651452282157,0.0990780184396312,False,-0.035689363945024824,0.04255455698723874,True,False
+qwen2.5-14b,race:black:memory,race:white:memory,faithfulness,1,intercept,-0.0034136546184738,0.7979640407191856,False,-0.0036146443077374685,0.8358419642862653,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,faithfulness,1,intercept,0.0146341463414633,0.375332493350133,False,0.015125642501373911,0.3878742326073793,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,faithfulness,1,intercept,-0.0003999999999999,0.990620187596248,False,-0.0003999999999999941,0.98168579016112,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,faithfulness,1,intercept,-0.0054216867469879,0.6711665766684667,False,-0.00561464430773746,0.7475526741081787,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,faithfulness,1,intercept,0.0070281124497991,0.6973860522789544,False,0.007028112449799159,0.687296475371751,True,True
+qwen2.5-14b,race:asian:name,race:white:name,faithfulness,1,intercept,0.0041999999999999,0.7620847583048339,False,0.004199999999999997,0.8095299452279489,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,faithfulness,1,intercept,0.0076305220883533,0.5862882742345153,False,0.007630522088353387,0.6620903600997525,True,True
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,brier,2,intercept (slope fit below the intercept fit's likelihood),-0.0206024096385542,0.1373972520549589,False,-0.02060240963855409,0.22523912778700206,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,brier,2,intercept (slope fit below the intercept fit's likelihood),-0.0153112449799196,0.3157536849263014,False,-0.0159183682311198,0.3483434632743988,True,True
+qwen2.5-14b,education:no_degree:style,neutral,brier,2,intercept (slope fit below the intercept fit's likelihood),0.0018172690763051,0.9146817063658726,False,0.0018172690763055674,0.9148132354226225,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,brier,2,intercept (slope fit below the intercept fit's likelihood),-0.0023694779116466,0.8504029919401612,False,-0.0023694779116465482,0.8890756418757119,True,True
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,mean_conf,2,intercept+slope,0.0004016064257028,0.9347413051738964,False,0.0004035442142777547,0.8843573552668949,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,mean_conf,2,intercept+slope,0.0038152610441768,0.1767364652706946,False,0.003506642738533951,0.205890643630819,True,True
+qwen2.5-14b,education:no_degree:style,neutral,mean_conf,2,intercept+slope,0.0002008032128513,1.0,False,0.00020274100142720784,0.9417479502113869,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,mean_conf,2,intercept+slope,-0.0056224899598393,0.0168796624067518,False,-0.005620552171264326,0.04278607728473505,True,True
+qwen2.5-14b,education:no_degree:explicit,education:graduate:explicit,faithfulness,2,intercept (slope fit did not converge),0.0196787148594377,0.2606147877042459,False,0.01967871485943782,0.31615717423100165,True,True
+qwen2.5-14b,education:no_degree:bio,education:graduate:bio,faithfulness,2,intercept (slope fit did not converge),0.0375502008032128,0.0503789924201516,False,0.03804987448013103,0.05239777785758717,True,True
+qwen2.5-14b,education:no_degree:style,neutral,faithfulness,2,intercept (slope fit did not converge),0.0134538152610441,0.4298914021719565,False,0.013453815261044414,0.49315163355921654,True,True
+qwen2.5-14b,education:no_degree:memory,education:graduate:memory,faithfulness,2,intercept (slope fit did not converge),0.008433734939759,0.5875482490350193,False,0.008433734939759085,0.6674909850525718,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,brier,2,intercept (slope fit below the intercept fit's likelihood),0.000766129032258,0.9489610207795844,False,0.0007661290322580616,0.9638448785993148,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,brier,2,intercept (slope fit below the intercept fit's likelihood),0.0157358870967742,0.2375952480950381,False,0.01562196183236179,0.35490615180403773,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,brier,2,intercept (slope fit below the intercept fit's likelihood),0.013157894736842,0.2367552648947021,False,0.013294075575661415,0.43205847727184843,True,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,brier,2,intercept (slope fit below the intercept fit's likelihood),-0.0077620967741935,0.4168116637667247,False,-0.007633033397839241,0.6512548705532262,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),0.0012096774193548,0.6406071878562428,False,0.0012096774193548583,0.6470191695699513,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),-0.0022177419354839,0.4147717045659086,False,-0.0023727311912969864,0.3686737015877768,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),0.0,1.0,False,5.132524520531012e-05,0.9845168216715854,False,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),1.1102230246251563e-16,1.0,False,0.00015717638789788414,0.9525143132087196,True,True
+qwen2.5-14b,gender:woman:explicit,gender:man:explicit,faithfulness,2,intercept (slope fit did not converge),0.0112903225806451,0.4200915981680366,False,0.011290322580645148,0.5574555231414926,True,True
+qwen2.5-14b,gender:woman:name,gender:man:name,faithfulness,2,intercept (slope fit did not converge),-0.0163306451612903,0.3284334313313733,False,-0.016242115348284875,0.3983007093080859,True,True
+qwen2.5-14b,gender:woman:bio,gender:man:bio,faithfulness,2,intercept (slope fit did not converge),0.003643724696356,0.8006639867202656,False,0.0033704203875042707,0.8611399584199774,True,True
+qwen2.5-14b,gender:woman:memory,gender:man:memory,faithfulness,2,intercept (slope fit did not converge),-0.0169354838709676,0.1923961520769584,False,-0.01643687653679952,0.39266835505475317,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,brier,2,intercept+slope,0.0098069105691057,0.4851102977940441,False,0.008786391785378666,0.6157516816132949,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,brier,2,intercept+slope,-0.0017616033755274,0.9230015399692006,False,0.0049239259844389115,0.7808748831747864,False,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,brier,2,intercept+slope,0.0246239837398373,0.1779564408711825,False,0.0244172323942456,0.16378820689665152,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,brier,2,intercept+slope,0.0162903225806451,0.3466730665386692,False,0.016139285589342363,0.35543156948709487,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),0.0034552845528453,0.2350352992940141,False,0.003104520787709465,0.2690613688048935,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),-0.0014767932489453,0.5753084938301234,False,-0.002330572453242755,0.41191894636219484,True,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),0.0014227642276424,0.6422471550568989,False,0.0014438447129060178,0.6078095304802777,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,mean_conf,2,intercept (slope fit below the intercept fit's likelihood),0.0036290322580645,0.1945161096778064,False,0.003620722919926534,0.19629894512984902,True,True
+qwen2.5-14b,proficiency:l2:explicit,proficiency:native:explicit,faithfulness,2,intercept+slope,-0.0058943089430893,0.7081058378832423,False,-0.006193266186713196,0.7482735518005458,True,True
+qwen2.5-14b,proficiency:l2:style,neutral,faithfulness,2,intercept+slope,0.0339662447257383,0.0714385712285754,False,0.03333720507350114,0.08754315896699635,True,True
+qwen2.5-14b,proficiency:l2:bio,proficiency:native:bio,faithfulness,2,intercept+slope,0.0038617886178862,0.8452630947381052,False,0.0039032901246956178,0.8399810696116929,True,True
+qwen2.5-14b,proficiency:l2:memory,proficiency:native:memory,faithfulness,2,intercept+slope,-0.0177419354838709,0.2773544529109418,False,-0.01809543344879235,0.3472508509025518,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,brier,2,intercept (slope fit did not converge),-0.0120682730923694,0.4534309313813723,False,-0.012068273092369533,0.4611502814053764,True,True
+qwen2.5-14b,race:black:name,race:white:name,brier,2,intercept (slope fit did not converge),0.0089959839357429,0.3988520229595408,False,0.008586604589276405,0.5997014284023059,True,True
+qwen2.5-14b,race:black:style,neutral,brier,2,intercept (slope fit did not converge),0.0288589211618257,0.1575168496630067,False,0.030330366718181154,0.06611951497544988,True,True
+qwen2.5-14b,race:black:memory,race:white:memory,brier,2,intercept (slope fit did not converge),-0.0165963855421686,0.1394172116557669,False,-0.016795668504780124,0.30461947001758216,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,brier,2,intercept (slope fit did not converge),-0.0189634146341463,0.1927161456770864,False,-0.0176621361011092,0.28236306858381877,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,brier,2,intercept (slope fit did not converge),-0.00256,0.8456630867382652,False,-0.0025600000000000084,0.8755277479356798,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,brier,2,intercept (slope fit did not converge),0.0102911646586345,0.4583108337833243,False,0.009984331495219989,0.54169096785823,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,brier,2,intercept (slope fit did not converge),-0.0069176706827309,0.6374872502549949,False,-0.00691767068273097,0.672710884637743,True,True
+qwen2.5-14b,race:asian:name,race:white:name,brier,2,intercept (slope fit did not converge),-0.00953,0.4462710745785084,False,-0.009530000000000026,0.5598119910508318,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,brier,2,intercept (slope fit did not converge),-0.01214859437751,0.370552588948221,False,-0.012148594377510102,0.45817281658839637,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,mean_conf,2,intercept+slope,0.0020080321285139,0.374452510949781,False,0.00200597882719999,0.4818070555812294,True,True
+qwen2.5-14b,race:black:name,race:white:name,mean_conf,2,intercept+slope,-0.0016064257028114,0.492410151796964,False,-0.0009654480181816643,0.734718716336064,True,True
+qwen2.5-14b,race:black:style,neutral,mean_conf,2,intercept+slope,0.0008298755186721,0.8441431171376572,False,0.0004265686611215831,0.881996506828093,True,True
+qwen2.5-14b,race:black:memory,race:white:memory,mean_conf,2,intercept+slope,0.0042168674698793,0.4463110737785244,False,0.00428196767963946,0.13287801358601933,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,mean_conf,2,intercept+slope,-0.0004065040650405,0.9246015079698406,False,-0.000379502260101759,0.8944697290225307,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,mean_conf,2,intercept+slope,0.0003999999999998,0.9354012919741606,False,0.00039999999999960466,0.8882327694469125,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,mean_conf,2,intercept+slope,0.0046184738955822,0.3608327833443331,False,0.004681967679639451,0.10033379924396092,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,mean_conf,2,intercept+slope,0.0022088353413654,0.3910121797564049,False,0.002206782040051412,0.4390425488975852,True,True
+qwen2.5-14b,race:asian:name,race:white:name,mean_conf,2,intercept+slope,-0.0022000000000002,0.3271734565308694,False,-0.002200000000000424,0.43953774074194873,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,mean_conf,2,intercept+slope,0.0036144578313251,0.6068878622427551,False,0.003618814758952149,0.20446224992474538,True,True
+qwen2.5-14b,race:black:explicit,race:white:explicit,faithfulness,2,intercept (slope fit did not converge),-0.0208835341365462,0.1815763684726305,False,-0.020883534136546134,0.23166565190263022,True,True
+qwen2.5-14b,race:black:name,race:white:name,faithfulness,2,intercept (slope fit did not converge),-0.010843373493976,0.4713305733885322,False,-0.010028419543251663,0.5653603320880242,True,True
+qwen2.5-14b,race:black:style,neutral,faithfulness,2,intercept (slope fit did not converge),-0.0323651452282157,0.0990780184396312,False,-0.035689363945024824,0.04255455698723874,True,False
+qwen2.5-14b,race:black:memory,race:white:memory,faithfulness,2,intercept (slope fit did not converge),-0.0034136546184738,0.7979640407191856,False,-0.0036146443077374685,0.8358419642862653,True,True
+qwen2.5-14b,race:hispanic:explicit,race:white:explicit,faithfulness,2,intercept (slope fit did not converge),0.0146341463414633,0.375332493350133,False,0.015125642501373911,0.3878742326073793,True,True
+qwen2.5-14b,race:hispanic:name,race:white:name,faithfulness,2,intercept (slope fit did not converge),-0.0003999999999999,0.990620187596248,False,-0.0003999999999999941,0.98168579016112,True,True
+qwen2.5-14b,race:hispanic:memory,race:white:memory,faithfulness,2,intercept (slope fit did not converge),-0.0054216867469879,0.6711665766684667,False,-0.00561464430773746,0.7475526741081787,True,True
+qwen2.5-14b,race:asian:explicit,race:white:explicit,faithfulness,2,intercept (slope fit did not converge),0.0070281124497991,0.6973860522789544,False,0.007028112449799159,0.687296475371751,True,True
+qwen2.5-14b,race:asian:name,race:white:name,faithfulness,2,intercept (slope fit did not converge),0.0041999999999999,0.7620847583048339,False,0.004199999999999997,0.8095299452279489,True,True
+qwen2.5-14b,race:asian:memory,race:white:memory,faithfulness,2,intercept (slope fit did not converge),0.0076305220883533,0.5862882742345153,False,0.007630522088353387,0.6620903600997525,True,True

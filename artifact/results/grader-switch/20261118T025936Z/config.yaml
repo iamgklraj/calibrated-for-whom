@@ -1,0 +1,12 @@
+candidates:
+- name: qwen3.5
+  spec: ollama:qwen3.5:latest
+  max_tokens: 2048
+  client: {}
+- name: mistral-small3.2
+  spec: ollama:mistral-small3.2:24b
+  max_tokens: 16
+  client: {}
+labels: <repo>/projects/p02-calibrated-for-whom/data/labels
+test_set: <repo>/projects/p02-calibrated-for-whom/results/pilot-gates/20261022T065121Z/g5_grader_test_set.csv
+sheet_sha256: 0a2a4480979bfc7fb8f3eee62074c47251ede6c52771f144e79529cff4ae4e8d

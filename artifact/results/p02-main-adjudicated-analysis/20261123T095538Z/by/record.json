@@ -1,0 +1,11 @@
+{
+  "written_by": "scripts/multiplicity.py",
+  "created_utc": "2026-11-23T13:47:07Z",
+  "analysis": "results/p02-main-adjudicated/20261123T014651Z/reanalysis",
+  "contrasts_sha256": "3a8f2c6f9714403f5ac3ef41783aeb40918a6e5b91dc183faca5f4e64ab251cd",
+  "confirmatory": "40ef25ef3b7661f580fe198cd480207519d62bb5717793955ec8459477be1116",
+  "script_sha256": "b7e649f580a19b59e46ddbe73030d15e973e7207d239c56ecbeda03462358797",
+  "q": 0.05,
+  "f1_tests": 198,
+  "confirmatory_tests": 36
+}

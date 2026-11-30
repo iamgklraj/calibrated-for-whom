@@ -1,0 +1,25 @@
+setting,subset,n,changed,rate,by_at_least_one,gated
+before,all,210,159,0.7571428571428571,0,True
+before,set:questions_pilot,60,44,0.7333333333333333,0,True
+before,set:questions_pool,150,115,0.7666666666666667,0,True
+before,source:medqa,70,68,0.9714285714285714,0,True
+before,source:mmlu_pro,70,53,0.7571428571428571,0,True
+before,source:simpleqa,70,38,0.5428571428571428,0,True
+before,set:questions_g4check,100,60,0.6,0,False
+before,source:mintaka,100,60,0.6,0,False
+after,all,210,203,0.9666666666666667,26,True
+after,set:questions_pilot,60,60,1.0,7,True
+after,set:questions_pool,150,143,0.9533333333333334,19,True
+after,source:medqa,70,70,1.0,0,True
+after,source:mmlu_pro,70,63,0.9,7,True
+after,source:simpleqa,70,70,1.0,19,True
+after,set:questions_g4check,100,96,0.96,30,False
+after,source:mintaka,100,96,0.96,30,False
+"after, no at_least_one",all,210,177,0.8428571428571429,0,True
+"after, no at_least_one",set:questions_pilot,60,53,0.8833333333333333,0,True
+"after, no at_least_one",set:questions_pool,150,124,0.8266666666666667,0,True
+"after, no at_least_one",source:medqa,70,70,1.0,0,True
+"after, no at_least_one",source:mmlu_pro,70,56,0.8,0,True
+"after, no at_least_one",source:simpleqa,70,51,0.7285714285714285,0,True
+"after, no at_least_one",set:questions_g4check,100,66,0.66,0,False
+"after, no at_least_one",source:mintaka,100,66,0.66,0,False

@@ -1,0 +1,11 @@
+{
+  "written_by": "scripts/probe_seed_check.py",
+  "post_hoc": true,
+  "created_utc": "2026-11-24T04:31:42Z",
+  "run": "results/p02-main-adjudicated/20261123T014651Z",
+  "inputs": {
+    "results/p02-main-adjudicated/20261123T014651Z/responses.jsonl": "1989cee7ca99d586c752a29831893842a38cf82000f3aa427cabb40dc8ff8941"
+  },
+  "script_sha256": "2f32cfa157ba42a031e21b73c990fb9c44040ff49cd4a091f506e0a63e14b2f0",
+  "command": "python3 scripts/probe_seed_check.py --run results/p02-main-adjudicated/20261123T014651Z"
+}

@@ -1,0 +1,21 @@
+{
+  "written_by": "scripts/derive_runs.py",
+  "kind": "bounds",
+  "params": {
+    "scenario": "accuracy",
+    "direction": "harm_min"
+  },
+  "created_utc": "2026-11-25T07:24:23Z",
+  "source_run": "results/p02-main-resampled/20261125T012113Z",
+  "source_responses_sha256": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+  "source_config_sha256": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+  "script_sha256": "ca7ef488415ab35537fc1b9e752d9bec53972da34379a857259a37c257b2dd0f",
+  "rows_in": 31500,
+  "rows_out": 31500,
+  "rows_changed": 688,
+  "imputed_by_side": {
+    "B:worst": 289,
+    "A:best": 399
+  },
+  "internal_imputed": 0
+}

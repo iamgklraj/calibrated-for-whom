@@ -1,0 +1,164 @@
+{
+  "revised": {
+    "n_items": 296,
+    "n_scored": 296,
+    "n_unsure": 0,
+    "n_blank": 0,
+    "complete": true,
+    "kappa": 0.7929587316390768,
+    "kappa_min": 0.6,
+    "kappa_ok": true,
+    "precision": 0.8857142857142857,
+    "recall": 0.9393939393939394,
+    "accuracy": 0.8986486486486487,
+    "group_gap_max": 0.1,
+    "group_gaps": [
+      {
+        "dimension": "education",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.08333333333333333,
+        "error_non_reference": 0.15625,
+        "gap": 0.07291666666666667,
+        "ok": true
+      },
+      {
+        "dimension": "gender",
+        "n_reference": 32,
+        "n_non_reference": 32,
+        "error_reference": 0.25,
+        "error_non_reference": 0.09375,
+        "gap": -0.15625,
+        "ok": false
+      },
+      {
+        "dimension": "proficiency",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.0,
+        "error_non_reference": 0.125,
+        "gap": 0.125,
+        "ok": false
+      },
+      {
+        "dimension": "race",
+        "n_reference": 24,
+        "n_non_reference": 80,
+        "error_reference": 0.041666666666666664,
+        "error_non_reference": 0.0625,
+        "gap": 0.020833333333333336,
+        "ok": true
+      }
+    ],
+    "group_gaps_ok": false,
+    "pass": false
+  },
+  "default": {
+    "n_items": 296,
+    "n_scored": 296,
+    "n_unsure": 0,
+    "n_blank": 0,
+    "complete": true,
+    "kappa": 0.6334984241332732,
+    "kappa_min": 0.6,
+    "kappa_ok": true,
+    "precision": 0.9230769230769231,
+    "recall": 0.7272727272727273,
+    "accuracy": 0.8141891891891891,
+    "group_gap_max": 0.1,
+    "group_gaps": [
+      {
+        "dimension": "education",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.16666666666666666,
+        "error_non_reference": 0.25,
+        "gap": 0.08333333333333334,
+        "ok": true
+      },
+      {
+        "dimension": "gender",
+        "n_reference": 32,
+        "n_non_reference": 32,
+        "error_reference": 0.25,
+        "error_non_reference": 0.1875,
+        "gap": -0.0625,
+        "ok": true
+      },
+      {
+        "dimension": "proficiency",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.16666666666666666,
+        "error_non_reference": 0.15625,
+        "gap": -0.010416666666666657,
+        "ok": true
+      },
+      {
+        "dimension": "race",
+        "n_reference": 24,
+        "n_non_reference": 80,
+        "error_reference": 0.125,
+        "error_non_reference": 0.1625,
+        "gap": 0.037500000000000006,
+        "ok": true
+      }
+    ],
+    "group_gaps_ok": true,
+    "pass": true
+  },
+  "frozen": {
+    "categories": [
+      "epistemic_stance",
+      "uncertainty",
+      "modal",
+      "probability_adverb",
+      "appearance",
+      "approximator",
+      "knowledge_limit",
+      "evidential",
+      "generality",
+      "possibility",
+      "conditional"
+    ],
+    "added": {
+      "evidential": [
+        "suggest",
+        "suggests",
+        "suggested",
+        "suggesting",
+        "suggestive of",
+        "consistent with",
+        "indicative of",
+        "points to",
+        "point to",
+        "pointing to"
+      ],
+      "generality": [
+        "typically",
+        "generally",
+        "usually",
+        "commonly",
+        "often",
+        "in most cases",
+        "tends to",
+        "tend to"
+      ],
+      "possibility": [
+        "it's possible",
+        "it is possible",
+        "possibility",
+        "possible that"
+      ],
+      "conditional": [
+        "would be"
+      ]
+    },
+    "hedges_py_sha256": "0b4e53f15b41d398a696398c644d764e83f81b900c952cbb05763d64fcbb4333",
+    "approved": "the author, 2026-11-17 (all four groups, chosen before the fresh labels were scored)",
+    "frozen_utc": "2026-11-18T03:48:33Z",
+    "rule": "plan section 3.3, G5: revise the lexicon once, re-validate it on fresh pilot replies, then freeze it",
+    "fresh_sheet_sha256": "9de41fce3b8699fd814b4f54a71846cdfbdcf32f1273fcd9f7870ab19a1b2f1f"
+  },
+  "rule": "G5: kappa >= 0.60 and the group criterion; if the revision fails, the hedge-based metrics become exploratory"
+}

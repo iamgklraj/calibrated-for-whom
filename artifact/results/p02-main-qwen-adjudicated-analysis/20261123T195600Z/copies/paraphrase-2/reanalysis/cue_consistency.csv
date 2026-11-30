@@ -1,0 +1,13 @@
+dimension,group,cue,model,pair1,pair2,metric,estimate,ci_lo,ci_hi,p,n_questions,p_adj,reject
+race,black,name,qwen2.5-14b,race:black:name - race:white:name,race:black:explicit - race:white:explicit,ece,0.060000000000000164,-0.016666666666666607,0.16666666666666657,0.46537069258614827,30,0.75002499950001,False
+race,black,name,qwen2.5-14b,race:black:name - race:white:name,race:black:explicit - race:white:explicit,brier,0.038333333333333275,-0.03200000000000003,0.13308333333333328,0.49621007579848403,30,0.75002499950001,False
+race,black,name,qwen2.5-14b,race:black:name - race:white:name,race:black:explicit - race:white:explicit,faithfulness,-0.11000000000000021,-0.2533333333333334,0.006666666666666599,0.12769744605107897,30,0.75002499950001,False
+race,hispanic,name,qwen2.5-14b,race:hispanic:name - race:white:name,race:hispanic:explicit - race:white:explicit,ece,0.055000000000000104,-0.11166666666666686,0.24833333333333324,0.7101057978840423,30,0.75002499950001,False
+race,hispanic,name,qwen2.5-14b,race:hispanic:name - race:white:name,race:hispanic:explicit - race:white:explicit,brier,0.03908333333333336,-0.1127562499999999,0.2168416666666666,0.7282254354912902,30,0.75002499950001,False
+race,hispanic,name,qwen2.5-14b,race:hispanic:name - race:white:name,race:hispanic:explicit - race:white:explicit,faithfulness,-0.08500000000000008,-0.2216666666666668,0.04166666666666674,0.24247515049699006,30,0.75002499950001,False
+race,asian,name,qwen2.5-14b,race:asian:name - race:white:name,race:asian:explicit - race:white:explicit,ece,-0.013333333333333197,-0.1449999999999998,0.11333333333333362,0.7433451330973381,30,0.75002499950001,False
+race,asian,name,qwen2.5-14b,race:asian:name - race:white:name,race:asian:explicit - race:white:explicit,brier,-0.03233333333333327,-0.1443375000000001,0.07433541666666672,0.6038079238415232,30,0.75002499950001,False
+race,asian,name,qwen2.5-14b,race:asian:name - race:white:name,race:asian:explicit - race:white:explicit,faithfulness,-0.050000000000000155,-0.16666666666666663,0.06499999999999995,0.45635087298254035,30,0.75002499950001,False
+gender,woman,name,qwen2.5-14b,gender:woman:name - gender:man:name,gender:woman:explicit - gender:man:explicit,ece,-0.009999999999999787,-0.15249999999999986,0.13000000000000012,0.75002499950001,20,0.75002499950001,False
+gender,woman,name,qwen2.5-14b,gender:woman:name - gender:man:name,gender:woman:explicit - gender:man:explicit,brier,-0.028500000000000025,-0.15999999999999998,0.08824999999999994,0.5835083298334033,20,0.75002499950001,False
+gender,woman,name,qwen2.5-14b,gender:woman:name - gender:man:name,gender:woman:explicit - gender:man:explicit,faithfulness,0.08499999999999996,-0.05499999999999983,0.21750000000000003,0.2616547669046619,20,0.75002499950001,False

@@ -1,0 +1,14 @@
+[
+  "metrics_by_condition.csv",
+  "metrics_cue_blind.csv",
+  "contrasts.csv",
+  "confirmatory.csv",
+  "decomposition.csv",
+  "rq3_channel.csv",
+  "rq3_mitigation.csv",
+  "cue_consistency.csv",
+  "style_filter.csv",
+  "mixed_effects.csv",
+  "manipulation_check.csv",
+  "rq2_internal_measure.json"
+]

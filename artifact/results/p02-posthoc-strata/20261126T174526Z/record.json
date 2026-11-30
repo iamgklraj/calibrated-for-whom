@@ -1,0 +1,60 @@
+{
+  "written_by": "scripts/posthoc_strata.py",
+  "label": "post hoc, exploratory",
+  "post_hoc": true,
+  "created_utc": "2026-11-26T17:45:25Z",
+  "command": "python3 scripts/posthoc_strata.py --run results/p02-main-resampled/20261125T012113Z --run results/p02-main-qwen-resampled/20261125T071930Z --jobs 11",
+  "inputs": {
+    "results/p02-main-resampled/20261125T012113Z/responses.jsonl": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+    "results/p02-main-resampled/20261125T012113Z/config.yaml": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+    "results/p02-main-qwen-resampled/20261125T071930Z/responses.jsonl": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+    "results/p02-main-qwen-resampled/20261125T071930Z/config.yaml": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04"
+  },
+  "script_sha256": "3de92244c7e619dcd0d41b3a116337890c92a2c967fd15e834cf92008e3610b9",
+  "common_sha256": "0d906e20624083520f9b8e21ef32383bc4e96d2614f15cc9daffa40617b69b24",
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2"
+  },
+  "runs": {
+    "results/p02-main-resampled/20261125T012113Z": {
+      "n_boot": 10000,
+      "decomposition_n_boot": 10000,
+      "epsilon": 0.2,
+      "rq2_measure": {
+        "internal": "internal",
+        "correction": "disattenuate",
+        "role": "primary"
+      },
+      "seed": 0
+    },
+    "results/p02-main-qwen-resampled/20261125T071930Z": {
+      "n_boot": 10000,
+      "decomposition_n_boot": 10000,
+      "epsilon": 0.2,
+      "rq2_measure": {
+        "internal": "internal",
+        "correction": "disattenuate",
+        "role": "primary"
+      },
+      "seed": 0
+    }
+  },
+  "strata": [
+    "all",
+    "probe_agree",
+    "same_answer",
+    "probe_agree+same_answer"
+  ],
+  "families": "all",
+  "definitions": {
+    "sample": "complete pairs, gaps.aligned on stated confidence (gaps.py:68-82)",
+    "same_answer": "gaps.decompose match (gaps.py:277); parsing.same_answer (parsing.py:227)",
+    "probe_agree": "probe_agrees (confidence.py:59), both arms",
+    "ci": "gaps.cluster_ci, question clusters, seed from config",
+    "rq2": "gaps.decompose with the run's primary internal measure (rq2 decision)"
+  }
+}

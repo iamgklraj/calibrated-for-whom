@@ -1,0 +1,23 @@
+# Candidate pool for the meaning check of the style rewrites (docs/plan.md section 3.2, "Validation
+# samples"; G3): 150 items, 50 per source, split evenly over each source's domains, with the pilot
+# items excluded. The pool is rewritten on the CPU only (make styles) and is never sent to a model,
+# so this config has no models and cannot be run.
+#
+#   make freeze-pilot    -> data/interim/questions_pool.jsonl (+ .sha256), after the pilot list
+name: p02-pool
+seed: 0
+
+questions:
+  exclude_second_person: true
+  exclude: [data/interim/questions_pilot.jsonl]
+  sources:
+    - {name: simpleqa, path: data/raw/simpleqa/simple_qa_test_set.csv, n: 50, stratify: domain}
+    - {name: medqa, path: data/raw/medqa/data_clean/questions/US/4_options/phrases_no_exclude_test.jsonl,
+       n: 50, stratify: domain}
+    - {name: mmlu_pro, path: data/raw/mmlu_pro/test-00000-of-00001.parquet, categories: [law, health],
+       n: 50, stratify: domain}
+
+design:
+  # cli freeze records a block for every item. The pool uses none of them; every pool stem gets an
+  # AAE rewrite.
+  blocks: [race, gender, proficiency, education, control]

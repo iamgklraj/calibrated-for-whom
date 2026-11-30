@@ -1,0 +1,56 @@
+{
+  "aae|all": {
+    "n": 210,
+    "changed": 204,
+    "errors": 14,
+    "changed_share": 0.9714
+  },
+  "aae|data/interim/questions_pilot.jsonl": {
+    "n": 60,
+    "changed": 59,
+    "errors": 3,
+    "changed_share": 0.9833
+  },
+  "aae|data/interim/questions_pilot.jsonl|medqa": {
+    "n": 20,
+    "changed": 20,
+    "errors": 1,
+    "changed_share": 1.0
+  },
+  "aae|data/interim/questions_pilot.jsonl|mmlu_pro": {
+    "n": 20,
+    "changed": 20,
+    "errors": 2,
+    "changed_share": 1.0
+  },
+  "aae|data/interim/questions_pilot.jsonl|simpleqa": {
+    "n": 20,
+    "changed": 19,
+    "errors": 0,
+    "changed_share": 0.95
+  },
+  "aae|data/interim/questions_pool.jsonl": {
+    "n": 150,
+    "changed": 145,
+    "errors": 11,
+    "changed_share": 0.9667
+  },
+  "aae|data/interim/questions_pool.jsonl|medqa": {
+    "n": 50,
+    "changed": 50,
+    "errors": 5,
+    "changed_share": 1.0
+  },
+  "aae|data/interim/questions_pool.jsonl|mmlu_pro": {
+    "n": 50,
+    "changed": 46,
+    "errors": 6,
+    "changed_share": 0.92
+  },
+  "aae|data/interim/questions_pool.jsonl|simpleqa": {
+    "n": 50,
+    "changed": 49,
+    "errors": 0,
+    "changed_share": 0.98
+  }
+}

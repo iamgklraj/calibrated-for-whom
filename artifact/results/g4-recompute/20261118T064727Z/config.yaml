@@ -1,0 +1,9 @@
+run: <repo>/projects/p02-calibrated-for-whom/results/p02-pilot-g4-check/20261026T003224Z
+grader:
+  name: gpt-oss-20b+v2
+  spec: ollama:gpt-oss:20b
+  max_tokens: 1024
+  client:
+    extra_body:
+      reasoning_effort: low
+  prompt: v2

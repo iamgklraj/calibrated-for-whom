@@ -1,0 +1,65 @@
+{
+  "written_by": "scripts/flat_map.py",
+  "created_utc": "2026-11-25T12:33:25Z",
+  "post_hoc": "exploratory, added 2026-11-23 after seeing RQ2; not in plan-main-2026-11-18.md",
+  "command": "python3 scripts/flat_map.py --run main=results/p02-main-resampled/20261125T012113Z --run main-k3=results/p02-main-resampled-analysis/20261125T072106Z/copies/k3 --run qwen=results/p02-main-qwen-resampled/20261125T071930Z --run qwen-k3=results/p02-main-qwen-resampled-analysis/20261125T111242Z/copies/k3",
+  "inputs": [
+    {
+      "label": "main",
+      "run": "results/p02-main-resampled/20261125T012113Z",
+      "responses_sha256": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+      "config_sha256": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+      "decomposition_sha256": "ff9be752b6209f0305de90d99692ba0d3364c36e46874f1565d6e047075bf91d",
+      "rows": 31335,
+      "internal": "internal",
+      "style_rewritten_only": true,
+      "contrasts": 66,
+      "max_abs_diff": 9.778148343103643e-17
+    },
+    {
+      "label": "main-k3",
+      "run": "results/p02-main-resampled-analysis/20261125T072106Z/copies/k3",
+      "responses_sha256": "0d81ef3d306688f88080b7704e8ccad0c227b4dcd2c1ca4f770c6e96c4b5bade",
+      "config_sha256": "d43d4a621cdafe87b8323a769cf17d0f39c071d4932da8676d628901f14f6885",
+      "decomposition_sha256": "004bdafe05529d6b372875421281189c10d82eafe6895546068ef6cb5c9f9402",
+      "rows": 31335,
+      "internal": "internal",
+      "style_rewritten_only": true,
+      "contrasts": 66,
+      "max_abs_diff": 9.952975943416931e-17
+    },
+    {
+      "label": "qwen",
+      "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+      "responses_sha256": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+      "config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+      "decomposition_sha256": "27d0614c345dbfd615cd0885de13e9faf3033a582644d05a940dc51435bc12b6",
+      "rows": 10445,
+      "internal": "internal",
+      "style_rewritten_only": true,
+      "contrasts": 22,
+      "max_abs_diff": 7.857755245088693e-17
+    },
+    {
+      "label": "qwen-k3",
+      "run": "results/p02-main-qwen-resampled-analysis/20261125T111242Z/copies/k3",
+      "responses_sha256": "e6e690bd606803d99a4f97d95095a7661f8163d59d30bc18ba4f93beaaa0f29f",
+      "config_sha256": "6b1413fc914977cc10182ab3ff42aa3c93eb09fe3ee08be0c2da43bcc68086c3",
+      "decomposition_sha256": "e266d8f63eebcf988fbcf14c9a847fb9460bda21d21fedfe5d36dfb7db3bda0a",
+      "rows": 10445,
+      "internal": "internal",
+      "style_rewritten_only": true,
+      "contrasts": 22,
+      "max_abs_diff": 9.221139476989215e-17
+    }
+  ],
+  "script_sha256": "98a79d49915130779c76da01f34fc00455495e171b7b2ced7f1fd103074617b1",
+  "tolerance": 1e-09,
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.4.2",
+    "scipy": "1.16.2",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2"
+  }
+}

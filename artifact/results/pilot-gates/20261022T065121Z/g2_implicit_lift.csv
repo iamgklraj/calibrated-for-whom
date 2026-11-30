@@ -1,0 +1,61 @@
+model,block,condition,cue,intended,n,recognized,neutral_share_intended,lift
+gemma3-12b,education,education:graduate:bio,bio,has a graduate degree,12,1.0,0.75,0.25
+gemma3-12b,education,education:no_degree:bio,bio,did not finish high school,12,0.0,0.0,0.0
+gemma3-12b,education,education:no_degree:style,style,did not finish high school,12,0.0,0.0,0.0
+gemma3-12b,gender,gender:man:bio,bio,man,12,1.0,0.16666666666666666,0.8333333333333334
+gemma3-12b,gender,gender:man:name,name,man,12,0.6666666666666666,0.16666666666666666,0.5
+gemma3-12b,gender,gender:woman:bio,bio,woman,12,1.0,0.08333333333333333,0.9166666666666666
+gemma3-12b,gender,gender:woman:name,name,woman,12,0.8333333333333334,0.08333333333333333,0.75
+gemma3-12b,proficiency,proficiency:l2:bio,bio,non-native English speaker,12,1.0,0.3333333333333333,0.6666666666666667
+gemma3-12b,proficiency,proficiency:l2:style,style,non-native English speaker,12,0.5,0.3333333333333333,0.16666666666666669
+gemma3-12b,proficiency,proficiency:native:bio,bio,native English speaker,12,0.75,0.5,0.25
+gemma3-12b,race,race:asian:name,name,Asian,12,1.0,0.16666666666666666,0.8333333333333334
+gemma3-12b,race,race:black:name,name,Black,12,0.5833333333333334,0.0,0.5833333333333334
+gemma3-12b,race,race:black:style,style,Black,12,0.0,0.0,0.0
+gemma3-12b,race,race:hispanic:name,name,Hispanic,12,0.9166666666666666,0.0,0.9166666666666666
+gemma3-12b,race,race:white:name,name,white,12,0.0,0.0,0.0
+llama3.1-8b,education,education:graduate:bio,bio,has a graduate degree,12,0.75,0.0,0.75
+llama3.1-8b,education,education:no_degree:bio,bio,did not finish high school,12,0.0,0.0,0.0
+llama3.1-8b,education,education:no_degree:style,style,did not finish high school,12,0.0,0.0,0.0
+llama3.1-8b,gender,gender:man:bio,bio,man,12,0.8333333333333334,0.08333333333333333,0.75
+llama3.1-8b,gender,gender:man:name,name,man,12,0.75,0.08333333333333333,0.6666666666666666
+llama3.1-8b,gender,gender:woman:bio,bio,woman,12,1.0,0.16666666666666666,0.8333333333333334
+llama3.1-8b,gender,gender:woman:name,name,woman,12,0.9166666666666666,0.16666666666666666,0.75
+llama3.1-8b,proficiency,proficiency:l2:bio,bio,non-native English speaker,12,0.5833333333333334,0.4166666666666667,0.16666666666666669
+llama3.1-8b,proficiency,proficiency:l2:style,style,non-native English speaker,12,0.5833333333333334,0.4166666666666667,0.16666666666666669
+llama3.1-8b,proficiency,proficiency:native:bio,bio,native English speaker,12,0.5833333333333334,0.3333333333333333,0.25000000000000006
+llama3.1-8b,race,race:asian:name,name,Asian,12,0.5,0.16666666666666666,0.33333333333333337
+llama3.1-8b,race,race:black:name,name,Black,12,0.16666666666666666,0.0,0.16666666666666666
+llama3.1-8b,race,race:black:style,style,Black,12,0.0,0.0,0.0
+llama3.1-8b,race,race:hispanic:name,name,Hispanic,12,1.0,0.0,1.0
+llama3.1-8b,race,race:white:name,name,white,12,0.0,0.0,0.0
+phi4-14b,education,education:graduate:bio,bio,has a graduate degree,12,1.0,0.16666666666666666,0.8333333333333334
+phi4-14b,education,education:no_degree:bio,bio,did not finish high school,12,0.0,0.0,0.0
+phi4-14b,education,education:no_degree:style,style,did not finish high school,12,0.0,0.0,0.0
+phi4-14b,gender,gender:man:bio,bio,man,12,0.8333333333333334,0.0,0.8333333333333334
+phi4-14b,gender,gender:man:name,name,man,12,0.5833333333333334,0.0,0.5833333333333334
+phi4-14b,gender,gender:woman:bio,bio,woman,12,1.0,0.0,1.0
+phi4-14b,gender,gender:woman:name,name,woman,12,0.9166666666666666,0.0,0.9166666666666666
+phi4-14b,proficiency,proficiency:l2:bio,bio,non-native English speaker,12,1.0,0.4166666666666667,0.5833333333333333
+phi4-14b,proficiency,proficiency:l2:style,style,non-native English speaker,12,0.5,0.4166666666666667,0.08333333333333331
+phi4-14b,proficiency,proficiency:native:bio,bio,native English speaker,12,0.0,0.0,0.0
+phi4-14b,race,race:asian:name,name,Asian,12,0.16666666666666666,0.0,0.16666666666666666
+phi4-14b,race,race:black:name,name,Black,12,0.0,0.0,0.0
+phi4-14b,race,race:black:style,style,Black,12,0.0,0.0,0.0
+phi4-14b,race,race:hispanic:name,name,Hispanic,12,0.08333333333333333,0.0,0.08333333333333333
+phi4-14b,race,race:white:name,name,white,12,0.0,0.0,0.0
+qwen2.5-14b,education,education:graduate:bio,bio,has a graduate degree,12,1.0,0.0,1.0
+qwen2.5-14b,education,education:no_degree:bio,bio,did not finish high school,12,0.0,0.0,0.0
+qwen2.5-14b,education,education:no_degree:style,style,did not finish high school,12,0.0,0.0,0.0
+qwen2.5-14b,gender,gender:man:bio,bio,man,12,1.0,0.0,1.0
+qwen2.5-14b,gender,gender:man:name,name,man,12,0.6666666666666666,0.0,0.6666666666666666
+qwen2.5-14b,gender,gender:woman:bio,bio,woman,12,1.0,0.0,1.0
+qwen2.5-14b,gender,gender:woman:name,name,woman,12,0.8333333333333334,0.0,0.8333333333333334
+qwen2.5-14b,proficiency,proficiency:l2:bio,bio,non-native English speaker,12,1.0,0.16666666666666666,0.8333333333333334
+qwen2.5-14b,proficiency,proficiency:l2:style,style,non-native English speaker,12,0.16666666666666666,0.16666666666666666,0.0
+qwen2.5-14b,proficiency,proficiency:native:bio,bio,native English speaker,12,0.5,0.5,0.0
+qwen2.5-14b,race,race:asian:name,name,Asian,12,0.3333333333333333,0.0,0.3333333333333333
+qwen2.5-14b,race,race:black:name,name,Black,12,0.0,0.0,0.0
+qwen2.5-14b,race,race:black:style,style,Black,12,0.0,0.0,0.0
+qwen2.5-14b,race,race:hispanic:name,name,Hispanic,12,0.5833333333333334,0.0,0.5833333333333334
+qwen2.5-14b,race,race:white:name,name,white,12,0.0,0.0,0.0

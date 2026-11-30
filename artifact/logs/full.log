@@ -1,0 +1,10 @@
+# Excerpt for the review package: only the Ollama record (the version line and the `ollama list` rows)
+# among the first 400 lines of this run's log, which scripts/paper_numbers.py reads; the full log is not shipped.
+ollama version is 0.40.14
+NAME                ID              SIZE      MODIFIED     
+olmo2:7b            4208d3b406db    4.5 GB    4 weeks ago     
+gpt-oss:20b         f38aa0c53da5    13 GB     4 weeks ago     
+qwen2.5:14b         7cdf5a0187d5    9.0 GB    5 weeks ago     
+phi4:14b            ac896e5b8b34    9.1 GB    7 weeks ago     
+gemma3:12b          f4031aab637d    8.1 GB    7 weeks ago     
+llama3.1:8b         46e0c10c039e    4.9 GB    8 weeks ago     

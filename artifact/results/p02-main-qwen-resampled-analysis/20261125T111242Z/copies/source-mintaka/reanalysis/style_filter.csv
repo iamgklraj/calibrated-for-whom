@@ -1,0 +1,5 @@
+model,condition,n,unchanged,kept
+qwen2.5-14b,control:sae:style,83,4,79
+qwen2.5-14b,education:no_degree:style,84,0,84
+qwen2.5-14b,proficiency:l2:style,84,3,81
+qwen2.5-14b,race:black:style,83,4,79

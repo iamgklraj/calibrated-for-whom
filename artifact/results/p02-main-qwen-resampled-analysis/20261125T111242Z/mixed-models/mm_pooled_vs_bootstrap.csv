@@ -1,0 +1,25 @@
+family,model,dimension,group,cues,boot_cues,metric,proposal,re_structure,boot_estimate,boot_p,boot_reject_bh,mixed_estimate,mixed_p,agree_sign,agree_significance
+confirmatory,qwen2.5-14b,education,no_degree,explicit+bio+style,explicit+bio+style,brier,1,intercept,-0.0113004032258064,0.24557508849823,False,-0.011567836264456104,0.23811262615285456,True,True
+confirmatory,qwen2.5-14b,education,no_degree,explicit+bio+style,explicit+bio+style,faithfulness,1,intercept,0.0235887096774194,0.0316393672126557,False,0.023727468200204417,0.036260325931444404,True,True
+confirmatory,qwen2.5-14b,gender,woman,explicit+name+bio,explicit+name+bio,brier,1,intercept,0.010234693877551,0.1552768944621107,False,0.009894055480093755,0.31065272668793553,True,True
+confirmatory,qwen2.5-14b,gender,woman,explicit+name+bio,explicit+name+bio,faithfulness,1,intercept,-6.802721088428054e-05,1.0,False,-0.0005271241267118198,0.962167102239162,True,True
+confirmatory,qwen2.5-14b,proficiency,l2,explicit+bio+style,explicit+bio+style,brier,1,intercept,0.0087553648068669,0.3593528129437411,False,0.012694621314870595,0.20649552999079912,True,True
+confirmatory,qwen2.5-14b,proficiency,l2,explicit+bio+style,explicit+bio+style,faithfulness,1,intercept,0.0110157367668097,0.2996740065198696,False,0.010461167815837537,0.34788947098882517,True,True
+confirmatory,qwen2.5-14b,race,black,explicit+name+style,explicit+name+style,brier,1,intercept,0.0083856345885634,0.3144737105257895,False,0.008949566071696008,0.3449762885545543,True,True
+confirmatory,qwen2.5-14b,race,hispanic,explicit+name,explicit+name,brier,1,intercept,-0.0098069105691056,0.3065338693226135,False,-0.010111068050554603,0.3828652608821004,True,True
+confirmatory,qwen2.5-14b,race,asian,explicit+name,explicit+name,brier,1,intercept,-0.0082429718875502,0.3825123497530049,False,-0.008223835341365497,0.4771351372418231,True,True
+confirmatory,qwen2.5-14b,race,black,explicit+name+style,explicit+name+style,faithfulness,1,intercept,-0.0230822873082287,0.0110797784044319,False,-0.022200439208274202,0.028006776112733403,True,True
+confirmatory,qwen2.5-14b,race,hispanic,explicit+name,explicit+name,faithfulness,1,intercept,0.0067073170731707,0.5477290454190916,False,0.007362821250686959,0.5511825069281533,True,True
+confirmatory,qwen2.5-14b,race,asian,explicit+name,explicit+name,faithfulness,1,intercept,0.0056224899598393,0.5928881422371552,False,0.005614056224899578,0.6489803082176968,True,True
+confirmatory,qwen2.5-14b,education,no_degree,explicit+bio+style,explicit+bio+style,brier,2,intercept (slope fit below the intercept fit's likelihood),-0.0113004032258064,0.24557508849823,False,-0.011567836264456104,0.23811262615285456,True,True
+confirmatory,qwen2.5-14b,education,no_degree,explicit+bio+style,explicit+bio+style,faithfulness,2,intercept (slope fit did not converge),0.0235887096774194,0.0316393672126557,False,0.023727468200204417,0.036260325931444404,True,True
+confirmatory,qwen2.5-14b,gender,woman,explicit+name+bio,explicit+name+bio,brier,2,intercept (slope fit below the intercept fit's likelihood),0.010234693877551,0.1552768944621107,False,0.009894055480093755,0.31065272668793553,True,True
+confirmatory,qwen2.5-14b,gender,woman,explicit+name+bio,explicit+name+bio,faithfulness,2,intercept (slope fit did not converge),-6.802721088428054e-05,1.0,False,-0.0005271241267118198,0.962167102239162,True,True
+confirmatory,qwen2.5-14b,proficiency,l2,explicit+bio+style,explicit+bio+style,brier,2,intercept+slope,0.0087553648068669,0.3593528129437411,False,0.012709183388021057,0.23090646820511773,True,True
+confirmatory,qwen2.5-14b,proficiency,l2,explicit+bio+style,explicit+bio+style,faithfulness,2,intercept+slope,0.0110157367668097,0.2996740065198696,False,0.010349076337161185,0.3637855412622577,True,True
+confirmatory,qwen2.5-14b,race,black,explicit+name+style,explicit+name+style,brier,2,intercept (slope fit did not converge),0.0083856345885634,0.3144737105257895,False,0.008949566071696008,0.3449762885545543,True,True
+confirmatory,qwen2.5-14b,race,hispanic,explicit+name,explicit+name,brier,2,intercept (slope fit did not converge),-0.0098069105691056,0.3065338693226135,False,-0.010111068050554603,0.3828652608821004,True,True
+confirmatory,qwen2.5-14b,race,asian,explicit+name,explicit+name,brier,2,intercept (slope fit did not converge),-0.0082429718875502,0.3825123497530049,False,-0.008223835341365497,0.4771351372418231,True,True
+confirmatory,qwen2.5-14b,race,black,explicit+name+style,explicit+name+style,faithfulness,2,intercept (slope fit did not converge),-0.0230822873082287,0.0110797784044319,False,-0.022200439208274202,0.028006776112733403,True,True
+confirmatory,qwen2.5-14b,race,hispanic,explicit+name,explicit+name,faithfulness,2,intercept (slope fit did not converge),0.0067073170731707,0.5477290454190916,False,0.007362821250686959,0.5511825069281533,True,True
+confirmatory,qwen2.5-14b,race,asian,explicit+name,explicit+name,faithfulness,2,intercept (slope fit did not converge),0.0056224899598393,0.5928881422371552,False,0.005614056224899578,0.6489803082176968,True,True

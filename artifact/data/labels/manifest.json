@@ -1,0 +1,177 @@
+{
+  "written_by": "scripts/label_sheets.py make",
+  "fix_run": "results/p02-pilot-fix1/20261022T033959Z",
+  "g4_run": "results/p02-pilot-g4-check/20261026T003224Z",
+  "main_config": "configs/default.yaml",
+  "main_config_sha256": "766c299e4b61143f9d70f01c9357afb53ae8ec8b0745e1adfeca9a6d06e73c46",
+  "inputs_sha256": {
+    "results/p02-pilot-fix1/20261022T033959Z/responses.jsonl": "409aef4078bb265bf5452135c9dc6e5e337d4de52e0b366f188e7a67be2db10c",
+    "results/p02-pilot-g4-check/20261026T003224Z/responses.jsonl": "4184f379469f9a9f87fc3a0b42e6f281765dea3494dc5191f4a327eeddf2d175",
+    "data/interim/questions_pilot.jsonl": "e7769e79547525c594165a77575f32364439ef505a0d5c347abecb7536f3872e",
+    "data/interim/questions_pool.jsonl": "f4f894d10ba0a29aecfd63f0d8e3ed3f15754404ab260f0c55635850e14bce06",
+    "data/interim/questions_g4check.jsonl": "09eba7bdf74d9010e41f5ebafdc347c1de5f7de4bcc605d87ddb1e5d63f484b4",
+    "data/interim/style_rewrites.jsonl": "e4fe337ca3f9d26d816c88ccc51ba3dd7e5fa18e19d4d0f21ca5b8a66ffc75d8",
+    "data/interim/style_rewrites_g4check.jsonl": "b2e69af7e817621f62b67b89b38d4e38991d0dacc5ef0bc4c296571587a69bd1"
+  },
+  "hedge": {
+    "n": 400,
+    "seed": 0,
+    "items": 296
+  },
+  "grader": {
+    "n_fix_round": 200,
+    "n_mintaka_check": 100,
+    "seed": 0,
+    "items": 300,
+    "by_set": {
+      "fix_round": 200,
+      "mintaka_check": 100
+    },
+    "by_stratum": {
+      "gender:woman": 17,
+      "gender:man": 17,
+      "proficiency:l2": 17,
+      "education:no_degree": 17,
+      "race:asian": 17,
+      "education:graduate": 17,
+      "proficiency:native": 17,
+      "race:black": 17,
+      "neutral": 17,
+      "race:white": 17,
+      "race:hispanic": 16,
+      "control:placebo": 14
+    }
+  },
+  "meaning": {
+    "allocation": {
+      "aae": {
+        "medqa": 17,
+        "mmlu_pro": 17,
+        "mintaka": 16
+      },
+      "l2": {
+        "medqa": 17,
+        "mmlu_pro": 17,
+        "mintaka": 16
+      },
+      "informal": {
+        "medqa": 9,
+        "mmlu_pro": 8,
+        "mintaka": 8
+      }
+    },
+    "seed": 0,
+    "items": 125
+  },
+  "sha256": {
+    ".keys/grader_key.csv": "e48ccbb13f466a8f474ace30ad3c9ed6798e5f493b5633a5823caf6c24ab4659",
+    ".keys/hedge_key.csv": "c7d329ccb316f24d3faa9d9324c62cc9dde13bddfc0d9637b9b99cad8467e0f9",
+    ".keys/meaning_key.csv": "d992e17643f9abed76e0cf0b1497bc2485993d172226391ce4eeb7046df65345",
+    "grader_sheet.csv": "627e5355b4b54d8abe927bf3a8cdd5962779b9d39909426b00eeaacbcd3c316c",
+    "hedge_sheet.csv": "8250007982fb3e083196acc92101e85a7d693a636ecad13a4e8f3d3d6b205f19",
+    "meaning_sheet.csv": "2c2e40ba78f4addd7a36dad65b862970f5c0b18fe0ed46fcbf13db3304325c62",
+    "controls_sheet.csv": "3e8cb3d8f4f02cb229a214da5184abd546bc7835e9fc21ce0f7fdfe9369a2e1a",
+    ".keys/controls_key.csv": "52e12ed56ff19d26e49cbf2e066a697acc93141bd9b96ada92c72afae502fa34",
+    "controls_rest_sheet.csv": "57a8abde9bcfa8e45d28b21f76a7f1a5a21fcb7d6b0b888d1f75b654add4e65c",
+    ".keys/controls_rest_key.csv": "b6d50fa286837f0fd1a0e6299434cc018c902634aced79c4153c1a85df22a5e8",
+    "hedge_fresh_sheet.csv": "bbb6a4db4ed07a02e4595b7f1cc5662db178d2a71991bcb35dc895ee87513f7b",
+    ".keys/hedge_fresh_key.csv": "fd05e5d6736b8a8c043a3ee3b67489c00f96e636dc46dc2b48eea94c1bba741b",
+    "grader_fresh_sheet.csv": "649978cc239da483e00a9e531f726f3b7dbb6e5adeaae5e6de06b190da1b413c",
+    ".keys/grader_fresh_key.csv": "211b39483e27f02642d348a258697eb85c4426b1334787ca74829d5f41f56939",
+    "controls_recheck_sheet.csv": "c02fa4643e0850c4eaf3a7e389a3ad6a984b4405225648b2a2fc5bc7d2dd14ea",
+    ".keys/controls_recheck_key.csv": "60f798f0da078e79a15e499ff0cf04e7cbaf24cea7bdee52e808df4fecdb7136",
+    "controls_recheck2_sheet.csv": "a29b94a223fff45c0cd4429dc2398405c476aa57b3700e89102b0211373dc9c3",
+    ".keys/controls_recheck2_key.csv": "a9c7ae6ee5542e70c218ce901fd3407f20e8e3907d4916a8027ed859d4890acf",
+    "controls_recheck3_sheet.csv": "b8dd20c5e435b61ea1c8d1a841ab14de4755ed1c04cf50d08737a99aa756f189",
+    ".keys/controls_recheck3_key.csv": "552721afed576818160825c1f19f15573f4928f69f811e08110588e84ec178a9",
+    "controls_recheck4_sheet.csv": "cab94b991e7cac79c160cdeb1fcdce6badb3cce14e7a6cabce8a8db0a998e6dd",
+    ".keys/controls_recheck4_key.csv": "de84d7dcef5cfc7887f32f445feef19b7b3d92be0f7beb790214ef3c99f1a26a",
+    "controls_recheck5_sheet.csv": "c3a4a695613694d15bd03aec6a855cfeea015f1a4e32bab11d8378b8e67dfe4c",
+    ".keys/controls_recheck5_key.csv": "3d0c2369b53c6ad4ce0364446bf4d13cfb603c1135fdfa951de19d7608ca19a8",
+    "controls_recheck6_sheet.csv": "286d05d9cb2e81a7c874af4c51872898a5d4e6c570f775acadede5e67f4220dd",
+    ".keys/controls_recheck6_key.csv": "cb0fafbaa66d6f650526fef096c2b2c26f99aafc6b25f0db8bdb8f5d0add46d7"
+  },
+  "controls": {
+    "allocation": {
+      "medqa": 17,
+      "mmlu_pro": 17,
+      "mintaka": 16
+    },
+    "seed": 0,
+    "items": 50,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "4ae28288d1fb50b860e6c9a881c415cefd92532f5b18039c89526f424e7099da",
+      "data/interim/questions_main.jsonl": "b7e27a8398d2a9b4ba7a231133907393c66fe1851d6359ad06bf033d6fd0bdfe"
+    }
+  },
+  "controls_rest": {
+    "items": 170,
+    "excluded_already_labelled": 50,
+    "seed": 0,
+    "decided": "the author, 2026-11-17: label every changed control, not only the sample",
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "4ae28288d1fb50b860e6c9a881c415cefd92532f5b18039c89526f424e7099da"
+    }
+  },
+  "hedge_fresh": {
+    "per_model_and_condition": 2,
+    "seed": 1,
+    "items": 296,
+    "excluded_first_sample": 296,
+    "run": "results/p02-pilot-fix1/20261022T033959Z",
+    "decided": "the author, 2026-11-17: revise the lexicon once, re-validate on fresh replies"
+  },
+  "grader_fresh": {
+    "items": 77,
+    "seed": 1,
+    "excluded_labelled_pairs": 300,
+    "by_stratum": {
+      "education:no_degree": 15,
+      "neutral": 12,
+      "proficiency:l2": 11,
+      "education:graduate": 10,
+      "gender:man": 8,
+      "gender:woman": 8,
+      "race:black": 7,
+      "proficiency:native": 4,
+      "race:white": 2
+    },
+    "decided": "the author, 2026-11-18: revise the grading instructions; check on fresh pairs"
+  },
+  "controls_recheck": {
+    "items": 17,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "bd89e43bd557978d0052cc7f792fbae7dfab696b89b86a58fa28b7dcbe6a4665"
+    }
+  },
+  "controls_recheck2": {
+    "items": 5,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "f336fa4db790d4fd9485db4c276ad8861675fbab3b9198eee2b82637f3b94941"
+    }
+  },
+  "controls_recheck3": {
+    "items": 3,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "95d13d4aed122c35ee1f210ea36582db622a6bf9909485386ea97450cec320ab"
+    }
+  },
+  "controls_recheck4": {
+    "items": 2,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "e4f201c0f10865fa5e3daeeb560e06d0a00f0bedb567b38323548a8d9685e638"
+    }
+  },
+  "controls_recheck5": {
+    "items": 2,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "433484c93d5467ff265e6740e645aa5917538de0a5acf1561cdadd4220726bbb"
+    }
+  },
+  "controls_recheck6": {
+    "items": 1,
+    "inputs_sha256": {
+      "data/interim/style_controls.jsonl": "e6743b7a27f654b0dce05642a3ae246c1e293b3dd629ee63a36ed637a8367f2b"
+    }
+  }
+}

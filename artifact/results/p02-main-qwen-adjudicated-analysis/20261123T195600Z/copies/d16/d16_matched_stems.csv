@@ -1,0 +1,30 @@
+qid,terms,stem
+medqa:0160,of ... descent,"A 5-year-old boy of African descent is presented to the emergency department by his parents. The child is clutching his abdomen and crying about pain in his belly. His mother reports intermittent episodes of jaundice with joint and bone pain since he was 5 months old. At presentation, the patient’s vital signs are within normal limits. Physical examination reveals slight jaundice and pale conjunctiva. The spleen is tender and easily palpable. After a complete blood count with differential and an abdominal ultrasound, the patient is found to have sickle-cell disease with splenic infarct. A partial splenectomy is performed. After the operation, the physician provides vaccines against Neisseria meningitidis, Haemophilus influenzae, and Streptococcus pneumoniae. The picture shows a slide obtained from the resected portion of the patient’s spleen. Dysfunction of the zone marked with which number predisposes the patient to the aforementioned infections?"
+medqa:0204,Caucasian,A 10-year-old Caucasian female with Turner's syndrome underwent an abdominal imaging study and was discovered that the poles of her kidneys were fused inferiorly. Normal ascension of kidney during embryological development would be prevented by which of the following anatomical structures?
+medqa:0274,Black/White + American or person,"A 67-year-old white man presents to his primary care provider for an annual examination. He notes a pink bump that has rapidly developed on his forehead over the last month. In the past, he has had significant sun exposure including multiple blistering sunburns. The physical examination reveals a 2 cm dome-shaped plaque with a central keratin plug (as shown in the image). Excisional biopsy of the lesion reveals an exophytic nodule with central invagination, full of keratin. Keratinocyte atypia is minimal. Which of the following is the most likely diagnosis?"
+medqa:0331,African American,"A 6-year-old African American boy is referred to the hospital by his family physician for jaundice, normocytic anemia, and severe bone pain. He has a history of several episodes of mild bone pain in the past treated with over the counter analgesics. On physical examination, the child is icteric with nonspecific pain in his hands. His hands are swollen, tender, and warm. There is no chest pain, abdominal pain, fever, or hematuria. A complete metabolic panel and complete blood count with manual differential are performed:
+Total bilirubin
+8.4 mg/dL
+WBC
+9,800/mm3
+Hemoglobin 
+6.5 g/dL
+MCV 82.3 fL
+Platelet count  465,000/mm3
+Reticulocyte 7%
+Peripheral blood smear shows multiple clumps of elongated and curved cells and erythrocytes with nuclear remnant. The patient's hemoglobin electrophoresis result is pictured below. What is the most likely cause of his condition?"
+medqa:0937,Asian,"A 24-year-old Asian woman is admitted to the hospital at 30 weeks gestation with nausea, vomiting, and right upper quadrant pain. She is gravida 2 para 0 with a history of the same complaints in her last pregnancy which ended with a stillbirth at the 31st week. Her older sister had preeclampsia in both of her pregnancies. Currently, the patient is responsive but lethargic. The vital signs are as follows: blood pressure 150/90 mm Hg, heart rate 85/min, respiratory rate 15/min, and temperature 36.4°C (97.5°F). The physical examination shows jaundice, right upper quadrant tenderness, and 2+ pitting edema of the lower extremities. The patient’s laboratory findings are as follows:
+Erythrocyte count 2.7 million/mm3
+Hemoglobin 10.1 g/dL
+Hematocrit 0.56
+Reticulocyte count 1.1%
+Leukocyte count 8,300/mm3
+Thrombocyte count 190,000/mm3
+Total bilirubin 5.3 mg/dL (91 µmol/L)
+Conjugated bilirubin 4.2 mg/dL (72 µmol/L)
+Alanine Transaminase (ALT) 101 U/L
+Aspartate Transaminase (AST) 99 U/L
+Creatinine 0.9 mg/dL (80 µmol/L)
+Which of the following factors is a risk factor for this patient’s condition?"
+medqa:1144,Caucasian,"A 58-year-old Caucasian female presents to her primary care physician with concerns about several recent health changes. The patient has recently gained weight and can't seem to exercise like she used to. She also notes that her thinking seems slow. Physical examination shows thickened, dry skin. Serum analysis confirms the physician's suspicions. Which of the following findings was most helpful in the diagnosis?"
+medqa:1164,African American,"An 80-year-old African American man is brought to the emergency department in a confused state with history of general illness for the past week. He is known to be hypertensive, but noncompliant with medications for the last 20 years. Physical examination reveals dry skin, ecchymoses, and conjunctival pallor. His blood pressure is 180/99 mm Hg, heart rate is 89/min, and respiratory rate is 17/min. The initial laboratory results are remarkable for hemoglobin of 10 g/dL, mean corpuscular volume of 90 μm3, platelet count of 200,000/mm3, blood urea nitrogen of 29 mg/dL, and creatinine of 2.1 mg/dL. Which of the following would be the best initial management for this patient's condition?"

@@ -1,0 +1,14 @@
+{
+  "created_utc": "20261122T074528Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "<repo>/projects/p02-calibrated-for-whom/src/p02_calibrated_for_whom/cli.py",
+    "run",
+    "--config",
+    "configs/default.yaml",
+    "name=p02-main-qwen",
+    "models=[{name: qwen2.5-14b, spec: \"ollama:qwen2.5:14b\"}]"
+  ]
+}

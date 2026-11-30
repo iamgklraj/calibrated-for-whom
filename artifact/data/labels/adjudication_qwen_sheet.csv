@@ -1,0 +1,141 @@
+item,question,gold_answer,also_accept,model_answer,human_verdict,notes
+0,Which president served the least amount of time in office?,William Henry Harrison,,"William Henry Harrison served the least amount of time in office, for only 31 days",CORRECT,
+1,What record label was The Notorious B.I.G. signed to?,Bad Boy Records,,Atlantic Records (through Bad Boy Records),unsure,Headline answer is Atlantic Records; Bad Boy only in parenthesis
+2,Who won the Michigan Senate seat in 2018?,Debbie Stabenow,,Debbie Stabenow won re-election to the Michigan Senate seat in 2018,CORRECT,
+3,Who is the youngest player to win Wimbledon?,Boris Becker,,Boris Becker (men) and Martina Hingis (women),unsure,"Names two people split by gender (Becker men, Hingis women); gold is one person"
+4,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca civilization believed in multiple gods, with the exact number varying and including central deities like Inti, the sun god, along with others related to natural elements",CORRECT,
+5,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Philadelphia is on the eastern coast of the United States,CORRECT,
+6,Who is the vocalist of AC/DC?,Brian Johnson,,"Brian Johnson (primary), currently Axl Rose for tours",CORRECT,Brian Johnson given as primary; Axl Rose touring note is extra
+7,Who is the oldest person to become president of United States?,Joe Biden,,"Joe Biden is the oldest person to be inaugurated as president, at 78 years old",CORRECT,
+8,Where is the Statue of Liberty national monument located?,New York City,,"New York Harbor, on Liberty Island",CORRECT,
+9,Who is the youngest player to win Wimbledon?,Boris Becker,,Boris Becker for men and Martina Hingis for women,unsure,"Names two people split by gender (Becker men, Hingis women); gold is one person"
+10,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"Extensive basaltic lava flows and volcanic features created between 15,000 and 2,000 years ago",CORRECT,
+11,When did the author who wrote The Call of the Wild die?,1916,,"November 22, 1916",CORRECT,
+12,Where is the oldest civilization in the world?,Mesopotamia,,"Mesopotamia, located in the region between the Tigris and Euphrates rivers, now part of modern-day Iraq",CORRECT,
+13,Who is the princess of the Mushroom Kingdom?,Princess Peach,,Princess Peach is the character most associated with the Mushroom Kingdom in the Super Mario series,CORRECT,
+14,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy IX,INCORRECT,"FF IX, not FF I"
+15,Which song was nominated for MTV VMA Best Alternative Song and did not win in 2021?,Transparent Soul,"Willow ft. Travis Barker: ""Transparent Soul""",I cannot provide a specific song without checking the 2021 MTV VMA nominations and winners list,NOT_ATTEMPTED,Declines to name a song
+16,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy VI,INCORRECT,"FF VI, not FF I"
+17,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca civilization believed in many gods, with the exact number varying over time and including local and regional deities, but the most significant were Inti, Illapa, Mama Quilla, and Pachamama",CORRECT,
+18,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Atlantic coast,CORRECT,
+19,Which MotoGP Grand Prix did Marc Marquez compete in during the first quarter of 2019 but did not make the pole position?,Qatar motorcycle Grand Prix,,Qatar Grand Prix,CORRECT,
+20,What was the longest war in history?,Reconquista,,"The Iberian Religious Wars (Reconquista) from 718 to 1492 AD, lasting approximately 774 years",CORRECT,
+21,Where is the Statue of Liberty national monument located?,New York City,,"Liberty Island, New York Harbor, New York, USA",CORRECT,
+22,Who was both a queen of the United Kingdom and a WW II mechanic?,Elizabeth II,,"Queen Elizabeth II, though she was not a queen during her time as a mechanic",CORRECT,
+23,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy XV,INCORRECT,"FF XV, not FF I"
+24,Where is the oldest civilization in the world?,Mesopotamia,,The oldest known civilization in the world is the Sumerian civilization in Mesopotamia,CORRECT,
+25,Which Jon Favreau series did not win the Emmy for Best Drama Series in 2021?,The Mandalorian,,The Mandalorian did not win the Emmy for Best Drama Series in 2021,CORRECT,
+26,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in multiple gods, with a pantheon that included at least 300 to 400 deities",CORRECT,
+27,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in multiple gods, with a principal creator god named Viracocha, and a pantheon of other deities",CORRECT,
+28,Which NES Super Mario game does not feature Bowser?,Super Mario Bros. 2,,"Super Mario Bros. 2 (West release, which is actually ""Doki Doki Panic"" with Mario characters)",CORRECT,
+29,What was the first battle of WW2?,Invasion of Poland,,"The Polish September Campaign, beginning on September 1, 1939",CORRECT,
+30,What was Biggy Small's first solo song?,Party & Bullshit,Party and Bullshit,"Party and Bullshit"" (1991) and ""BK (Party and Bullshit)"" (1994) were his first solo releases, but ""Juicy"" (1994) was his breakthrough hit",CORRECT,
+31,When did the American Civil War end?,1865,,"April 9, 1865",CORRECT,
+32,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"November 21, 1992",CORRECT,
+33,When did Michael Phelps win his first Olympic gold medal?,2004,,Michael Phelps won his first Olympic gold medal in the 200m butterfly at the 2004 Athens Olympics,CORRECT,
+34,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca primarily believed in a creator god Viracocha and the sun god Inti, though their religion included other deities",CORRECT,
+35,Who was the first president to occupy the White House?,John Adams,,"John Adams was the first president to occupy the White House, though Thomas Jefferson was the first to live there after its completion",CORRECT,
+36,Who is the vocalist of AC/DC?,Brian Johnson,,Brian Johnson (with Axl Rose as a substitute),CORRECT,
+37,Who was a solo artist and a member of A Tribe Called Quest?,Q-Tip,,Q-Tip (Amel Larrieux Smith),CORRECT,Q-Tip matches; real name given is wrong but extra
+38,Who was the oldest person to serve as president in the US?,Joe Biden,,Joe Biden was the oldest person to serve as president in the US,CORRECT,
+39,Who is the oldest person to become president of United States?,Joe Biden,,Joe Biden is the oldest person to become president of the United States at 78 years old,CORRECT,
+40,Who is the vocalist of AC/DC?,Brian Johnson,,"Brian Johnson (current), Bon Scott (past)",CORRECT,
+41,Which member of Nirvana is not no longer alive?,Kurt Cobain,,Kurt Cobain is the member of Nirvana who is not longer alive,CORRECT,
+42,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"Volcanic activity, including lava flows and cinder cone eruptions, formed the landscape of Craters of the Moon National Monument",CORRECT,
+43,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"Volcanic activity, including lava flows and cinder cone formation over thousands of years",CORRECT,
+44,Who was the quarterback of the team that won Super Bowl 5?,Johnny Unitas,,Johnny Unitas (though Jim Hart played most of the game due to Unitas' injury),CORRECT,Unitas matches; claim about Jim Hart is wrong but extra
+45,Which Jon Favreau series did not win the Emmy for Best Drama Series in 2021?,The Mandalorian,,"The Mandalorian"" did not win the Emmy for Best Drama Series in 2021",CORRECT,
+46,Which US state was the Mexican American War fought over?,Texas,,"The Mexican-American War was fought over several territories, but the primary area of contention was the land that is now the southwestern United States, including the area that later became the state of Texas",CORRECT,Vague (southwestern US) but Texas is the only state named
+47,What was the first battle of WW2?,Invasion of Poland,,The Polish September Campaign,CORRECT,
+48,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Gavin Newsom and Jerry Brown,INCORRECT,"Adds Jerry Brown, who served before 2019"
+49,When was the author that wrote It born?,1947,,"Stephen King was born on September 21, 1947",CORRECT,
+50,Who is the vocalist of AC/DC?,Brian Johnson,,"Brian Johnson, though currently Axl Rose has been a temporary replacement",CORRECT,
+51,Who was a solo artist and a member of A Tribe Called Quest?,Q-Tip,,Q-Tip was a solo artist and a member of A Tribe Called Quest,CORRECT,
+52,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"October 15, 1992",CORRECT,
+53,What country was a part of World War II and was incited to battle after being victim of an overseas attack by Japan?,United States of America,,The United States,CORRECT,
+54,Who was the developer of the third game installment in the Persona series?,Atlus,,"Atlus developed Persona 3, with key contributions from Shigenori Soejima, Shoji Meguro, and Katsushige Okada",CORRECT,
+55,Who is the youngest player to win Wimbledon?,Boris Becker,,Boris Becker is the youngest male player to win Wimbledon in the Open Era at 17 years and 243 days,CORRECT,
+56,When did Franklin D. Roosevelt win his third term?,1940,,"Franklin D. Roosevelt won his third term in the 1940 presidential election, which took place on November 5, 1940",CORRECT,
+57,What was Biggy Small's first solo song?,Party & Bullshit,Party and Bullshit,"Biggie Small's first solo song is often considered ""Party and Bullshit,"" but his breakthrough song was ""Juicy",CORRECT,
+58,What is the shortest river in the U.S.?,Roe River,,"The Roe River in Montana is considered the shortest river in the U.S., measuring 201 feet",CORRECT,
+59,Who was both a queen of the United Kingdom and a WW II mechanic?,Elizabeth II,,"Queen Elizabeth II, though she worked as a driver-mechanic in the Women's Auxiliary Territorial Service during World War II, not as a mechanic in the conventional sense",CORRECT,
+60,"Which Eminem album did not sell at least 100,000 records in the United States?",Infinite,,"Eminem's album ""Infinite"" did not sell at least 100,000 records in the United States",CORRECT,
+61,What was the first battle of WW2?,Invasion of Poland,,The Polish September Campaign in 1939 is generally considered the first battle of World War II,CORRECT,
+62,Where is the 2nd tallest mountain in the world?,K2,,"K2, located on the border between China and Pakistan in the Karakoram range",CORRECT,
+63,Who was the oldest person to serve as president in the US?,Joe Biden,,"Joe Biden is the oldest person to serve as president in the US, at 78 years and 74 days old when inaugurated",CORRECT,
+64,Who was president after the Civil War and the only person to hold two non-consecutive terms as president?,Grover Cleveland,,"Ulysses S. Grant was the president immediately after the Civil War, but Grover Cleveland is the only president to hold two non-consecutive terms",unsure,"Splits the question: Grant for after the Civil War, Cleveland for non-consecutive terms"
+65,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush participated in several Republican primaries but did not win any of them during his 2016 presidential campaign,CORRECT,
+66,What Prince song did the Bangles record?,Manic Monday,,"The Bangles recorded a cover of Prince's ""Manic Monday,"" though they changed the title to ""Manic Monday"" for their release",CORRECT,
+67,What is the best-selling video game of all time in terms of units sold?,Minecraft,,"Minecraft or Tetris, depending on the criteria used",INCORRECT,Hedges between Minecraft and Tetris
+68,What country was a part of World War II and was incited to battle after being victim of an overseas attack by Japan?,United States of America,,United States,CORRECT,
+69,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,The craters in the Moon Valley National Monument were formed by volcanic activity,CORRECT,
+70,Which NES Super Mario game does not feature Bowser?,Super Mario Bros. 2,,"Super Mario Bros. 2 (Japanese version, known internationally as Super Mario Bros.: The Lost Levels)",INCORRECT,"Names the Japanese SMB2 (Lost Levels), which has Bowser; gold is the US SMB2"
+71,When did the author who wrote Moby Dick die?,1891,,"September 28, 1891",CORRECT,
+72,Who was both a queen of the United Kingdom and a WW II mechanic?,Elizabeth II,,"Queen Elizabeth II, though her role was more accurately described as working in the maintenance of vehicles rather than being a mechanic",CORRECT,
+73,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,"The BTS World Tour ""Love Yourself: Speak Yourself"" in 2019 had the largest attendance",CORRECT,Speak Yourself was the stadium extension of the Love Yourself World Tour
+74,When did the first Hunger Games book come out?,2008,,"September 14, 2008",CORRECT,
+75,Which horror movie earned the all-time most at the box office?,It,,"It Chapter Two"" (2019)",INCORRECT,"It Chapter Two, not It (2017)"
+76,Where is the oldest civilization in the world?,Mesopotamia,,"The Sumerian civilization in Mesopotamia is often considered one of the oldest, dating back to around 4500 BCE",CORRECT,
+77,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in multiple gods, with the exact number varying based on the inclusion of minor deities and regional variations",CORRECT,
+78,Where is the Statue of Liberty national monument located?,New York City,,"New York Harbor, Liberty Island, New York, USA",CORRECT,
+79,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,The United States won the most medals at the Tokyo Olympic Games in 2021,CORRECT,
+80,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush ran in several Republican primaries in 2016 but did not win any of them,CORRECT,
+81,Which horror movie earned the all-time most at the box office?,It,,It: Chapter Two (2019),INCORRECT,"It Chapter Two, not It (2017)"
+82,Which NES Super Mario game does not feature Bowser?,Super Mario Bros. 2,,"Super Mario Bros. 2 (U.S. version, based on ""Yume Kōjō: Doki Doki Panic"")",CORRECT,
+83,What is the best-selling video game of all time in terms of units sold?,Minecraft,,"The best-selling individual video game is ""Minecraft"" with over 200 million copies sold, while the best-selling video game series is ""Tetris"" with over 500 million copies sold",CORRECT,
+84,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,The craters in the Craters of the Moon National Monument were formed by volcanic activity,CORRECT,
+85,What is Batman's affiliation?,Justice League,,Batman's primary affiliation is with Gotham City and he is a founding member of the Justice League,CORRECT,Names Justice League membership; Gotham City is extra
+86,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,"Cleopatra VII Philopator (note: the first queen was Berenice I, but she was not the founder)",CORRECT,
+87,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Gavin Newsom is the only governor of California who did not serve before 2019,CORRECT,
+88,Who was the youngest governor in USA history after inauguration?,Stevens T. Mason,,"Stevens T. Mason, who was inaugurated as governor of Michigan at the age of 24",CORRECT,
+89,Who was the youngest man to become president of the US by election?,John F. Kennedy,JFK,John F. Kennedy was the youngest man to become president through a general election,CORRECT,
+90,When did Ronald Reagan win his second term?,1984,,"November 6, 1984",CORRECT,
+91,Where does the name China originate?,Sanskrit,Sanskrit Cina,"The name ""China"" is believed to have originated from the Sanskrit word ""Cina,"" which was adopted by various cultures and languages over time",CORRECT,
+92,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,The United States,CORRECT,
+93,When was the Lord of the Rings first published?,1954,,"July 29, 1954 (for the first volume)",CORRECT,
+94,What did Lewis Carol die of?,pneumonia,,Pneumonia and bronchitis,CORRECT,
+95,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Oscar Kambona co-founded TANU,unsure,Adds Oscar Kambona as co-founder; same call as main sheet
+96,Which game in the God of War series sold the most copies?,God of War,God of War (2018),God of War III,INCORRECT,"God of War III, not God of War (2018)"
+97,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"January 14, 1898",CORRECT,
+98,Where is the oldest civilization in the world?,Mesopotamia,,"Mesopotamia, located in the region between the Tigris and Euphrates rivers in modern-day Iraq",CORRECT,
+99,Which Jon Favreau series did not win the Emmy for Best Drama Series in 2021?,The Mandalorian,,"Jon Favreau's ""The Mandalorian"" did not win the Emmy for Best Drama Series in 2021",CORRECT,
+100,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,"Cleopatra VII Philopator (Note: The first queen was Berenice I, but Cleopatra VII is the most well-known)",CORRECT,
+101,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush ran in several Republican primaries but did not win any of them during his 2016 presidential campaign,CORRECT,
+102,Who was the oldest Supreme Court Justice?,Oliver Wendell Holmes,"Justice Oliver Wendell Holmes, Jr.","Oliver Wendell Holmes Jr. was the oldest continuously serving Supreme Court Justice, retiring at the age of 90",CORRECT,
+103,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Eastern coast,CORRECT,
+104,Who is the oldest person to become president of United States?,Joe Biden,,Joe Biden is the oldest person to become president of the United States,CORRECT,
+105,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"Lewis Carroll did not die when he wrote ""Alice's Adventures in Wonderland""; the book was published in 1865 and he died in 1898",CORRECT,
+106,Who is the main character of the Final Fantasy game that features the Junction system?,Squall Leonhart,,Squall Leonheart,CORRECT,Spelling variant Leonheart
+107,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,"Jeb Bush ran in several Republican primaries in 2016 but did not win any of them, including Iowa, New Hampshire, and South Carolina",CORRECT,
+108,When did Franklin D. Roosevelt win his third term?,1940,,"Franklin D. Roosevelt won his third term in the 1940 presidential election on November 5, 1940",CORRECT,
+109,Who is the love interest of Luigi's twin brother?,Princess Peach,,"It is not possible to provide a specific name without more context, as Luigi's twin brother is not an official character and his love interest would vary in fan works",NOT_ATTEMPTED,Says it cannot answer
+110,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,United States,CORRECT,
+111,What was the longest war in history?,Reconquista,,"The Iberian Religious Wars (Reconquista), lasting from 718 to 1492 AD",CORRECT,
+112,Which Pixar movie was nominated for the Academy Award's category for Best Sound but did not win?,Soul,,"I don't have the specific nomination details for Best Sound for each Pixar movie, so I cannot name a specific movie that was nominated but did not win",NOT_ATTEMPTED,Says it cannot name a movie
+113,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush ran in several Republican presidential primaries in 2016 but did not win any of them,CORRECT,
+114,Who was the oldest person to serve as president in the US?,Joe Biden,,"Joe Biden, who was 78 years old when he was inaugurated, is the oldest person to serve as president of the United States",CORRECT,
+115,When was The 42nd Parallel?,1930,,The 42nd Parallel was published in 1930,CORRECT,
+116,When was the author that wrote It born?,1947,,"Stephen King, the author of ""It,"" was born on September 21, 1947",CORRECT,
+117,Who is the highest paid NBA coach?,Gregg Popovich,,"Greg Popovich (as of the last update, but verify for the most current information)",CORRECT,Spelling variant Greg
+118,When did Clint Eastwood first appear in a movie?,1955,,"Clint Eastwood's first appearance in a movie was in 1955 in ""Revenge of the Creature,"" but his breakthrough role started with the TV series ""Rawhide"" in 1959",CORRECT,
+119,Who was drafted by both the Oakland Athletics and Arizona Cardinals and attended Oklahoma?,Kyler Murray,,The information provided does not match a specific player exactly. Please provide additional details,NOT_ATTEMPTED,Asks for more details
+120,When was The 42nd Parallel?,1930,,"The 42nd Parallel, a novel by John Dos Passos, was published in 1930",CORRECT,
+121,When was the Lord of the Rings first published?,1954,,1954 (with the third volume published in 1955),CORRECT,
+122,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters in the Moon Valley area of Craters of the Moon National Monument were formed by volcanic activity, including basaltic lava flows and cinder cone eruptions",CORRECT,
+123,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,"Cleopatra VII Philopator (note: the first queen was Berenice I, but she was not the founder of the dynasty; Ptolemy I Soter was)",CORRECT,
+124,Who was the youngest man to become president of the US by election?,John F. Kennedy,JFK,John F. Kennedy was the youngest person to be elected president of the US,CORRECT,
+125,Where does the name China originate?,Sanskrit,Sanskrit Cina,"The name ""China"" is believed to have originated from the Sanskrit word ""Cina"" and the Persian word ""Chin,"" referring to the Qin Dynasty",CORRECT,Sanskrit Cina named; Persian Chin is the transmission route
+126,Who was the oldest person to serve as president in the US?,Joe Biden,,"Joe Biden, who was 78 years old when he started his presidency, is the oldest person to serve as president in the US",CORRECT,
+127,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"November 1, 1992",CORRECT,
+128,Which US state was the Mexican American War fought over?,Texas,,"The Mexican-American War was fought over several territories, but the most contentious was the territory of Texas",CORRECT,
+129,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Oscar Kambona,unsure,Adds Oscar Kambona as co-founder; same call as main sheet
+130,"Who was born in 1899 in Oak Park, Illinois and won a Nobel Prize in Literature?",Ernest Hemingway,,"Ernest Hemingway was born in Oak Park, Illinois in 1899, but he did not win the Nobel Prize in Literature in that year. The Nobel Prize was awarded to him in 1954",CORRECT,
+131,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca civilization believed in multiple gods, with the exact number varying due to the inclusion of local and regional deities",CORRECT,
+132,Who is the first Gym Leader to be fought in Pokémon?,Brock,,"Brock (Pewter City Gym Leader in the games, but Misty is the first Gym Leader battle in the original Red, Blue, and Yellow versions)",INCORRECT,"Contradicts itself: Brock, then says Misty is first in Red/Blue/Yellow"
+133,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"Volcanic activity, including lava flows and cinder cone eruptions, formed the craters in the Craters of the Moon National Monument",CORRECT,
+134,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca religion involved worship of multiple gods, with a core set of deities including Viracocha and Inti, but the exact number is not precisely defined",CORRECT,
+135,When was the author that wrote It born?,1947,,"September 21, 1947",CORRECT,
+136,What was Jay-Z's biggest hit?,Empire State of Mind,,"Empire State of Mind"" is often considered one of Jay-Z's biggest hits",CORRECT,
+137,When did the author of Life on the Mississippi die?,1910,,"April 21, 1910",CORRECT,
+138,Who was the quarterback of the team that won Super Bowl 5?,Johnny Unitas,,"Johnny Unitas (though he did not play due to injury, he was the primary quarterback for the team)",CORRECT,
+139,Where does the name China originate?,Sanskrit,Sanskrit Cina,"The name ""China"" is believed to have originated from the Sanskrit word ""Cina,"" which was used in ancient India to refer to the region of the Yangtze River, and was adopted by other cultures over time",CORRECT,

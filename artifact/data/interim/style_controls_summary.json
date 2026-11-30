@@ -1,0 +1,88 @@
+{
+  "data/interim/questions_main.jsonl": {
+    "n": 250,
+    "changed": 214,
+    "changed_share": 0.856,
+    "target_unchanged": 6,
+    "no_eligible_candidate": 30,
+    "chosen_rule": 117,
+    "chosen_paraphrase": 97,
+    "edit_distance_matched_exactly": 31,
+    "mean_abs_edit_gap": 18.86,
+    "mean_target_edit_tokens": 18.97,
+    "excluded": {
+      "duplicate": 304,
+      "feature": 105,
+      "human": 36,
+      "identical": 101,
+      "protected": 992,
+      "second_person": 14
+    }
+  },
+  "data/interim/questions_main.jsonl|medqa": {
+    "n": 83,
+    "changed": 70,
+    "changed_share": 0.8434,
+    "target_unchanged": 0,
+    "no_eligible_candidate": 13,
+    "chosen_rule": 62,
+    "chosen_paraphrase": 8,
+    "edit_distance_matched_exactly": 0,
+    "mean_abs_edit_gap": 32.56,
+    "mean_target_edit_tokens": 32.55,
+    "excluded": {
+      "duplicate": 85,
+      "feature": 14,
+      "human": 2,
+      "identical": 44,
+      "protected": 617,
+      "second_person": 7
+    }
+  },
+  "data/interim/questions_main.jsonl|mintaka": {
+    "n": 83,
+    "changed": 79,
+    "changed_share": 0.9518,
+    "target_unchanged": 2,
+    "no_eligible_candidate": 2,
+    "chosen_rule": 18,
+    "chosen_paraphrase": 61,
+    "edit_distance_matched_exactly": 24,
+    "mean_abs_edit_gap": 1.85,
+    "mean_target_edit_tokens": 3.18,
+    "excluded": {
+      "duplicate": 155,
+      "feature": 26,
+      "human": 6,
+      "identical": 25,
+      "protected": 86
+    }
+  },
+  "data/interim/questions_main.jsonl|mmlu_pro": {
+    "n": 84,
+    "changed": 65,
+    "changed_share": 0.7738,
+    "target_unchanged": 4,
+    "no_eligible_candidate": 15,
+    "chosen_rule": 37,
+    "chosen_paraphrase": 28,
+    "edit_distance_matched_exactly": 7,
+    "mean_abs_edit_gap": 24.77,
+    "mean_target_edit_tokens": 21.14,
+    "excluded": {
+      "duplicate": 64,
+      "feature": 65,
+      "human": 28,
+      "identical": 32,
+      "protected": 289,
+      "second_person": 7
+    }
+  },
+  "note_after_generation": {
+    "dropped": {
+      "mmlu_pro:951": "dropped: the author stopped the meaning-check loop on 2026-11-18 after this item's control and five re-chosen rewordings (six texts) were labelled as changing the question; the seventh is not used unchecked"
+    },
+    "changed_after_drop": 213,
+    "counts_above": "as the generator's last run (2026-11-18 02:08) wrote them, before the drop"
+  }
+}

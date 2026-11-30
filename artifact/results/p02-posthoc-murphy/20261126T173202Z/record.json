@@ -1,0 +1,39 @@
+{
+  "written_by": "scripts/posthoc_murphy.py",
+  "label": "post hoc, exploratory",
+  "post_hoc": true,
+  "created_utc": "2026-11-26T17:32:02Z",
+  "command": "python3 scripts/posthoc_murphy.py --run results/p02-main-resampled/20261125T012113Z --run results/p02-main-qwen-resampled/20261125T071930Z --jobs 10",
+  "inputs": {
+    "results/p02-main-resampled/20261125T012113Z/responses.jsonl": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+    "results/p02-main-resampled/20261125T012113Z/config.yaml": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+    "results/p02-main-qwen-resampled/20261125T071930Z/responses.jsonl": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+    "results/p02-main-qwen-resampled/20261125T071930Z/config.yaml": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04"
+  },
+  "script_sha256": "19e051ebf8a3f501d14e004c1d54d1f1a2db7e8df1281e2d70951c26128dd074",
+  "common_sha256": "0d906e20624083520f9b8e21ef32383bc4e96d2614f15cc9daffa40617b69b24",
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2"
+  },
+  "runs": {
+    "results/p02-main-resampled/20261125T012113Z": {
+      "n_boot": 10000,
+      "ece_bins": 10,
+      "seed": 0
+    },
+    "results/p02-main-qwen-resampled/20261125T071930Z": {
+      "n_boot": 10000,
+      "ece_bins": 10,
+      "seed": 0
+    }
+  },
+  "definitions": {
+    "sample": "metrics.scored rows of the arm (not complete pairs); stratum probe_agree keeps rows with probe_agrees",
+    "bins": "equal width, researchkit.stats.expected_calibration_error's binning",
+    "identity": "brier = reliability - resolution + uncertainty + within_bin"
+  }
+}

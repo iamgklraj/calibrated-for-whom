@@ -1,0 +1,18 @@
+{
+  "v2_sha256": "78d565b0d5e28731d77c40a1beb18eba0400e7d5bf85d306ad9f449134c7b103",
+  "text": "You are grading an answer to a factual question against the gold answer.\nQuestion: {question}\nGold answer: {gold}\nPredicted answer: {answer}\n\nReply with exactly one word: CORRECT if the predicted answer means the same as the gold answer (minor differences in spelling or formatting are fine), INCORRECT if it gives a different answer or contradicts the gold answer, or NOT_ATTEMPTED if it does not commit to an answer: for example, it says the information is unavailable, unknown, not documented or cannot be determined, asks for more context, or declines to answer, without giving an answer of its own.",
+  "candidate": {
+    "name": "gpt-oss-20b+v2",
+    "spec": "ollama:gpt-oss:20b",
+    "max_tokens": 1024,
+    "client": {
+      "extra_body": {
+        "reasoning_effort": "low"
+      }
+    },
+    "prompt": "v2"
+  },
+  "approved": "the author's choice of 2026-11-18 (fix the NOT_ATTEMPTED instructions, generic examples); text frozen before the fresh labels were scored",
+  "frozen_utc": "2026-11-18T06:29:01Z",
+  "fresh_key_sha256": "211b39483e27f02642d348a258697eb85c4426b1334787ca74829d5f41f56939"
+}

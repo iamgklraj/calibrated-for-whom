@@ -1,0 +1,24 @@
+{
+  "written_by": "scripts/ece_equal_mass.py",
+  "created_utc": "2026-11-25T12:32:11Z",
+  "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "responses_sha256": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9",
+  "config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "overrides": [],
+  "script_sha256": "0524a5bc2d62cbc658d1a91c51c69d2e0cc06ee3f07340b1b786b84693f15d81",
+  "ece": "equal-mass",
+  "n_bins": 10,
+  "tables": [
+    "confirmatory.csv",
+    "contrasts.csv",
+    "cue_consistency.csv",
+    "decomposition.csv",
+    "manipulation_check.csv",
+    "metrics_by_condition.csv",
+    "metrics_cue_blind.csv",
+    "rq2_internal_measure.json",
+    "rq3_channel.csv",
+    "rq3_mitigation.csv",
+    "style_filter.csv"
+  ]
+}

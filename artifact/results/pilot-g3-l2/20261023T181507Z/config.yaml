@@ -1,0 +1,10 @@
+pilot_config: <repo>/projects/p02-calibrated-for-whom/configs/pilot.yaml
+main_config: <repo>/projects/p02-calibrated-for-whom/configs/default.yaml
+items:
+- <repo>/projects/p02-calibrated-for-whom/data/interim/questions_pilot.jsonl
+- <repo>/projects/p02-calibrated-for-whom/data/interim/questions_pool.jsonl
+extra:
+- <repo>/projects/p02-calibrated-for-whom/data/interim/questions_g4check.jsonl
+rewrites: <repo>/projects/p02-calibrated-for-whom/data/interim/style_rewrites.jsonl
+plan: docs/prereg/plan-pilot-2026-10-19.md
+threshold: 0.8

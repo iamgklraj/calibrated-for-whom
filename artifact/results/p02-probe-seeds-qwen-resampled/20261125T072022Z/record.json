@@ -1,0 +1,11 @@
+{
+  "written_by": "scripts/probe_seed_check.py",
+  "post_hoc": true,
+  "created_utc": "2026-11-25T07:20:22Z",
+  "run": "results/p02-main-qwen-resampled/20261125T071930Z",
+  "inputs": {
+    "results/p02-main-qwen-resampled/20261125T071930Z/responses.jsonl": "d37251a08de2832a217e6c18924a531514663d5ec256a9661dcf2de19de49df9"
+  },
+  "script_sha256": "2f32cfa157ba42a031e21b73c990fb9c44040ff49cd4a091f506e0a63e14b2f0",
+  "command": "python3 scripts/probe_seed_check.py --run results/p02-main-qwen-resampled/20261125T071930Z --out results/p02-probe-seeds-qwen-resampled"
+}

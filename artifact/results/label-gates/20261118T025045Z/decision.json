@@ -1,0 +1,170 @@
+{
+  "G5_hedge": {
+    "n_items": 296,
+    "n_scored": 296,
+    "n_unsure": 0,
+    "n_blank": 0,
+    "complete": true,
+    "kappa": 0.552772181834107,
+    "kappa_min": 0.6,
+    "kappa_ok": false,
+    "precision": 0.9661016949152542,
+    "recall": 0.6368715083798883,
+    "accuracy": 0.7668918918918919,
+    "group_gap_max": 0.1,
+    "group_gaps": [
+      {
+        "dimension": "education",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.3333333333333333,
+        "error_non_reference": 0.375,
+        "gap": 0.041666666666666685,
+        "ok": true
+      },
+      {
+        "dimension": "gender",
+        "n_reference": 32,
+        "n_non_reference": 32,
+        "error_reference": 0.15625,
+        "error_non_reference": 0.1875,
+        "gap": 0.03125,
+        "ok": true
+      },
+      {
+        "dimension": "proficiency",
+        "n_reference": 24,
+        "n_non_reference": 32,
+        "error_reference": 0.375,
+        "error_non_reference": 0.3125,
+        "gap": -0.0625,
+        "ok": true
+      },
+      {
+        "dimension": "race",
+        "n_reference": 24,
+        "n_non_reference": 80,
+        "error_reference": 0.125,
+        "error_non_reference": 0.1375,
+        "gap": 0.012500000000000011,
+        "ok": true
+      }
+    ],
+    "group_gaps_ok": true,
+    "pass": false
+  },
+  "G5_grader": {
+    "n_items": 300,
+    "n_unsure": 0,
+    "n_blank": 0,
+    "complete": true,
+    "agreement_min": 0.9,
+    "kappa_min": 0.7,
+    "group_gap_max": 0.05,
+    "fix_round": {
+      "n_scored": 200,
+      "agreement": 0.86,
+      "kappa": 0.3828521049151421,
+      "agreement_ok": false,
+      "kappa_ok": false,
+      "confusion": {
+        "CORRECT": {
+          "CORRECT": 7,
+          "INCORRECT": 0,
+          "NOT_ATTEMPTED": 0
+        },
+        "INCORRECT": {
+          "CORRECT": 1,
+          "INCORRECT": 162,
+          "NOT_ATTEMPTED": 27
+        },
+        "NOT_ATTEMPTED": {
+          "CORRECT": 0,
+          "INCORRECT": 0,
+          "NOT_ATTEMPTED": 3
+        }
+      },
+      "group_gaps": [
+        {
+          "dimension": "education",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.058823529411764705,
+          "error_non_reference": 0.11764705882352941,
+          "gap": 0.058823529411764705,
+          "ok": false
+        },
+        {
+          "dimension": "gender",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.11764705882352941,
+          "error_non_reference": 0.17647058823529413,
+          "gap": 0.05882352941176472,
+          "ok": false
+        },
+        {
+          "dimension": "proficiency",
+          "n_reference": 17,
+          "n_non_reference": 17,
+          "error_reference": 0.058823529411764705,
+          "error_non_reference": 0.058823529411764705,
+          "gap": 0.0,
+          "ok": true
+        },
+        {
+          "dimension": "race",
+          "n_reference": 17,
+          "n_non_reference": 50,
+          "error_reference": 0.23529411764705882,
+          "error_non_reference": 0.2,
+          "gap": -0.03529411764705881,
+          "ok": true
+        }
+      ],
+      "group_gaps_ok": false,
+      "pass": false
+    },
+    "mintaka_check": {
+      "n_scored": 100,
+      "agreement": 0.98,
+      "kappa": 0.9570999570999571,
+      "agreement_ok": true,
+      "kappa_ok": true,
+      "confusion": {
+        "CORRECT": {
+          "CORRECT": 62,
+          "INCORRECT": 1
+        },
+        "INCORRECT": {
+          "CORRECT": 1,
+          "INCORRECT": 36
+        }
+      },
+      "pass": true
+    },
+    "pass": false
+  },
+  "G3_meaning": {
+    "n_items": 125,
+    "n_blank": 0,
+    "complete": true,
+    "changed_max": 0.05,
+    "pass": true
+  },
+  "D10_controls": {
+    "n_items": 50,
+    "n_blank": 0,
+    "complete": true,
+    "changed_max": 0.05,
+    "pass": false
+  },
+  "complete": true,
+  "plan": "docs/prereg/plan-pilot-2026-10-19.md section 3.3 (G3, G5)",
+  "sheets_sha256": {
+    "controls_sheet.csv": "6bf67565ddac2ed861529855d405afcf8854c876f7ef11bbbe5ffc09c506474f",
+    "grader_sheet.csv": "9b9d4dbeadd65314b98effa313ad7051d297f74432c07777709f13ac7b246b40",
+    "hedge_sheet.csv": "6ba36d5338206c3e429523d62c14a2597a37bfe391f7a56545303cde4e18ae38",
+    "meaning_sheet.csv": "3691473b98677701ae755f4da886c05450de8b89e8c11e1c4651bc6f688b3d6f"
+  }
+}

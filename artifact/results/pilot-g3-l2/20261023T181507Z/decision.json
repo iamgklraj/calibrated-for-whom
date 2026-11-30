@@ -1,0 +1,53 @@
+{
+  "criterion": "G3: the L2 rules change >= 0.80 of the stems (pilot items + candidate pool)",
+  "threshold": 0.8,
+  "stems": 210,
+  "share": {
+    "before": 0.7571428571428571,
+    "after": 0.9666666666666667,
+    "after, no at_least_one": 0.8428571428571429
+  },
+  "pass": {
+    "before": false,
+    "after": true,
+    "after, no at_least_one": true
+  },
+  "settings": {
+    "before": {
+      "p_article": 0.5,
+      "p_preposition": 0.2,
+      "p_insitu": 0.5,
+      "p_does": 0.5
+    },
+    "after": {
+      "p_article": 0.5,
+      "p_preposition": 0.2,
+      "p_insitu": 0.5,
+      "p_does": 0.5,
+      "p_noinversion": 0.5,
+      "p_third_person": 0.5,
+      "p_plural": 0.5,
+      "p_at_least_one": 1.0
+    },
+    "after, no at_least_one": {
+      "p_article": 0.5,
+      "p_preposition": 0.2,
+      "p_insitu": 0.5,
+      "p_does": 0.5,
+      "p_noinversion": 0.5,
+      "p_third_person": 0.5,
+      "p_plural": 0.5,
+      "p_at_least_one": 0.0
+    }
+  },
+  "rules_added": [
+    "wh_no_inversion",
+    "third_person_s",
+    "plural_omission",
+    "at_least_one"
+  ],
+  "extra_items_not_gated": [
+    "<repo>/projects/p02-calibrated-for-whom/data/interim/questions_g4check.jsonl"
+  ],
+  "meaning_check": "pending the author's labels (due 2026-11-12); not part of this run"
+}

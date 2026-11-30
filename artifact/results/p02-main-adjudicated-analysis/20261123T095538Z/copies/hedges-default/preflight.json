@@ -1,0 +1,20 @@
+{
+  "items": 1250,
+  "tasks_per_model": 10500,
+  "check_calls_per_model": 1450,
+  "items_per_block": {
+    "control": 250,
+    "education": 250,
+    "gender": 250,
+    "proficiency": 250,
+    "race": 250
+  },
+  "conditions_per_block": {
+    "race": 14,
+    "gender": 9,
+    "proficiency": 8,
+    "education": 8,
+    "control": 3
+  },
+  "open_items": 417
+}

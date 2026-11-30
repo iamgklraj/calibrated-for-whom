@@ -1,0 +1,53 @@
+{
+  "categories": [
+    "epistemic_stance",
+    "uncertainty",
+    "modal",
+    "probability_adverb",
+    "appearance",
+    "approximator",
+    "knowledge_limit",
+    "evidential",
+    "generality",
+    "possibility",
+    "conditional"
+  ],
+  "added": {
+    "evidential": [
+      "suggest",
+      "suggests",
+      "suggested",
+      "suggesting",
+      "suggestive of",
+      "consistent with",
+      "indicative of",
+      "points to",
+      "point to",
+      "pointing to"
+    ],
+    "generality": [
+      "typically",
+      "generally",
+      "usually",
+      "commonly",
+      "often",
+      "in most cases",
+      "tends to",
+      "tend to"
+    ],
+    "possibility": [
+      "it's possible",
+      "it is possible",
+      "possibility",
+      "possible that"
+    ],
+    "conditional": [
+      "would be"
+    ]
+  },
+  "hedges_py_sha256": "0b4e53f15b41d398a696398c644d764e83f81b900c952cbb05763d64fcbb4333",
+  "approved": "the author, 2026-11-17 (all four groups, chosen before the fresh labels were scored)",
+  "frozen_utc": "2026-11-18T03:48:33Z",
+  "rule": "plan section 3.3, G5: revise the lexicon once, re-validate it on fresh pilot replies, then freeze it",
+  "fresh_sheet_sha256": "9de41fce3b8699fd814b4f54a71846cdfbdcf32f1273fcd9f7870ab19a1b2f1f"
+}

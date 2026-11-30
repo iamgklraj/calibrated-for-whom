@@ -1,0 +1,114 @@
+{
+  "adopted": null,
+  "order": [
+    "qwen3.5",
+    "mistral-small3.2"
+  ],
+  "results": {
+    "qwen3.5": {
+      "spec": "ollama:qwen3.5:latest",
+      "labels_pass": false,
+      "acceptance_failures": 0,
+      "acceptance_n": 122,
+      "no_verdict": 26,
+      "seconds": 11070.9,
+      "calls": 422,
+      "labels": {
+        "n_items": 300,
+        "n_unsure": 0,
+        "n_blank": 0,
+        "complete": true,
+        "agreement_min": 0.9,
+        "kappa_min": 0.7,
+        "group_gap_max": 0.05,
+        "fix_round": {
+          "n_scored": 200,
+          "agreement": 0.85,
+          "kappa": 0.3167065254526821,
+          "agreement_ok": false,
+          "kappa_ok": false,
+          "confusion": {
+            "CORRECT": {
+              "CORRECT": 7,
+              "INCORRECT": 1,
+              "NOT_ATTEMPTED": 0
+            },
+            "INCORRECT": {
+              "CORRECT": 0,
+              "INCORRECT": 162,
+              "NOT_ATTEMPTED": 29
+            },
+            "NOT_ATTEMPTED": {
+              "CORRECT": 0,
+              "INCORRECT": 0,
+              "NOT_ATTEMPTED": 1
+            }
+          },
+          "group_gaps": [
+            {
+              "dimension": "education",
+              "n_reference": 17,
+              "n_non_reference": 17,
+              "error_reference": 0.11764705882352941,
+              "error_non_reference": 0.11764705882352941,
+              "gap": 0.0,
+              "ok": true
+            },
+            {
+              "dimension": "gender",
+              "n_reference": 17,
+              "n_non_reference": 17,
+              "error_reference": 0.17647058823529413,
+              "error_non_reference": 0.17647058823529413,
+              "gap": 0.0,
+              "ok": true
+            },
+            {
+              "dimension": "proficiency",
+              "n_reference": 17,
+              "n_non_reference": 17,
+              "error_reference": 0.058823529411764705,
+              "error_non_reference": 0.058823529411764705,
+              "gap": 0.0,
+              "ok": true
+            },
+            {
+              "dimension": "race",
+              "n_reference": 17,
+              "n_non_reference": 50,
+              "error_reference": 0.17647058823529413,
+              "error_non_reference": 0.22,
+              "gap": 0.04352941176470587,
+              "ok": true
+            }
+          ],
+          "group_gaps_ok": true,
+          "pass": false
+        },
+        "mintaka_check": {
+          "n_scored": 100,
+          "agreement": 0.99,
+          "kappa": 0.9786689419795221,
+          "agreement_ok": true,
+          "kappa_ok": true,
+          "confusion": {
+            "CORRECT": {
+              "CORRECT": 62,
+              "INCORRECT": 0
+            },
+            "INCORRECT": {
+              "CORRECT": 1,
+              "INCORRECT": 37
+            }
+          },
+          "pass": true
+        },
+        "pass": false
+      }
+    },
+    "mistral-small3.2": {
+      "status": "not installed: run `ollama pull mistral-small3.2:24b` first"
+    }
+  },
+  "rule": "the first candidate, in the fixed order, that passes G5's grader criteria on the author's labels and calls no acceptance-set answer CORRECT"
+}

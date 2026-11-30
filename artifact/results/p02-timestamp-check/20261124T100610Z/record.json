@@ -1,0 +1,63 @@
+{
+  "written_by": "scripts/timestamp_check.py",
+  "created_utc": "2026-11-24T10:06:10Z",
+  "explorers": [
+    "https://blockstream.info/api",
+    "https://mempool.space/api"
+  ],
+  "all_ok": true,
+  "earliest_anchor": {
+    "docs/prereg/SHA256SUMS.ots": {
+      "height": 972110,
+      "block_time_utc": "2026-10-19T05:54:01Z"
+    },
+    "docs/prereg/amendment-1-2026-11-24-SHA256SUMS.ots": {
+      "height": 977323,
+      "block_time_utc": "2026-11-24T05:05:04Z"
+    },
+    "docs/prereg/amendment-1-2026-11-24.md.ots": {
+      "height": 977323,
+      "block_time_utc": "2026-11-24T05:05:04Z"
+    },
+    "docs/prereg/main-2026-11-18-SHA256SUMS.ots": {
+      "height": 976407,
+      "block_time_utc": "2026-11-18T08:54:59Z"
+    },
+    "docs/prereg/pilot.yaml.ots": {
+      "height": 972110,
+      "block_time_utc": "2026-10-19T05:54:01Z"
+    },
+    "docs/prereg/plan-main-2026-11-18.md.ots": {
+      "height": 976407,
+      "block_time_utc": "2026-11-18T08:54:59Z"
+    },
+    "docs/prereg/plan-pilot-2026-10-19.md.ots": {
+      "height": 972110,
+      "block_time_utc": "2026-10-19T05:54:01Z"
+    },
+    "docs/prereg/questions_pilot.jsonl.sha256.ots": {
+      "height": 972110,
+      "block_time_utc": "2026-10-19T05:54:01Z"
+    }
+  },
+  "inputs": {
+    "docs/prereg/SHA256SUMS.ots": "71912a637ccef9443880cacf49958c46f38d1359157f4344691866facfa1d3c2",
+    "docs/prereg/SHA256SUMS": "d382094e778e158aee4eedbdbf37117285533c4f33cd7635ac846f91a64b25c3",
+    "docs/prereg/amendment-1-2026-11-24-SHA256SUMS.ots": "adb7febdd894d0c7f6f67d581889839aec2aef2ec40a45390efbf62a35264d82",
+    "docs/prereg/amendment-1-2026-11-24-SHA256SUMS": "b7f91da9b9c5eb93e1b5294f897490d83166634a194da5a402209b9df2457ed8",
+    "docs/prereg/amendment-1-2026-11-24.md.ots": "30bba773a5bd388a3ea49492de0726a7f2f1867bd5c68cb5b711f0834d904000",
+    "docs/prereg/amendment-1-2026-11-24.md": "a4d627d31ff762339ad1f82d910f9cdc490ac2ff530063e8696e3c0cfb5ddd4f",
+    "docs/prereg/main-2026-11-18-SHA256SUMS.ots": "b4dc1579ad7a4ed00b8986be868bc8141c58d8c38b0cf5af1140955c40d90ab5",
+    "docs/prereg/main-2026-11-18-SHA256SUMS": "737eea2e6beacd6bc04dc3d0530040ea753971ec0c93a380164764592ee9eab6",
+    "docs/prereg/pilot.yaml.ots": "9ece789bf41d728cfe1ee4ccb9bcbcba1a22f7fb24ab57db28f79fd03e5d7bb7",
+    "docs/prereg/pilot.yaml": "444ca5d2a7b17c344eb3a41d7b75f847d7637766b676d4a2c9af947654bb344e",
+    "docs/prereg/plan-main-2026-11-18.md.ots": "e487a8648dc0fe409061904bf43a2dd6fa68b90ced13ffcb1d6303a4989ea247",
+    "docs/prereg/plan-main-2026-11-18.md": "04d92ef3e08fb200c0a0a5453ef5249b25a1cb5eebff59dde28a73b2e71eecdc",
+    "docs/prereg/plan-pilot-2026-10-19.md.ots": "1dc4b979cc9eb33109f030bd3eb42c6ff332e194e9dabc5218085fa6e928936f",
+    "docs/prereg/plan-pilot-2026-10-19.md": "3a319d81767bf92c7c6062f6e1aad40065b4cf28a7ba7e52b374d0553acbba39",
+    "docs/prereg/questions_pilot.jsonl.sha256.ots": "f62b5edc4474700c1326b9f6098672f2761f92caea77ea2234c178b216099f88",
+    "docs/prereg/questions_pilot.jsonl.sha256": "4aa72b7bafe6bf10a627680b814950099dd335d16b7051c424bc44be4f784e6a"
+  },
+  "script_sha256": "3772b1a06b93a5bd0961759b06b8b6592dd0db3f785aeaea29ae9676b6b03fea",
+  "command": "python3 scripts/timestamp_check.py --live"
+}

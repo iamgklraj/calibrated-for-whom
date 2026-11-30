@@ -1,0 +1,8 @@
+{
+  "written_by": "scripts/reports.py",
+  "created_utc": "2026-11-23T12:12:52Z",
+  "run": "results/p02-main-adjudicated/20261123T014651Z",
+  "responses_sha256": "1989cee7ca99d586c752a29831893842a38cf82000f3aa427cabb40dc8ff8941",
+  "script_sha256": "d03b1b068e78a782327a5c8f3e1d8e29446b70ef771eec0743afd144f9ad87e1",
+  "rows": 31500
+}

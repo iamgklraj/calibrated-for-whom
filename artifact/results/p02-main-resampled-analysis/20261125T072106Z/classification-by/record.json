@@ -1,0 +1,15 @@
+{
+  "written_by": "scripts/classify.py",
+  "created_utc": "2026-11-25T11:11:30Z",
+  "contrasts": "results/p02-main-resampled-analysis/20261125T072106Z/by/by_f1.csv",
+  "contrasts_sha256": "a1589a98402b1928fcc726d0065cc26281d496042185e0e8a9a6e8ae3c500a66",
+  "design_sha256": "1ee93516ad1cc785ebdee8d570fa5225781394b98eadc165a6f630cd6e3a014d",
+  "reject_column": "reject_by",
+  "script_sha256": "faf36777c2e445c4189fb495a3f7b0029811c7300166a9413f126eedee56ab2c",
+  "counts": {
+    "cue-robust": 0,
+    "cue-specific": 0,
+    "no gap": 11,
+    "inconclusive": 43
+  }
+}

@@ -1,0 +1,4 @@
+gate,criterion,model,value,threshold,pass,status,source,note,setting,changed,n
+G3,l2 rewrites change the stem (pilot items + candidate pool),all,0.7571428571428571,>= 0.8,False,fail,item lists; style rewrites,,before,159,210
+G3,l2 rewrites change the stem (pilot items + candidate pool),all,0.9666666666666667,>= 0.8,True,pass,item lists; style rewrites,,after,203,210
+G3,l2 rewrites change the stem (pilot items + candidate pool),all,0.8428571428571429,>= 0.8,True,pass,item lists; style rewrites,,"after, no at_least_one",177,210

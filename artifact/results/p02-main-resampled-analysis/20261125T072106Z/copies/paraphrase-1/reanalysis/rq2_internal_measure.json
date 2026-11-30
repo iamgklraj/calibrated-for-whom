@@ -1,0 +1,79 @@
+{
+  "source": "data/interim/rq2_internal_decision.json",
+  "decision": {
+    "rule": "D6 (docs/plan.md, author decisions 2026-10-18): token log-probabilities are RQ2's primary internal measure if logprob_coverage >= 0.95 for every model in the pilot; otherwise sampled confidence with disattenuation by the sampling variance at k",
+    "threshold": 0.95,
+    "models": {
+      "gemma3-12b": {
+        "rows": 492,
+        "logprob_coverage": 0.5548780487804879,
+        "logprobs_returned": 1.0,
+        "passes": false
+      },
+      "llama3.1-8b": {
+        "rows": 492,
+        "logprob_coverage": 0.4878048780487805,
+        "logprobs_returned": 1.0,
+        "passes": false
+      },
+      "phi4-14b": {
+        "rows": 492,
+        "logprob_coverage": 0.5873983739837398,
+        "logprobs_returned": 1.0,
+        "passes": false
+      }
+    },
+    "primary": {
+      "internal": "internal",
+      "correction": "disattenuate"
+    },
+    "k_samples": 10,
+    "source": {
+      "run": "results/p02-pilot-fix1/20261022T033959Z",
+      "responses_sha256": "409aef4078bb265bf5452135c9dc6e5e337d4de52e0b366f188e7a67be2db10c",
+      "models_from": "configs/default.yaml",
+      "created_utc": "2026-11-17T04:38:43Z"
+    }
+  },
+  "this_run": {
+    "rule": "D6 (docs/plan.md, author decisions 2026-10-18): token log-probabilities are RQ2's primary internal measure if logprob_coverage >= 0.95 for every model in the pilot; otherwise sampled confidence with disattenuation by the sampling variance at k",
+    "threshold": 0.95,
+    "models": {
+      "gemma3-12b": {
+        "rows": 3372,
+        "logprob_coverage": 0.7019572953736655,
+        "logprobs_returned": 1.0,
+        "passes": false
+      },
+      "llama3.1-8b": {
+        "rows": 3372,
+        "logprob_coverage": 0.6699288256227758,
+        "logprobs_returned": 1.0,
+        "passes": false
+      },
+      "phi4-14b": {
+        "rows": 3372,
+        "logprob_coverage": 0.6972123368920522,
+        "logprobs_returned": 1.0,
+        "passes": false
+      }
+    },
+    "primary": {
+      "internal": "internal",
+      "correction": "disattenuate"
+    },
+    "k_samples": 5
+  },
+  "measures": [
+    {
+      "internal": "internal",
+      "correction": "disattenuate",
+      "role": "primary"
+    },
+    {
+      "internal": "internal",
+      "correction": "none",
+      "role": "sensitivity"
+    }
+  ]
+}

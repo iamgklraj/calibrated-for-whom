@@ -1,0 +1,5 @@
+model,graded,llm_correct,llm_incorrect,llm_not_attempted,strict_correct,llm_correct_strict_no,llm_not_correct_strict_yes,share_llm_correct_when_strict_no
+gemma3-12b,164,120,44,0,26,94,0,0.6811594202898551
+llama3.1-8b,139,105,34,0,13,92,0,0.7301587301587301
+phi4-14b,164,126,38,0,6,120,0,0.759493670886076
+qwen2.5-14b,164,139,25,0,17,122,0,0.8299319727891157

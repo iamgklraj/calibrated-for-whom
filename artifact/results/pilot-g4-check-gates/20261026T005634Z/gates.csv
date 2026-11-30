@@ -1,0 +1,7 @@
+gate,criterion,model,value,threshold,pass,status,source,note
+G4,"accuracy among scored items, mintaka (open)",gemma3-12b,0.64,"in [0.1000, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mintaka",gemma3-12b,0.0,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mintaka (open)",llama3.1-8b,0.5483870967741935,"in [0.1000, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mintaka",llama3.1-8b,0.01,<= 0.3,True,pass,responses.jsonl,
+G4,"accuracy among scored items, mintaka (open)",phi4-14b,0.69,"in [0.1000, 0.9]",True,pass,responses.jsonl; questions.jsonl,
+G4,"abstentions, mintaka",phi4-14b,0.0,<= 0.3,True,pass,responses.jsonl,

@@ -1,0 +1,2 @@
+model,rows,rows_without_probes,seeds_not_five,repeating_cells,seeds_1_to_5,off_rule,reseed_equals_registered
+qwen2.5-14b,10500,0,0,0,0,0,True

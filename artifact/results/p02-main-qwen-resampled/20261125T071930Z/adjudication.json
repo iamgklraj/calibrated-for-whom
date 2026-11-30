@@ -1,0 +1,30 @@
+{
+  "written_by": "scripts/adjudicate.py apply",
+  "rule": "plan-main-2026-11-18.md, section 4: the author's verdict is final for every row with the pair that the grader judged; on unsure the matching grade stands; a row with no verdict keeps its matching grade",
+  "created_utc": "2026-11-23T19:55:36Z",
+  "source_run": "results/p02-main-qwen/20261122T074528Z",
+  "source_responses_sha256": "b5eec5bc0cd70e0d5fa0d0440545f345a9218b86f57556c71539ae5aa13ce2e7",
+  "sheet": "data/labels/adjudication_qwen_sheet.csv",
+  "sheet_sha256": "7c4e1e2106752656dd12c8f3e8faf502cf6dbb65aa74551450a2bcf4d809083a",
+  "key": "data/labels/.keys/adjudication_qwen_key.jsonl",
+  "key_sha256": "a5dc1bd829db8e1bfa030c5f4cdda46a336122be72630406457f72ebbdf93b38",
+  "sheet_copy": "adjudication_sheet.csv",
+  "key_copy": "adjudication_key.jsonl",
+  "script_sha256": "e300264c206038732320246cfec971cd06d8a66533cf24c5a519df764d7d5b6b",
+  "max_extra_tokens": 8,
+  "rows": 10500,
+  "pairs": 140,
+  "pairs_by_label": {
+    "CORRECT": 120,
+    "unsure": 6,
+    "INCORRECT": 10,
+    "NOT_ATTEMPTED": 4
+  },
+  "rows_by_label": {
+    "CORRECT": 220,
+    "NOT_ATTEMPTED": 5,
+    "INCORRECT": 17,
+    "unsure": 13
+  },
+  "rows_without_verdict_on_sheet": 0
+}

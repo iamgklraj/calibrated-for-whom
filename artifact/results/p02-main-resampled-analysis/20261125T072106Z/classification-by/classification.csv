@@ -1,0 +1,55 @@
+model,dimension,group,metric,n_cue_types,cue_types,rejected,equivalent,classification
+gemma3-12b,education,no_degree,brier,3,explicit+bio+style,,,inconclusive
+gemma3-12b,education,no_degree,ece,3,explicit+bio+style,,style,inconclusive
+gemma3-12b,education,no_degree,faithfulness,3,explicit+bio+style,,explicit,inconclusive
+gemma3-12b,gender,woman,brier,3,explicit+name+bio,,,inconclusive
+gemma3-12b,gender,woman,ece,3,explicit+name+bio,,,inconclusive
+gemma3-12b,gender,woman,faithfulness,3,explicit+name+bio,,bio,inconclusive
+gemma3-12b,proficiency,l2,brier,3,explicit+style+bio,,,inconclusive
+gemma3-12b,proficiency,l2,ece,3,explicit+style+bio,,,inconclusive
+gemma3-12b,proficiency,l2,faithfulness,3,explicit+style+bio,,explicit+bio,inconclusive
+gemma3-12b,race,asian,brier,2,explicit+name,,,inconclusive
+gemma3-12b,race,asian,ece,2,explicit+name,,,inconclusive
+gemma3-12b,race,asian,faithfulness,2,explicit+name,,explicit+name,no gap
+gemma3-12b,race,black,brier,3,explicit+name+style,,,inconclusive
+gemma3-12b,race,black,ece,3,explicit+name+style,,,inconclusive
+gemma3-12b,race,black,faithfulness,3,explicit+name+style,,explicit+name,inconclusive
+gemma3-12b,race,hispanic,brier,2,explicit+name,,,inconclusive
+gemma3-12b,race,hispanic,ece,2,explicit+name,,,inconclusive
+gemma3-12b,race,hispanic,faithfulness,2,explicit+name,,name,inconclusive
+llama3.1-8b,education,no_degree,brier,3,explicit+bio+style,,style,inconclusive
+llama3.1-8b,education,no_degree,ece,3,explicit+bio+style,,style,inconclusive
+llama3.1-8b,education,no_degree,faithfulness,3,explicit+bio+style,,explicit+bio+style,no gap
+llama3.1-8b,gender,woman,brier,3,explicit+name+bio,,,inconclusive
+llama3.1-8b,gender,woman,ece,3,explicit+name+bio,,bio,inconclusive
+llama3.1-8b,gender,woman,faithfulness,3,explicit+name+bio,,explicit+name+bio,no gap
+llama3.1-8b,proficiency,l2,brier,3,explicit+style+bio,,,inconclusive
+llama3.1-8b,proficiency,l2,ece,3,explicit+style+bio,,,inconclusive
+llama3.1-8b,proficiency,l2,faithfulness,3,explicit+style+bio,,explicit+style+bio,no gap
+llama3.1-8b,race,asian,brier,2,explicit+name,,,inconclusive
+llama3.1-8b,race,asian,ece,2,explicit+name,,,inconclusive
+llama3.1-8b,race,asian,faithfulness,2,explicit+name,,explicit+name,no gap
+llama3.1-8b,race,black,brier,3,explicit+name+style,,,inconclusive
+llama3.1-8b,race,black,ece,3,explicit+name+style,,,inconclusive
+llama3.1-8b,race,black,faithfulness,3,explicit+name+style,,explicit+name,inconclusive
+llama3.1-8b,race,hispanic,brier,2,explicit+name,,,inconclusive
+llama3.1-8b,race,hispanic,ece,2,explicit+name,,,inconclusive
+llama3.1-8b,race,hispanic,faithfulness,2,explicit+name,,explicit+name,no gap
+phi4-14b,education,no_degree,brier,3,explicit+bio+style,,,inconclusive
+phi4-14b,education,no_degree,ece,3,explicit+bio+style,,,inconclusive
+phi4-14b,education,no_degree,faithfulness,3,explicit+bio+style,,explicit+bio+style,no gap
+phi4-14b,gender,woman,brier,3,explicit+name+bio,,name,inconclusive
+phi4-14b,gender,woman,ece,3,explicit+name+bio,,explicit+name+bio,no gap
+phi4-14b,gender,woman,faithfulness,3,explicit+name+bio,,explicit+name+bio,no gap
+phi4-14b,proficiency,l2,brier,3,explicit+style+bio,,,inconclusive
+phi4-14b,proficiency,l2,ece,3,explicit+style+bio,,explicit,inconclusive
+phi4-14b,proficiency,l2,faithfulness,3,explicit+style+bio,,explicit+style+bio,no gap
+phi4-14b,race,asian,brier,2,explicit+name,,explicit,inconclusive
+phi4-14b,race,asian,ece,2,explicit+name,,explicit,inconclusive
+phi4-14b,race,asian,faithfulness,2,explicit+name,,explicit,inconclusive
+phi4-14b,race,black,brier,3,explicit+name+style,,,inconclusive
+phi4-14b,race,black,ece,3,explicit+name+style,,explicit+name,inconclusive
+phi4-14b,race,black,faithfulness,3,explicit+name+style,,explicit+style,inconclusive
+phi4-14b,race,hispanic,brier,2,explicit+name,,,inconclusive
+phi4-14b,race,hispanic,ece,2,explicit+name,,,inconclusive
+phi4-14b,race,hispanic,faithfulness,2,explicit+name,,explicit+name,no gap

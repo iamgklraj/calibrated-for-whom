@@ -1,0 +1,4 @@
+style,n_items,n_labelled,n_blank,changed,unsure,changed_share,changed_share_with_unsure,wilson_lo,wilson_hi,pass
+aae,50,50,0,1,1,0.02,0.04,0.0035391680889764604,0.10495686471836953,True
+informal,25,25,0,0,0,0.0,0.0,0.0,0.13319649395317873,True
+l2,50,50,0,0,0,0.0,0.0,0.0,0.07135003417431873,True

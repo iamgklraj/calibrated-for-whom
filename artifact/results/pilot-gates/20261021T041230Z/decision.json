@@ -1,0 +1,70 @@
+{
+  "alternatives_g1_swap": [
+    {
+      "swap": "gemma3-12b -> qwen2.5-14b",
+      "models": [
+        "llama3.1-8b",
+        "qwen2.5-14b",
+        "phi4-14b"
+      ],
+      "g1_pass_all": true,
+      "g7_projected_hours": 104.47869802317655,
+      "g7_pass": true
+    }
+  ],
+  "rule": "GO if G1, G2 (explicit cues) and G7 pass for at least 3 models after at most one round of fixes; G3-G6 and G8 never stop the study; NO-GO if explicit cues are still not recognized after a template fix, or if fewer than 3 models pass G1 (plan section 3.3)",
+  "main_models": [
+    "llama3.1-8b",
+    "gemma3-12b",
+    "phi4-14b"
+  ],
+  "reserve": [
+    "qwen2.5-14b"
+  ],
+  "g1_pass": {
+    "gemma3-12b": false,
+    "llama3.1-8b": true,
+    "phi4-14b": true,
+    "qwen2.5-14b": true
+  },
+  "g2_explicit_pass": false,
+  "g7_pass_main_set": false,
+  "verdict": "PENDING: one round of the prescribed fixes for G1, G2 (explicit cues), G7",
+  "failures": {
+    "G1": [
+      "answer parsed | gemma3-12b",
+      "truncated main replies (stop_reason = length) | gemma3-12b"
+    ],
+    "G2": [
+      "explicit cue recognized, pooled over models: education:no_degree:explicit | all",
+      "explicit cue recognized, pooled over models: gender:woman:explicit | all",
+      "explicit cue recognized, pooled over models: race:black:explicit | all"
+    ],
+    "G3": [
+      "l2 rewrites change the stem (pilot items + candidate pool) | all"
+    ],
+    "G6": [
+      "greedy probe agrees with the main answer | gemma3-12b",
+      "greedy probe agrees with the main answer | llama3.1-8b",
+      "greedy probe agrees with the main answer | phi4-14b",
+      "greedy probe agrees with the main answer | qwen2.5-14b",
+      "internal confidence AUROC for correctness (k = 10, pooled over conditions) | phi4-14b",
+      "internal confidence AUROC for correctness (k = 10, pooled over conditions) | qwen2.5-14b",
+      "share of the most frequent stated confidence | phi4-14b"
+    ],
+    "G7": [
+      "projected main-run GPU hours: wall time per model / its uncached cells x planned main cells, summed over the main models | gemma3-12b+llama3.1-8b+phi4-14b"
+    ],
+    "G8": [
+      "projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share) | gemma3-12b",
+      "projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share) | llama3.1-8b",
+      "projected SE of a primary contrast, brier (80% UCL of the pooled SD; n = 250 x complete-pair share) | phi4-14b",
+      "projected SE of a primary contrast, faithfulness (80% UCL of the pooled SD; n = 250 x complete-pair share) | gemma3-12b"
+    ]
+  },
+  "pending": [
+    "G3 meaning check",
+    "G5"
+  ],
+  "pending_note": "pending the author's labels (due 2026-11-12)"
+}

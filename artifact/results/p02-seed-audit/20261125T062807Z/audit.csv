@@ -1,0 +1,4 @@
+model,rows,rows_without_probes,seeds_not_five,repeating_cells,seeds_1_to_5,off_rule,reseed_equals_registered
+llama3.1-8b,10500,0,0,0,0,0,True
+gemma3-12b,10500,0,0,0,0,0,True
+phi4-14b,10500,0,0,0,0,0,True

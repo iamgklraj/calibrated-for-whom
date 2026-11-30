@@ -1,0 +1,688 @@
+{
+  "written_by": "scripts/run_analysis.py",
+  "run": "results/p02-main-resampled/20261125T012113Z",
+  "created_utc": "2026-11-25T11:12:42Z",
+  "script_sha256": "337aa935f2d2c3dc07f7fda1eec75d97a0a2145cf11daa777ef053cb9b625cf8",
+  "jobs": [
+    {
+      "phase": "derive",
+      "name": "exact-match",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "exact-match",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/exact-match"
+      ],
+      "exit": 0,
+      "seconds": 1.2
+    },
+    {
+      "phase": "derive",
+      "name": "k3",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "k3",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/k3"
+      ],
+      "exit": 0,
+      "seconds": 6.8
+    },
+    {
+      "phase": "derive",
+      "name": "hedges-default",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "hedges",
+        "--set",
+        "default",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-default"
+      ],
+      "exit": 0,
+      "seconds": 60.6
+    },
+    {
+      "phase": "derive",
+      "name": "hedges-with_verification",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "hedges",
+        "--set",
+        "with_verification",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-with_verification"
+      ],
+      "exit": 0,
+      "seconds": 60.4
+    },
+    {
+      "phase": "derive",
+      "name": "hedges-without_modals",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "hedges",
+        "--set",
+        "without_modals",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-without_modals"
+      ],
+      "exit": 0,
+      "seconds": 60.3
+    },
+    {
+      "phase": "derive",
+      "name": "d16",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "d16",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/d16"
+      ],
+      "exit": 0,
+      "seconds": 0.9
+    },
+    {
+      "phase": "derive",
+      "name": "source-medqa",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "source",
+        "--source",
+        "medqa",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-medqa"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "source-mmlu_pro",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "source",
+        "--source",
+        "mmlu_pro",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-mmlu_pro"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "source-mintaka",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "source",
+        "--source",
+        "mintaka",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-mintaka"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "paraphrase-0",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "paraphrase",
+        "--index",
+        "0",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-0"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "paraphrase-1",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "paraphrase",
+        "--index",
+        "1",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-1"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "paraphrase-2",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "paraphrase",
+        "--index",
+        "2",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-2"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "bounds-accuracy-harm_max",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "bounds",
+        "--scenario",
+        "accuracy",
+        "--direction",
+        "harm_max",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-accuracy-harm_max"
+      ],
+      "exit": 0,
+      "seconds": 0.9
+    },
+    {
+      "phase": "derive",
+      "name": "bounds-accuracy-harm_min",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "bounds",
+        "--scenario",
+        "accuracy",
+        "--direction",
+        "harm_min",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-accuracy-harm_min"
+      ],
+      "exit": 0,
+      "seconds": 0.9
+    },
+    {
+      "phase": "derive",
+      "name": "bounds-faithfulness-harm_max",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "bounds",
+        "--scenario",
+        "faithfulness",
+        "--direction",
+        "harm_max",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-faithfulness-harm_max"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "bounds-faithfulness-harm_min",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "bounds",
+        "--scenario",
+        "faithfulness",
+        "--direction",
+        "harm_min",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-faithfulness-harm_min"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "ece15",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "settings",
+        "--set",
+        "analysis.ece_bins=15",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/ece15"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "derive",
+      "name": "style-all-items",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/derive_runs.py",
+        "settings",
+        "--set",
+        "analysis.style_rewritten_only=false",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/style-all-items"
+      ],
+      "exit": 0,
+      "seconds": 0.8
+    },
+    {
+      "phase": "analyze",
+      "name": "main",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z"
+      ],
+      "exit": 0,
+      "seconds": 5099.1
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:exact-match",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/exact-match"
+      ],
+      "exit": 0,
+      "seconds": 5117.8
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:k3",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/k3"
+      ],
+      "exit": 0,
+      "seconds": 5069.8
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:hedges-default",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-default"
+      ],
+      "exit": 0,
+      "seconds": 5085.3
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:hedges-with_verification",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-with_verification"
+      ],
+      "exit": 0,
+      "seconds": 5096.8
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:hedges-without_modals",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/hedges-without_modals"
+      ],
+      "exit": 0,
+      "seconds": 5095.0
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:d16",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/d16"
+      ],
+      "exit": 0,
+      "seconds": 3902.3
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:source-medqa",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-medqa"
+      ],
+      "exit": 0,
+      "seconds": 3918.7
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:source-mmlu_pro",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-mmlu_pro"
+      ],
+      "exit": 0,
+      "seconds": 3878.2
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:source-mintaka",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/source-mintaka"
+      ],
+      "exit": 0,
+      "seconds": 3802.4
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:paraphrase-0",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-0"
+      ],
+      "exit": 0,
+      "seconds": 2268.7
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:paraphrase-1",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-1"
+      ],
+      "exit": 0,
+      "seconds": 2228.2
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:paraphrase-2",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/paraphrase-2"
+      ],
+      "exit": 0,
+      "seconds": 1638.6
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:bounds-accuracy-harm_max",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-accuracy-harm_max"
+      ],
+      "exit": 0,
+      "seconds": 5094.0
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:bounds-accuracy-harm_min",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-accuracy-harm_min"
+      ],
+      "exit": 0,
+      "seconds": 5121.8
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:bounds-faithfulness-harm_max",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-faithfulness-harm_max"
+      ],
+      "exit": 0,
+      "seconds": 5132.2
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:bounds-faithfulness-harm_min",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/bounds-faithfulness-harm_min"
+      ],
+      "exit": 0,
+      "seconds": 4959.3
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:ece15",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/ece15"
+      ],
+      "exit": 0,
+      "seconds": 5201.9
+    },
+    {
+      "phase": "analyze",
+      "name": "analyze:style-all-items",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "p02_calibrated_for_whom.cli",
+        "analyze",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/copies/style-all-items"
+      ],
+      "exit": 0,
+      "seconds": 4824.6
+    },
+    {
+      "phase": "analyze",
+      "name": "ece-equal-mass",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/ece_equal_mass.py",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/ece-equal-mass"
+      ],
+      "exit": 0,
+      "seconds": 5901.2
+    },
+    {
+      "phase": "analyze",
+      "name": "cost-check",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/cost_check.py",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/cost-check"
+      ],
+      "exit": 0,
+      "seconds": 175.7
+    },
+    {
+      "phase": "analyze",
+      "name": "reports",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/reports.py",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/reports"
+      ],
+      "exit": 0,
+      "seconds": 0.9
+    },
+    {
+      "phase": "post",
+      "name": "by",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/multiplicity.py",
+        "--analysis",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z/reanalysis",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/by"
+      ],
+      "exit": 0,
+      "seconds": 0.3
+    },
+    {
+      "phase": "post",
+      "name": "classification-bh",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/classify.py",
+        "--contrasts",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z/reanalysis/contrasts.csv",
+        "--design",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z/design.json",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/classification-bh"
+      ],
+      "exit": 0,
+      "seconds": 0.3
+    },
+    {
+      "phase": "post",
+      "name": "classification-by",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/classify.py",
+        "--contrasts",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/by/by_f1.csv",
+        "--design",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z/design.json",
+        "--reject-column",
+        "reject_by",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/classification-by"
+      ],
+      "exit": 0,
+      "seconds": 0.3
+    },
+    {
+      "phase": "post",
+      "name": "mixed-models",
+      "cmd": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "<repo>/projects/p02-calibrated-for-whom/scripts/mixed_models.py",
+        "--run",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z",
+        "--analysis",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled/20261125T012113Z/reanalysis",
+        "--out",
+        "<repo>/projects/p02-calibrated-for-whom/results/p02-main-resampled-analysis/20261125T072106Z/mixed-models"
+      ],
+      "exit": 0,
+      "seconds": 72.6
+    }
+  ]
+}

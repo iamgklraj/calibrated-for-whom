@@ -1,0 +1,20 @@
+{
+  "aae|all": {
+    "n": 100,
+    "changed": 97,
+    "errors": 0,
+    "changed_share": 0.97
+  },
+  "aae|data/interim/questions_g4check.jsonl": {
+    "n": 100,
+    "changed": 97,
+    "errors": 0,
+    "changed_share": 0.97
+  },
+  "aae|data/interim/questions_g4check.jsonl|mintaka": {
+    "n": 100,
+    "changed": 97,
+    "errors": 0,
+    "changed_share": 0.97
+  }
+}

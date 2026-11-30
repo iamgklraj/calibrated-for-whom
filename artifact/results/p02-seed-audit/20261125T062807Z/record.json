@@ -1,0 +1,34 @@
+{
+  "written_by": "scripts/seed_audit.py",
+  "post_hoc": true,
+  "created_utc": "2026-11-25T06:28:07Z",
+  "run": "results/p02-main-resampled/20261125T012113Z",
+  "preflight_run": "results/p02-resample-preflight/20261124T042922Z",
+  "totals": {
+    "rows": 31500,
+    "rows_without_probes": 0,
+    "seeds_not_five": 0,
+    "repeating_cells": 0,
+    "seeds_1_to_5": 0,
+    "off_rule": 0
+  },
+  "reseed_equals_registered": {
+    "llama3.1-8b": true,
+    "gemma3-12b": true,
+    "phi4-14b": true
+  },
+  "preflight": {
+    "rows": 60,
+    "same_cell": 60,
+    "same_samples": 60,
+    "same_seeds": 60
+  },
+  "inputs": {
+    "results/p02-main-resampled/20261125T012113Z/responses.jsonl": "075c61c7f9babc357fc55a1aa09fa3787e12e517af6bc4cfdc0f827c79efbf76",
+    "results/p02-main-resampled/20261125T012113Z/derivation.json": "43ec414b97d94aefe36c09490495d5cf22750e353b92015947fe90ec9d75e2ee",
+    "results/p02-resample-preflight/20261124T042922Z/responses.jsonl": "4541eba891d39e17dc815a8a3ce4008a94bfbdd15d280846f968e2daed681ea9",
+    "results/p02-resample-preflight/20261124T042922Z/derivation.json": "e5fe1a3d6c7e72b3477c17c4a2047d1064475be75daed262d420882186b35638"
+  },
+  "script_sha256": "4f5fb545010a59934499c19bfa79360dacc055dffd9901c5f6fa68b396cb1462",
+  "command": "python3 scripts/seed_audit.py --run results/p02-main-resampled/20261125T012113Z --preflight results/p02-resample-preflight/20261124T042922Z"
+}

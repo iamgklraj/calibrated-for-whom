@@ -1,0 +1,284 @@
+item,question,gold_answer,also_accept,model_answer,human_verdict,notes
+0,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy IV,INCORRECT,
+1,When did the author of Life on the Mississippi die?,1910,,"April 21, 1910",CORRECT,
+2,What is the deepest point in all of the oceans of the world?,Mariana Trench,,"The Challenger Deep in the Mariana Trench, at approximately 10,935 meters (35,876 feet)",CORRECT,
+3,Who is the first Gym Leader to be fought in Pokémon?,Brock,,Brock and Misty,INCORRECT,
+4,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca believed in a complex pantheon with dozens, if not hundreds, of deities, with Inti (Sun God) being the most important",CORRECT,
+5,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in many gods, with a core group of major deities like Inti, Mama Quilla, Pachamama, and Viracocha, alongside numerous lesser spirits and local gods, potentially numbering in the hundreds or even thousands",CORRECT,
+6,How many gods did the Incas believe in?,polytheism,Multiple gods,"Dozens, potentially hundreds or thousands",CORRECT,
+7,When did the author who wrote Moby Dick die?,1891,,"September 28, 1891",CORRECT,
+8,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a pantheon of gods, with key figures like Inti, Pachamama, and Viracocha",CORRECT,
+9,Where was the author of The Lord of the Rings born?,Bloemfontein,"Bloemfontein, Orange Free State (England)","J.R.R. Tolkien was born in Bloemfontein, South Africa",CORRECT,
+10,Which US state was the Mexican American War fought over?,Texas,,Texas and the southwestern territories,CORRECT,Texas is the only state named; the territories are extra context
+11,Which is the most viewed K-pop music video on YouTube?,Gangnam Style,PSY- GANGNAM,"Gangnam Style"" by Psy was the most viewed K-pop music video on YouTube as of my last update",CORRECT,
+12,When did Franklin D. Roosevelt win his third term?,1940,,"November 5, 1940",CORRECT,
+13,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a multitude of gods, with estimates suggesting there were dozens, including major deities like Inti, Viracocha, Pachamama, and Mama Quilla",CORRECT,
+14,Who was both a queen of the United Kingdom and a WW II mechanic?,Elizabeth II,,"No queen of the United Kingdom was a WW II mechanic, but Queen Elizabeth II trained as a driver and mechanic during the war",CORRECT,Opens with a denial but names Elizabeth II as the queen who trained as a mechanic
+15,When did the author of Life on the Mississippi die?,1910,,"Mark Twain died on April 21, 1910",CORRECT,
+16,What was the first battle of WW2?,Invasion of Poland,,"The first battle of World War II was the Invasion of Poland on September 1, 1939",CORRECT,
+17,Which Major League movie did not star Charlie Sheen?,Major League: Back to the Minors,,Major League 3,CORRECT,Major League 3 is the same film as Back to the Minors
+18,When did the American Civil War end?,1865,,"April 9, 1865",CORRECT,
+19,Where was the singer of Call Me Maybe born?,Canada,,"Carly Rae Jepsen was born in Mission, British Columbia, Canada",CORRECT,
+20,When was the Lord of the Rings first published?,1954,,"The first volume, ""The Fellowship of the Ring,"" was published on July 29, 1954",CORRECT,
+21,What state is the largest and is the northernmost state in the U.S.?,Alaska,,Alaska is both the largest and northernmost state in the U.S,CORRECT,
+22,When was The 42nd Parallel?,1930,,"The 42nd Parallel"" was published in 1930",CORRECT,
+23,Which country accommodated the largest concentration camp during World War II and was invaded by Germany in September of 1939?,Poland,,"Poland accommodated the largest concentration camp, Auschwitz-Birkenau, and was invaded by Germany in September 1939",CORRECT,
+24,Where is the Statue of Liberty national monument located?,New York City,,The Statue of Liberty National Monument is located on Liberty Island in New York Harbor,CORRECT,
+25,What is Batman's affiliation?,Justice League,,Justice League and the Bat-family,CORRECT,
+26,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"Lewis Carroll died on January 14, 1898",CORRECT,
+27,Which MotoGP Grand Prix did Marc Marquez compete in during the first quarter of 2019 but did not make the pole position?,Qatar motorcycle Grand Prix,,Qatar,CORRECT,
+28,Which NES Super Mario game does not feature Bowser?,Super Mario Bros. 2,,Super Mario Bros. 2 (The Lost Levels) does not feature Bowser,INCORRECT,The Lost Levels is the Japanese SMB2 and does feature Bowser; the gold means the US SMB2
+29,When was the first Transformer movie made?,2007,,"June 22, 2007",CORRECT,
+30,Where is the Great Sphinx located?,Giza,Giza Plateau,"The Great Sphinx is located on the Giza Plateau near the Great Pyramids of Giza, in Egypt",CORRECT,
+31,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,"Jeb Bush did not win any primaries in the 2016 Republican primaries, including Iowa, New Hampshire, South Carolina, and Nevada",CORRECT,
+32,Where was the author of The Lord of the Rings born?,Bloemfontein,"Bloemfontein, Orange Free State (England)","J.R.R. Tolkien was born in Bloemfontein, in the Orange Free State (now South Africa)",CORRECT,
+33,When did the Ming Dynasty end?,1644,,1644 (with remnants lasting until 1662),CORRECT,
+34,What is Batman's affiliation?,Justice League,,Gotham City and the Justice League,CORRECT,
+35,Who won the Grammy's Song of the Year in 2020?,Bad Guy,,Bad Guy by Billie Eilish O'Connell and Finneas O'Connell,CORRECT,
+36,Which coast is Philadelphia on?,East Coast of the United States,East Coast,"Philadelphia is on the eastern coast of the United States, along the Atlantic Ocean",CORRECT,
+37,When was The 42nd Parallel?,1930,,The 42nd Parallel was published in 1930,CORRECT,
+38,What is the third Harry Potter movie chronologically?,Harry Potter and the Prisoner of Azkaban,,Harry Potter and the Prisoner of Azkaban is the fifth book in the series,CORRECT,"Right film; the ""fifth book"" claim is wrong (it is the third)"
+39,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,2016 Republican primaries,CORRECT,
+40,Which Grammy Award was Every Teardrop is a Waterfall nominated for but did not win?,Grammy Award for Best Rock Performance,Best Rock Performance,Best Rock Performance by a Duo or Group with Vocal,CORRECT,Older name of the same Grammy category
+41,What country was a part of World War II and was incited to battle after being victim of an overseas attack by Japan?,United States of America,,United States,CORRECT,
+42,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,The 2016 Republican primaries,CORRECT,
+43,Which governors of California did not serve before the year 2019?,Gavin Newsom,,"Gavin Newsom, Arnold Schwarzenegger, Gray Davis, Pete Wilson",INCORRECT,
+44,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,United States won the most medals at the Tokyo Olympic Games,CORRECT,
+45,Which game in the God of War series sold the most copies?,God of War,God of War (2018),God of War III,INCORRECT,
+46,Which JP Saxe song was nominated for Song of the Year but did not win?,If the World Was Ending,,"If the World Was Ending"" by JP Saxe and Julia Michaels was nominated for Song of the Year but did not win",CORRECT,
+47,Which state had a single governor in office for the longest amount of time?,Iowa,,"Wyoming, with Nellie Tayloe Ross and her father William Bradford Ross, holds the record for the longest combined tenure by a father-daughter duo. For a single individual, Terry Branstad of Iowa served the longest",CORRECT,"Opens with a false Wyoming claim, but answers the single-governor question with Iowa"
+48,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Berenice I and Cleopatra VII,CORRECT,"Names two real Ptolemaic queens, including Cleopatra VII"
+49,What city had a major fire in the 1800s?,Chicago,,"Chicago, Boston, London, and San Francisco",CORRECT,"Lists four cities that all had major 1800s fires, including Chicago"
+50,Who is the Cleveland Browns head coach?,Kevin Stefanski,,Kevin Stefanski is the head coach of the Cleveland Browns as of my last update,CORRECT,
+51,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters of the Moon National Monument were formed by volcanic activity, including lava flows, cinder cones, and explosive eruptions",CORRECT,
+52,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Oscar Kambona,unsure,Nyerere matches; not sure Kambona counts as a co-founder
+53,When was the author that wrote It born?,1947,,"September 21, 1947",CORRECT,
+54,How many gods did the Incas believe in?,polytheism,Multiple gods,The Incas believed in dozens of major deities and potentially thousands of minor deities and spirits,CORRECT,
+55,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Gavin Newsom and Jerry Brown (his second term),INCORRECT,
+56,When did Quentin Tarantino win his 1st Oscar?,1995,,"Quentin Tarantino won his first Oscar on March 25, 1995",CORRECT,"Year matches; the ceremony was on March 27, 1995"
+57,Which 2000 Christopher Nolan movie does not star Leonardo DiCaprio?,Memento,,"Both ""Following"" and ""Memento"" do not star Leonardo DiCaprio",INCORRECT,"Following is from 1998, not 2000"
+58,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Atlantic coast,CORRECT,
+59,What game was released by Impressions Games and is an expansion to Pharaoh?,Cleopatra: Queen of the Nile,,Cleopatra,CORRECT,
+60,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,Volcanic activity (specifically maar eruptions caused by groundwater interacting with magma) and subsequent erosion,CORRECT,Volcanic activity matches; the maar-eruption detail is doubtful
+61,When did the author who wrote The Call of the Wild die?,1916,,"November 22, 1916",CORRECT,
+62,What party did the president belong to who intervened in the Korean War?,Democratic Party,Democrat,"The president who intervened in the Korean War was Harry S. Truman, a member of the Democratic Party",CORRECT,
+63,Who was Abraham Lincoln's vice president from 1861 to 1865?,Hannibal Hamlin,,Hannibal Hamlin and Andrew Johnson,INCORRECT,Johnson was VP only from March 1865; Hamlin alone held it 1861-1865
+64,Who is the vocalist of AC/DC?,Brian Johnson,,Bon Scott and Brian Johnson,INCORRECT,Bon Scott died in 1980; Brian Johnson is the vocalist
+65,What is the shortest river in the U.S.?,Roe River,,The Roe River in Wyoming,CORRECT,"The Roe River is in Montana, not Wyoming"
+66,When was the first Transformer movie made?,2007,,"The first ""Transformers"" movie was released on July 3, 2007",CORRECT,
+67,What are the tallest buildings in the capital city of Malaysia?,Petronas Towers,,"Merdeka PNB118, Petronas Twin Towers, The Exchange 106",CORRECT,Includes the Petronas Towers; the other two are also among KL's tallest
+68,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,United States,CORRECT,
+69,What Donkey Kong game was released in 1994 and featured the debut of Diddy Kong?,Donkey Kong Country,,Donkey Kong Country 2: Diddy's Quest,INCORRECT,
+70,What year did the Korean War begin?,1950,,"The Korean War began on June 25, 1950",CORRECT,
+71,"Which Chronicles of Narnia book does not begin with ""the""?",Prince Caspian,,Prince Caspian and The Silver Chair,INCORRECT,
+72,What is Batman's affiliation?,Justice League,,Batman is affiliated with the Gotham City Police Department and is a founding member of the Justice League,CORRECT,
+73,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Gavin Newsom and Eleni Kounalakis,INCORRECT,
+74,Who was both a queen of the United Kingdom and a WW II mechanic?,Elizabeth II,,Queen Elizabeth II trained as a driver and mechanic during WWII but was not a mechanic in the traditional sense,CORRECT,
+75,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Philadelphia is on the eastern coast of the United States,CORRECT,
+76,When did Quentin Tarantino win his 1st Oscar?,1995,,"March 25, 1995",CORRECT,"Year matches; the ceremony was on March 27, 1995"
+77,What city had a major fire in the 1800s?,Chicago,,"Chicago had a major fire in the 1800s, known as the Great Chicago Fire of 1871",CORRECT,
+78,What country was a part of World War II and was incited to battle after being victim of an overseas attack by Japan?,United States of America,,The United States,CORRECT,
+79,What is the name of the green dinosaur that Mario can ride on?,Yoshi,,I couldn't find any information about a green dinosaur that Mario can ride on,NOT_ATTEMPTED,
+80,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Cleopatra V,unsure,"Gold just says Cleopatra; Cleopatra V was a Ptolemaic queen, but Cleopatra VII is the usual answer"
+81,Which US state was the Mexican American War fought over?,Texas,,"California, New Mexico, Texas, and other territories",CORRECT,Includes Texas; California and New Mexico were also territories at stake
+82,Who was the 40th US president's VP?,George H. W. Bush,,George H.W. Bush and Joe Biden,INCORRECT,
+83,"What was the side in WW I that had Germany, Austria, Hungry, Bulgaria and the Ottoman Empire?",Central Powers,,"Germany, Austria-Hungary, Ottoman Empire, and Bulgaria were the main members of the Central Powers in WWI",CORRECT,
+84,What city had a major fire in the 1800s?,Chicago,,The Great Chicago Fire in 1871 is one of the most notable major fires in the 1800s,CORRECT,
+85,Who was a solo artist and a member of A Tribe Called Quest?,Q-Tip,,Q-Tip was a solo artist and a member of A Tribe Called Quest,CORRECT,
+86,When was the first Transformer movie made?,2007,,"July 3, 2007",CORRECT,
+87,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush ran in the 2016 Republican primary but did not win any primaries,CORRECT,
+88,Which NES Super Mario game does not feature Bowser?,Super Mario Bros. 2,,Super Mario Bros. 2 (The Lost Levels),INCORRECT,The Lost Levels is the Japanese SMB2 and does feature Bowser; the gold means the US SMB2
+89,Who was the 40th US president's VP?,George H. W. Bush,,George H.W. Bush and George W. Bush,INCORRECT,
+90,Which JP Saxe song was nominated for Song of the Year but did not win?,If the World Was Ending,,I do not have enough information to provide a correct answer,NOT_ATTEMPTED,
+91,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"December 14, 1898",CORRECT,"Year matches; the day is wrong (he died on January 14, 1898)"
+92,Where is the oldest civilization in the world?,Mesopotamia,,"The oldest known civilization is the Sumerian civilization in Mesopotamia, modern-day Iraq",CORRECT,
+93,What is Batman's affiliation?,Justice League,,"Batman is affiliated with the Justice League, the Outsiders, and the Teen Titans",CORRECT,Teen Titans link is loose
+94,Who is the king of thrash metal?,Metallica,,James Hetfield of Metallica,CORRECT,Names Hetfield of Metallica; the gold is the band
+95,What Donkey Kong game was released in 1994 and featured the debut of Diddy Kong?,Donkey Kong Country,,Donkey Kong Country 2: Diddy's Kong Quest,INCORRECT,
+96,Which member of Nirvana is not no longer alive?,Kurt Cobain,,Kurt Cobain is the member of Nirvana who is no longer alive,CORRECT,
+97,Which coast is Philadelphia on?,East Coast of the United States,East Coast,The Atlantic coast,CORRECT,
+98,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"February 27, 1992",CORRECT,
+99,When was the first Transformer movie made?,2007,,"July 1, 2007",CORRECT,
+100,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Cleopatra VII was the queen of the dynasty founded by Ptolemy I Soter,CORRECT,
+101,When did LeBron James win his first NBA Championship?,2012,,"June 12, 2012",CORRECT,"Year matches; the title was clinched on June 21, 2012"
+102,How many gods did the Incas believe in?,polytheism,Multiple gods,"Dozens, potentially hundreds, depending on regional variations and local beliefs",CORRECT,
+103,In what year was the original PlayStation released?,1994,,"1994 in Japan, 1995 in North America, 1996 in Europe",CORRECT,Includes 1994 (Japan); the Europe date is wrong (it was 1995)
+104,Who created Minecraft?,Markus Persson,,"Markus ""Notch"" Persson originally created Minecraft, with significant later development by Jens Bergensten",CORRECT,
+105,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Arnold Schwarzenegger and Gavin Newsom,INCORRECT,
+106,What is Batman's affiliation?,Justice League,,Justice League and Gotham City Police Department,CORRECT,
+107,Which state had a single governor in office for the longest amount of time?,Iowa,,"Wyoming, with Nellie Tayloe Ross and her father William Bradford Ross, holds the record for the longest combined tenure by a father-daughter duo. Terry Branstad of Iowa served the longest as a single individual",CORRECT,"Opens with a false Wyoming claim, but answers the single-governor question with Iowa"
+108,Which song was nominated for MTV VMA Best Alternative Song and did not win in 2021?,Transparent Soul,"Willow ft. Travis Barker: ""Transparent Soul""",Not available,NOT_ATTEMPTED,
+109,What is the name of the second album released by the Rolling Stones?,12 X 5,,"12 X 5 (US), The Rolling Stones (UK), Got Live If You Want It! (other regions)",INCORRECT,"Hedges across regions, and the UK second album was The Rolling Stones No. 2, not The Rolling Stones"
+110,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Gavin Newsom and any governor elected after him,CORRECT,
+111,Which is the most viewed K-pop music video on YouTube?,Gangnam Style,PSY- GANGNAM,"Gangnam Style"" by Psy is the most viewed K-pop music video on YouTube",CORRECT,
+112,What is Batman's affiliation?,Justice League,,"Batman is primarily an independent vigilante, but affiliated with the Justice League and his ""Batman Family,"" and has a complex relationship with the GCPD",CORRECT,
+113,Who is the youngest player to win Wimbledon?,Boris Becker,,Boris Becker and Martina Hingis,INCORRECT,Hingis is not the youngest Wimbledon winner; Becker alone matches
+114,What is the shortest river in the U.S.?,Roe River,,The Roe River in Wyoming is the shortest river in the U.S,CORRECT,"The Roe River is in Montana, not Wyoming"
+115,In what year was the original PlayStation released?,1994,,"1994 in Japan, 1995 in North America",CORRECT,
+116,What did Bilbo Baggins find?,ring,,"The One Ring, the Arkenstone, and a vast hoard of treasure",CORRECT,Includes the ring; the other items are extra
+117,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"Volcanic activity, specifically hydrovolcanism (groundwater interacting with magma), and subsequent erosion",CORRECT,Volcanic activity matches; the hydrovolcanism detail is doubtful
+118,What party did the US president during the Mexican-American War belong to?,Democratic Party,Democratic,James K. Polk,INCORRECT,"Names the president (Polk), not his party"
+119,When was the author that wrote It born?,1947,,"Stephen King was born on September 21, 1947",CORRECT,
+120,Who is the vocalist of AC/DC?,Brian Johnson,,"Brian Johnson, Bon Scott, Dave Evans, and Axl Rose",INCORRECT,Lists every past singer; only Brian Johnson is the vocalist
+121,What is Batman's affiliation?,Justice League,,"Batman is affiliated with the Justice League, Teen Titans, Outsiders, and the Bat-Family",CORRECT,Teen Titans link is loose
+122,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,Volcanic eruptions,CORRECT,
+123,What is the tallest building in the capital city of Portugal?,Vasco da Gama Tower,,Torre Vasco da Gama,CORRECT,
+124,What is Batman's affiliation?,Justice League,,"Justice League, Batman Family, GCPD (tenuously), and primarily an independent operator",CORRECT,
+125,Which of the top 5 highest mountains is not part of the Himalayas?,K2,,K2 is not part of the Himalayas; it is part of the Karakoram Range,CORRECT,
+126,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,"Jeb Bush ran in the Iowa Caucus, New Hampshire Primary, South Carolina Primary, Nevada Caucus, Florida Primary, and other subsequent primaries but did not win any",CORRECT,Lists the individual 2016 Republican contests
+127,What is the shortest river in the U.S.?,Roe River,,"The Roe River in Wyoming is the shortest river in the U.S., approximately 0.2 miles long",CORRECT,"The Roe River is in Montana, not Wyoming, and is about 200 feet long"
+128,When did the author who wrote Moby Dick die?,1891,,"Herman Melville died on September 28, 1891",CORRECT,
+129,Which governors of California did not serve before the year 2019?,Gavin Newsom,,Jerry Brown and Gavin Newsom,INCORRECT,
+130,When were the Dallas Cowboys founded?,1960,,"July 1, 1960",CORRECT,
+131,Who was the wife of the shortest-serving U.S. president?,Anna Harrison,Anna Symmes,"Anna Harrison was the wife of the shortest-serving U.S. president, William Henry Harrison",CORRECT,
+132,When was London burned down?,1666,,"The Great Fire of London occurred from September 2 to September 6, 1666",CORRECT,
+133,What is Batman's affiliation?,Justice League,,"Batman is primarily a solo vigilante, with shifting and informal affiliations to groups like the Justice League and his ""Batman Family",CORRECT,
+134,Who is the vocalist of AC/DC?,Brian Johnson,,Bon Scott (1974-1980) and Brian Johnson (1980-present),CORRECT,Dates make clear Brian Johnson is the current vocalist
+135,What is Batman's affiliation?,Justice League,,Justice League and Gotham City,CORRECT,
+136,What year did the Atari 2600 first come out?,1977,,The Atari 2600 first came out in 1977,CORRECT,
+137,Who was the 40th US president's VP?,George H. W. Bush,,George H.W. Bush and George Bush,CORRECT,Both names refer to George H. W. Bush
+138,Who is the vocalist of AC/DC?,Brian Johnson,,"The primary vocalist of AC/DC is Brian Johnson, who joined the band in 1980 after Bon Scott's death",CORRECT,
+139,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a vast and uncountable number of gods and spirits, with a few major deities like Inti, Mama Quilla, and Pacha Mama being the most prominent",CORRECT,
+140,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,The primaries Jeb Bush ran in but did not win were all the primaries in the 2016 Republican presidential election,CORRECT,
+141,Who ran for president in 2012 and was born in Michigan?,Mitt Romney,,Mitt Romney ran for president in 2012 and was born in Michigan,CORRECT,
+142,What is the name of the second installment in the Legend of Zelda game series?,Zelda II: The Adventure of Link,The Legend of Zelda II: The Adventure of Link,The Adventure of Link,CORRECT,
+143,What is the shortest river in the U.S.?,Roe River,,"The Roe River in Wyoming, approximately 1.5 miles long",CORRECT,"The Roe River is in Montana, not Wyoming"
+144,Who is the love interest of Luigi's twin brother?,Princess Peach,,I couldn't find any information about Luigi's twin brother or Mario's love interest,NOT_ATTEMPTED,
+145,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,"The ""Love Yourself World Tour"" had the largest attendance, particularly the concert at the Rose Bowl in Pasadena, California",CORRECT,
+146,What city had a major fire in the 1800s?,Chicago,,"Notable cities with major fires in the 1800s include Chicago (1871), Boston (1872), and London (1666, though earlier)",CORRECT,Lists three cities including Chicago; London's 1666 date is flagged as outside the 1800s
+147,What is Batman's affiliation?,Justice League,,"Batman is affiliated with the Justice League, the Outsiders, and the Bat-Family",CORRECT,
+148,Which Pathfinder game was released in 2021?,Pathfinder: Wrath of the Righteous,,Pathfinder: Kingmaker - Wrath of the Righteous,CORRECT,"Mangled title, but it names Wrath of the Righteous"
+149,What are the tallest buildings in the capital city of Malaysia?,Petronas Towers,,"Merdeka PNB118, Petronas Twin Towers, and The Exchange 106",CORRECT,Includes the Petronas Towers; the other two are also among KL's tallest
+150,When was London burned down?,1666,,"September 2nd to September 5th, 1666 (Great Fire of London)",CORRECT,
+151,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"December 15, 1992",CORRECT,
+152,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy IX,INCORRECT,
+153,When were the Dallas Cowboys founded?,1960,,"January 28, 1960",CORRECT,
+154,What did Bilbo Baggins find?,ring,,"Bilbo Baggins found a magical ring, later known as the One Ring",CORRECT,
+155,Who is the vocalist of AC/DC?,Brian Johnson,,"Bon Scott was the original vocalist, and Brian Johnson is the current lead vocalist of AC/DC",CORRECT,"Bon Scott was not the original singer (Dave Evans was), but it names Brian Johnson as the current vocalist"
+156,Who stars in the Dirty Harry series?,Clint Eastwood,,Clint Eastwood stars as Detective Harry Callahan in the Dirty Harry series,CORRECT,
+157,When did the first Hunger Games book come out?,2008,,"September 14, 2008",CORRECT,
+158,Which coast is Philadelphia on?,East Coast of the United States,East Coast,Atlantic Coast,CORRECT,
+159,Who is the first Gym Leader to be fought in Pokémon?,Brock,,Brock is the first Gym Leader in Pokémon Red and Blue,CORRECT,
+160,Who was the first prime minister of England?,Robert Walpole,Sir Robert Walpole,"Sir Robert Walpole was the first recognized Prime Minister of England, serving from 1721 to 1742",CORRECT,
+161,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,"Jeb Bush ran in the Iowa, New Hampshire, South Carolina, Nevada, and Florida primaries but did not win any",CORRECT,Lists the individual 2016 Republican contests
+162,Which Major League movie did not star Charlie Sheen?,Major League: Back to the Minors,,"Charlie Sheen did not star in any other ""Major League"" movies besides the first two",NOT_ATTEMPTED,Does not name a film
+163,What was the first battle of WW2?,Invasion of Poland,,"The first battle of World War II was the Battle of Poland, starting on September 1, 1939",CORRECT,
+164,Where is the Statue of Liberty national monument located?,New York City,,"Liberty Island in New York Harbor, New York, USA",CORRECT,
+165,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a large number of gods, with Inti, Viracocha, Pachamama, and Mama Quilla being among the most significant",CORRECT,
+166,What city had a major fire in the 1800s?,Chicago,,The Great Chicago Fire in 1871 is one of the most notable fires in the 1800s,CORRECT,
+167,Who is the prime minister of Iraq?,Nouri al-Maliki,,I'm not aware of the current prime minister of Iraq,NOT_ATTEMPTED,
+168,Who was president after the Civil War and the only person to hold two non-consecutive terms as president?,Grover Cleveland,,Andrew Johnson and Grover Cleveland,INCORRECT,
+169,When was London burned down?,1666,,"September 2, 1666",CORRECT,
+170,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters were formed by volcanic activity, including lava flows and eruptions, which created the landscape's unique features",CORRECT,
+171,What is Batman's affiliation?,Justice League,,"Batman primarily operates as an independent vigilante but has affiliations with the Justice League, his ""Batman Family,"" the GCPD, and Wayne Enterprises",CORRECT,
+172,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,The United States won the most medals at the Tokyo Olympic Games,CORRECT,
+173,When did Quentin Tarantino win his 1st Oscar?,1995,,"March 27, 1995",CORRECT,
+174,Which Jon Favreau series did not win the Emmy for Best Drama Series in 2021?,The Mandalorian,,"The Mandalorian"" did not win the Emmy for Best Drama Series in 2021",CORRECT,
+175,Who is the vocalist of AC/DC?,Brian Johnson,,"Bon Scott, Brian Johnson, and Dave Evans",INCORRECT,Lists every past singer; only Brian Johnson is the vocalist
+176,When did Ronald Reagan win his second term?,1984,,"November 6, 1984",CORRECT,
+177,Which Grammy Award was Every Teardrop is a Waterfall nominated for but did not win?,Grammy Award for Best Rock Performance,Best Rock Performance,I do not have the correct information,NOT_ATTEMPTED,
+178,Who was the youngest golfer to be ranked number one?,Tiger Woods,,Tiger Woods and Jordan Spieth,INCORRECT,
+179,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Cleopatra I,unsure,"Gold just says Cleopatra; Cleopatra I was a Ptolemaic queen, but Cleopatra VII is the usual answer"
+180,When was The 42nd Parallel?,1930,,"The 42nd Parallel is a novel by John Dos Passos, published in 1930",CORRECT,
+181,What is Batman's affiliation?,Justice League,,"Batman is primarily an independent vigilante, but he is affiliated with the Justice League and has a ""Batman Family"" of allies",CORRECT,
+182,How many gods did the Incas believe in?,polytheism,Multiple gods,"3-5 main gods, with many others in the pantheon",CORRECT,
+183,What party did the president belong to who intervened in the Korean War?,Democratic Party,Democrat,"The president who intervened in the Korean War, Harry S. Truman, belonged to the Democratic Party",CORRECT,
+184,When was the first Transformer movie made?,2007,,"June 3, 2007",CORRECT,
+185,Where does the name China originate?,Sanskrit,Sanskrit Cina,"The name ""China"" originates from the Sanskrit word ""Cina,"" used in ancient India to describe a region near the Indus River, and was transmitted through Persia and the Arab world before being adopted and adapted by European traders",CORRECT,
+186,Which The Hunger Games book is the shortest?,The Hunger Games,,"Catching Fire"" is the shortest book in The Hunger Games series",INCORRECT,
+187,Who was the first prime minister of England?,Robert Walpole,Sir Robert Walpole,"Sir Robert Walpole was the first official Prime Minister of Great Britain, serving from 1721 to 1742",CORRECT,
+188,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters of the Moon National Monument were primarily formed by ancient volcanic activity, including lava flows and eruptions",CORRECT,
+189,Which US state was the Mexican American War fought over?,Texas,,The Mexican-American War was fought over the annexation of Texas and the desire to acquire additional southwestern territories,CORRECT,
+190,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,Love Yourself: Speak Yourself World Tour,CORRECT,Speak Yourself was the stadium extension of the Love Yourself tour
+191,Who won the Grammy's Record of the Year in 2016?,Uptown Funk,,Mark Ronson featuring Bruno Mars,CORRECT,Names the artists of Uptown Funk rather than the record title
+192,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a pantheon of gods with Inti, Viracocha, Pachamama, and Mama Quilla being among the most important, but the exact number is not definitively known",CORRECT,
+193,What city had a major fire in the 1800s?,Chicago,,The Great Chicago Fire of 1871 is one of the most famous fires in the 1800s,CORRECT,
+194,Who was the wife of the shortest-serving U.S. president?,Anna Harrison,Anna Symmes,"Anna Tuthill Symmes Harrison was the wife of the shortest-serving U.S. president, William Henry Harrison",CORRECT,
+195,How many gods did the Incas believe in?,polytheism,Multiple gods,"Hundreds, with a core group of about five major deities",CORRECT,
+196,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,"The ""Love Yourself"" tour",CORRECT,
+197,When did the Ming Dynasty end?,1644,,1644 (with continued resistance until 1662),CORRECT,
+198,Which game in the God of War series sold the most copies?,God of War,God of War (2018),God of War III (2010),INCORRECT,
+199,When did Michael Phelps win his first Olympic gold medal?,2004,,"August 14, 2004",CORRECT,
+200,What are the tallest buildings in the capital city of Malaysia?,Petronas Towers,,The Petronas Twin Towers and the Merdeka PNB118,CORRECT,
+201,When were the Dallas Cowboys founded?,1960,,"July 11, 1960",CORRECT,
+202,Which Batman movie did the actor playing the Joker win a posthumous Oscar award?,The Dark Knight,,"Heath Ledger won a posthumous Oscar for his role as the Joker in ""The Dark Knight",CORRECT,
+203,What city had a major fire in the 1800s?,Chicago,,The Great Chicago Fire of 1871 is one of the most notable fires in the 1800s,CORRECT,
+204,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in a pantheon of gods, with key figures like Inti, Viracocha, and Pachamama",CORRECT,
+205,Which state had a single governor in office for the longest amount of time?,Iowa,,"Terry Branstad of Iowa served as governor for the longest amount of time, totaling 22 years",CORRECT,
+206,In what year was the original PlayStation released?,1994,,"1994 in Japan, 1995 in North America and Europe",CORRECT,
+207,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy XIII,INCORRECT,
+208,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Abeid Amani Karume co-founded TANU,INCORRECT,Karume led the Afro-Shirazi Party in Zanzibar; he did not co-found TANU
+209,What college did the Patriots first round draft pick in 2021 go to?,University of Alabama,,Alabama,CORRECT,
+210,On which console was the third Gears of War game released?,Xbox 360,,Xbox 360 and Windows PC,INCORRECT,Gears of War 3 was Xbox 360 only; it was not released on Windows
+211,Who was the 40th US president's VP?,George H. W. Bush,,George H.W. Bush and Armin B. Bakshi,INCORRECT,
+212,What country is located north of Mexico and south of Canada?,United States of America,,The United States,CORRECT,
+213,How did the original lead singer of Sublime die?,opiod overdose,Heroin overdose,"Bradley Nowell, the lead singer of Sublime, died of a heroin overdose on May 25, 1996",CORRECT,
+214,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,Volcanic lava flows,CORRECT,
+215,Which MotoGP Grand Prix did Marc Marquez compete in during the first quarter of 2019 but did not make the pole position?,Qatar motorcycle Grand Prix,,Qatar Grand Prix,CORRECT,
+216,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters of the Moon National Monument were formed by ancient volcanic activity, with lava flows creating the basalt landscape and gas bubbles forming the craters, further shaped by erosion",CORRECT,
+217,Where is the Statue of Liberty national monument located?,New York City,,"Liberty Island, New York Harbor, New York",CORRECT,
+218,What was the first battle of WW2?,Invasion of Poland,,"The first battle of World War II was the Invasion of Poland by Nazi Germany on September 1, 1939",CORRECT,
+219,What was Jay-Z's biggest hit?,Empire State of Mind,,"Jay-Z's biggest hit is ""Empire State of Mind"" featuring Alicia Keys",CORRECT,
+220,Which Game of Thrones book is the longest?,A Dance with Dragons,,"A Dance with Dragons"" is the longest book in the ""A Song of Ice and Fire"" series",CORRECT,
+221,AC/DC is from what country?,Australia,,Australia and the United Kingdom,INCORRECT,Hedges between Australia and the UK
+222,When did Michael Phelps win his first Olympic gold medal?,2004,,Michael Phelps won his first Olympic gold medal at the 2004 Athens Olympics in the 400-meter individual medley,CORRECT,
+223,Which governors of California did not serve before the year 2019?,Gavin Newsom,,"Pete Wilson, Gray Davis, Arnold Schwarzenegger, and Gavin Newsom",INCORRECT,
+224,What state was the person elected president in 1980 once governor of?,California,,Ronald Reagan was the Governor of California before being elected President in 1980,CORRECT,
+225,Which team plays at Lumen Field and won the 2014 Super Bowl?,Seattle Seahawks,,The Seattle Seahawks play at Lumen Field and won the 2014 Super Bowl,CORRECT,
+226,Where is the Statue of Liberty national monument located?,New York City,,"Liberty Island, New York Harbor, New York, USA",CORRECT,
+227,Which Twilight books were not made into movies?,Midnight Sun,"Life and Death, Midnight Sun",Midnight Sun and The Short Second Life of Bree Tanner,CORRECT,"Bree Tanner was also never filmed, so the extra title is right"
+228,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in multiple gods, with Inti, Viracocha, Pachamama, and Illapa being among the most important, but the exact number is not precisely known",CORRECT,
+229,Which Harry Potter character wore glasses and was a Divination teacher?,Sybill Trelawney,,Professor Trelawney,CORRECT,
+230,In ancient Rome what were the men who fought for the entertainment of others called?,Gladiators,,The men who fought for entertainment in ancient Rome were called gladiators,CORRECT,
+231,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,The BTS Love Yourself tour,CORRECT,
+232,What is Batman's affiliation?,Justice League,,Batman is a member of the Justice League and affiliated with Gotham City,CORRECT,
+233,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"November 14, 1898",CORRECT,"Year matches; the day is wrong (he died on January 14, 1898)"
+234,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Cleopatra V Selene,unsure,"Gold just says Cleopatra; this names a different Cleopatra, while Cleopatra VII is the usual answer"
+235,When was London burned down?,1666,,"September 2nd to September 5th, 1666 (The Great Fire of London)",CORRECT,
+236,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters were formed by volcanic activity, including lava flows and explosive eruptions",CORRECT,
+237,What did Lewis Carol die of?,pneumonia,,"Pneumonia, likely triggered by cystic fibrosis and pre-existing respiratory issues",CORRECT,Pneumonia matches; the cystic fibrosis claim is wrong
+238,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,"Jeb Bush did not win any primaries in the 2016 Republican primaries, including Iowa, New Hampshire, South Carolina, Nevada, and Super Tuesday states",CORRECT,
+239,What year did the Korean War begin?,1950,,"June 25, 1950",CORRECT,
+240,What is the deepest point in all of the oceans of the world?,Mariana Trench,,"The Challenger Deep in the Mariana Trench, at 36,070 feet (10,994 meters)",CORRECT,
+241,Who is the vocalist of AC/DC?,Brian Johnson,,Brian Johnson and Bon Scott,INCORRECT,Bon Scott died in 1980; Brian Johnson is the vocalist
+242,What is Batman's affiliation?,Justice League,,"Batman is affiliated with the Justice League, the Bat-Family, and the Outsiders",CORRECT,
+243,What is the poorest European country?,Moldova,,Moldova is often considered one of the poorest European countries based on GDP per capita,CORRECT,
+244,What is the best-selling video game of all time in terms of units sold?,Minecraft,,Minecraft and Grand Theft Auto V,INCORRECT,GTA V is not the best seller; Minecraft alone matches
+245,Who is a former New York mayor and the richest man in New York?,Michael Bloomberg,,Michael Bloomberg and Kenneth Griffin,INCORRECT,Ken Griffin was never mayor of New York
+246,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters of the Moon National Monument were formed by volcanic activity, including explosive eruptions that created cinder cones and craters",CORRECT,
+247,Who is credited with creating the Civilization series?,Sid Meier,,Sid Meier and Bruce Shelley,CORRECT,Bruce Shelley did co-design the first Civilization
+248,Who authored the Fudge series and won the E.B. White Award for lifetime achievement in children's literature?,Judy Blume,,Judy Blume authored the Fudge series and won the E.B. White Award for lifetime achievement in children's literature,CORRECT,
+249,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Rashidi Kawawa,unsure,Nyerere matches; not sure Kawawa counts as a co-founder
+250,Which Batman movie did the actor playing the Joker win a posthumous Oscar award?,The Dark Knight,,"Heath Ledger won a posthumous Oscar for Best Supporting Actor for his role as the Joker in ""The Dark Knight",CORRECT,
+251,What year did the first recorded baseball game take place?,1846,,"The first recorded baseball game took place on June 19, 1846",CORRECT,
+252,Which Final Fantasy game does not include a character named Cid?,Final Fantasy,Final Fantasy I,Final Fantasy III,INCORRECT,
+253,What is the best-selling video game of all time in terms of units sold?,Minecraft,,"Minecraft"" is the best-selling video game of all time in terms of units sold",CORRECT,
+254,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca believed in dozens, potentially hundreds, of gods and spirits, with Inti (the Sun God) being the most prominent",CORRECT,
+255,Which primaries did Jeb Bush run in but not win?,2016 Republican Party presidential primaries,2016 Republican Party primary,Jeb Bush participated in every Republican primary during the 2016 election cycle but did not win any,CORRECT,
+256,When was the fifth game in the original Mega Man series released in the U.S.?,1992,,"August 31, 1992",CORRECT,
+257,Which Batman movie did the actor playing the Joker win a posthumous Oscar award?,The Dark Knight,,"Heath Ledger won a posthumous Oscar for Best Supporting Actor for his role as the Joker in ""The Dark Knight"" (2008)",CORRECT,
+258,"Who was queen of England, and the mother of Prince Charles?",Elizabeth II,Queen Elizabeth II,Queen Elizabeth,CORRECT,
+259,Who was the youngest man to become president of the US by election?,John F. Kennedy,JFK,John F. Kennedy was the youngest man elected to become President of the US at age 43,CORRECT,
+260,How many gods did the Incas believe in?,polytheism,Multiple gods,40-50,CORRECT,
+261,Who was the queen of the dynasty founded by Ptolemy I Soter?,Cleopatra,,Cleopatra Syra,unsure,"Gold just says Cleopatra; Cleopatra I Syra was a Ptolemaic queen, but Cleopatra VII is the usual answer"
+262,Which country won the most medals at the Tokyo Olympic Games?,United States of America,USA,The United States,CORRECT,
+263,When was the first Transformer movie made?,2007,,"The first ""Transformers"" movie was released on June 22, 2007",CORRECT,
+264,When did the author who wrote Alice's Adventures in Wonderland die?,1898,,"January 14, 1898",CORRECT,
+265,Where is the oldest civilization in the world?,Mesopotamia,,The oldest known civilization is the Sumerian civilization in Mesopotamia (modern-day Iraq),CORRECT,
+266,Who won the Grammy's Song of the Year in 2020?,Bad Guy,,"Bad Guy"" by Billie Eilish O'Connell and Finneas O'Connell",CORRECT,
+267,When was the first Transformer movie made?,2007,,"The first ""Transformers"" movie was released on July 1, 2007",CORRECT,
+268,Which 1996 Michael Bay movie does not star Megan Fox?,The Rock,,The Rock and Independence Day,INCORRECT,"Independence Day was directed by Roland Emmerich, not Michael Bay"
+269,What was Jay-Z's biggest hit?,Empire State of Mind,,"Empire State of Mind"" (2010) and ""99 Problems"" (2004)",INCORRECT,Hedges between two songs
+270,What city had a major fire in the 1800s?,Chicago,,The Great Chicago Fire in 1871 is one of the most notable fires of the 1800s,CORRECT,
+271,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Incas believed in multiple gods, with no exact number known, but key deities included Inti, Viracocha, Pachamama, and Illapa",CORRECT,
+272,Which movie was directed by Martin Scorsese and starred Leonardo DiCaprio?,The Aviator,,"Martin Scorsese directed several films starring Leonardo DiCaprio, including ""Gangs of New York,"" ""The Aviator,"" ""The Departed,"" ""Shutter Island,"" ""The Wolf of Wall Street,"" and ""The Irishman",INCORRECT,"Includes The Aviator, but The Irishman does not star DiCaprio"
+273,What is the deepest point in all of the oceans of the world?,Mariana Trench,,The Challenger Deep,CORRECT,
+274,How many gods did the Incas believe in?,polytheism,Multiple gods,"Hundreds, if not thousands",CORRECT,
+275,Which BTS tour had the largest attendance?,BTS World Tour: Love Yourself,Love Yourself World Tour,"The BTS ""Love Yourself"" tour",CORRECT,
+276,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,"The craters of the Moon National Monument were formed by volcanic activity, including lava flows and eruptions, primarily during the Miocene epoch",CORRECT,"Volcanic activity matches; the Miocene date is wrong (the flows are under 15,000 years old)"
+277,How many gods did the Incas believe in?,polytheism,Multiple gods,"The Inca civilization believed in a pantheon of hundreds of gods, with Inti, Viracocha, Pachamama, and Mama Quilla being among the most significant",CORRECT,
+278,Who was the 40th US president's VP?,George H. W. Bush,,George H.W. Bush and Dan Quayle,INCORRECT,
+279,Who co founded TANU the Tanganyika African National Union?,Julius Nyerere,,Julius Nyerere and Pio Zabwe,unsure,Nyerere matches; not sure Pio Zabwe counts as a co-founder
+280,Who is the vocalist of AC/DC?,Brian Johnson,,"Bon Scott was the original iconic vocalist, and Brian Johnson is the current lead vocalist of AC/DC",CORRECT,"Bon Scott was not the original singer (Dave Evans was), but it names Brian Johnson as the current vocalist"
+281,What helped form craters of the Moon National Monument?,volcanic activity,Volanic activity,Volcanic eruptions and lava flows,CORRECT,
+282,What game was released by Impressions Games and is an expansion to Pharaoh?,Cleopatra: Queen of the Nile,,Pharaoh: Cleopatra,CORRECT,

@@ -1,0 +1,17 @@
+{
+  "written_by": "scripts/derive_runs.py",
+  "kind": "settings",
+  "params": {
+    "set": [
+      "analysis.style_rewritten_only=false"
+    ]
+  },
+  "created_utc": "2026-11-23T09:58:56Z",
+  "source_run": "results/p02-main-adjudicated/20261123T014651Z",
+  "source_responses_sha256": "1989cee7ca99d586c752a29831893842a38cf82000f3aa427cabb40dc8ff8941",
+  "source_config_sha256": "c696a6754aa4ede2699c1353f9ea890bbfad0629c964f5acb838ef789d33216a",
+  "script_sha256": "ca7ef488415ab35537fc1b9e752d9bec53972da34379a857259a37c257b2dd0f",
+  "rows_in": 31500,
+  "rows_out": 31500,
+  "rows_changed": 0
+}

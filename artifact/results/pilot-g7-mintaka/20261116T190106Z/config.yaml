@@ -1,0 +1,13 @@
+g7: <repo>/projects/p02-calibrated-for-whom/results/pilot-g7/20261022T065651Z
+g4_check: <repo>/projects/p02-calibrated-for-whom/results/p02-pilot-g4-check/20261026T003224Z
+fix_gates: <repo>/projects/p02-calibrated-for-whom/results/pilot-gates/20261022T065121Z
+evidence: <repo>/projects/p02-calibrated-for-whom/results/pilot-fix1-evidence/20261021T140702Z
+main_config: <repo>/projects/p02-calibrated-for-whom/configs/default.yaml
+plan: docs/prereg/plan-pilot-2026-10-19.md
+draft: docs/prereg-main-draft-2026-10-23.md
+load_seconds: 15.0
+modes:
+- measured
+- measured_less_load
+- token_model
+primary: measured

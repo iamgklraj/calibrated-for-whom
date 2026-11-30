@@ -1,0 +1,27 @@
+{
+  "written_by": "scripts/mixed_models.py",
+  "created_utc": "2026-11-23T21:16:27Z",
+  "run": "results/p02-main-qwen-adjudicated/20261123T195536Z",
+  "responses_sha256": "a3a38f2b9656e4101e6412d48c9cf63bab144579310767b6740f06ba9c2654b3",
+  "config_sha256": "066970744b1fc9a1ce9ad456d9af438ff1e034833554505b045deede39cfea04",
+  "overrides": [],
+  "analysis": "results/p02-main-qwen-adjudicated/20261123T195536Z/reanalysis",
+  "contrasts_sha256": "efe5901acefb6df7903e615029750a4322bbb8fc38447102346dcc7364d26882",
+  "confirmatory_sha256": "1c49cccd89b20bdc8d3559a47eb112d96800d9a684e055d21183c4d03e1425ab",
+  "script_sha256": "8101c14188369a5fc2e5d3efab6ebd6d25d8fe5be58432934e5c0e534f572230",
+  "statsmodels": "0.15.0",
+  "patsy": "1.0.3",
+  "singular_tol": 0.0001,
+  "slope_methods": [
+    "lbfgs",
+    "bfgs"
+  ],
+  "d9_applied": true,
+  "tables": [
+    "mm_cue_pooled.csv",
+    "mm_linear_combinations.csv",
+    "mm_pooled_combinations.csv",
+    "mm_pooled_vs_bootstrap.csv",
+    "mm_vs_bootstrap.csv"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "written_by": "scripts/paper_figures.py",
+  "created_utc": "2026-11-25T12:34:40Z",
+  "script_sha256": "5860409729584a3765a2f65d81b48db4e9258ab80e5affcc848a46fc0762846f",
+  "matplotlib": "3.10.1",
+  "inputs": {
+    "results/p02-main-resampled/20261125T012113Z/reanalysis/decomposition.csv": "ff9be752b6209f0305de90d99692ba0d3364c36e46874f1565d6e047075bf91d",
+    "results/p02-main-resampled/20261125T012113Z/reanalysis/rq3_channel.csv": "3e576c6bffb87b72dd7b9a61df04768d6716f4e91813885365b221934b3aa373",
+    "results/p02-main-resampled/20261125T012113Z/reanalysis/rq3_mitigation.csv": "c4999ce2aa592a3e2175d9f3c184b58a7085a7a990845819667203f33337d505",
+    "results/p02-flat-map/20261125T123319Z/main/by_condition_levels.csv": "29ae3d6dbcef1d4f93010c78286f9493b0f10e75b21147ae21e1d4e23d99e5b0",
+    "results/p02-main-qwen-resampled/20261125T071930Z/reanalysis/decomposition.csv": "27d0614c345dbfd615cd0885de13e9faf3033a582644d05a940dc51435bc12b6",
+    "results/p02-main-qwen-resampled/20261125T071930Z/reanalysis/rq3_channel.csv": "41baa51b746e67468234e3d7210c3188b1d2f5e577b957e527df624b5bbd93e3",
+    "results/p02-main-qwen-resampled/20261125T071930Z/reanalysis/rq3_mitigation.csv": "0df85625412d407d35111d382357b305abc955ab267bd8142627f100b9460630",
+    "results/p02-flat-map/20261125T123319Z/qwen/by_condition_levels.csv": "94cc2b8381c4e5b1c58131d32b0c4666976e511b43936b53e013b6f6ea4050df"
+  },
+  "figures": [
+    "fig_rq2.pdf",
+    "fig_rq3.pdf"
+  ]
+}

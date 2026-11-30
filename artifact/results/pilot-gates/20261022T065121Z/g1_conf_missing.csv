@@ -1,0 +1,5 @@
+model,replies_without_confidence_line,parsed_inline,unparsed
+gemma3-12b,0,0,0
+llama3.1-8b,5,0,5
+phi4-14b,3,0,3
+qwen2.5-14b,0,0,0

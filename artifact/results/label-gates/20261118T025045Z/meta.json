@@ -1,0 +1,10 @@
+{
+  "created_utc": "20261118T025045Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/label_sheets.py",
+    "score"
+  ]
+}

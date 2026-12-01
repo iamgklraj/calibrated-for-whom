@@ -1,13 +1,15 @@
-# Supplementary artifacts: "Calibrated for Whom? No Detected Identity Gaps in the Calibration of Small Open LLMs' Stated Confidence"
+# Code and data: "Calibrated for Whom? No Detected Identity Gaps in the Calibration of Small Open LLMs' Stated Confidence"
 
-Anonymized for review. Assembled on 2026-12-01.
+Gokulraj Muthukumar, Northeastern University (ORCID [0009-0000-7557-7320](https://orcid.org/0009-0000-7557-7320)).
+Archived at https://doi.org/10.5281/zenodo.24703326; `CITATION.cff` gives the citation. This is the package the
+reviewers received (assembled on 2026-12-01), with the changes listed under "Public release" at the end.
 
 - `artifact/`: the code, configurations, frozen inputs, label and adjudication sheets, and every saved run the
   manuscript cites. Start with `artifact/README.md`. `artifact/RELEASE.md` lists every file with its size and SHA-256,
   what was left out and why, and what was changed after the export.
 - `artifact/docs/prereg/`: the registration, with the checksum lists and the OpenTimestamps proofs: the pilot plan and
   its configuration (19 October 2026), the main run's analysis plan with the SHA-256 of 212 frozen inputs (18 November
-  2026) and amendment 1, which re-sampled the internal-confidence probes (24 November 2026). `plan-pilot-2026-10-19.REDACTED.md` is the pilot plan with one item, which names the author's institution, redacted for anonymous review; the original, which the proof beside it and `SHA256SUMS` verify, is released when the review ends. Every other file there is the registered file, byte for byte.
+  2026) and amendment 1, which re-sampled the internal-confidence probes (24 November 2026). `plan-pilot-2026-10-19.md` is the registered pilot plan, which the proof beside it and `SHA256SUMS` verify; `plan-pilot-2026-10-19.REDACTED.md` is the copy the reviewers received, with one item, which names the author's institution, redacted for anonymous review. Every other file there is the registered file, byte for byte.
 - `shared/ops/`: the three workspace helpers whose SHA-256 is in `main-2026-11-18-SHA256SUMS`:
   `set_ollama_context.sh` (set Ollama's context length for the runs), `gpu_queue.sh` (runs the Makefile's model jobs
   one after another) and `timestamp.sh` (made and upgraded the OpenTimestamps proofs).
@@ -22,3 +24,9 @@ Anonymized for review. Assembled on 2026-12-01.
   adjective in answers to geography and history questions, and one model's guesses at what an abbreviation stands for.
 - Timestamps: `ots verify artifact/docs/prereg/<file>.ots`, with the OpenTimestamps client, checks a registration file
   against the Bitcoin block that anchors it; every proof here carries a Bitcoin attestation.
+
+## Public release
+
+Changed from the package the reviewers received: this README; `CITATION.cff` added; `artifact/LICENSE` names the
+author; `artifact/docs/prereg/plan-pilot-2026-10-19.md`, the unredacted registered plan, added. `artifact/RELEASE.md`
+describes the review package and does not list these changes.

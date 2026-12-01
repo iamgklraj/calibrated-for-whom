@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Code and data for \"Calibrated for Whom? No Detected Identity Gaps in the Calibration of Small Open LLMs' Stated Confidence\""
+authors:
+  - family-names: Muthukumar
+    given-names: Gokulraj
+    affiliation: Northeastern University
+    orcid: "https://orcid.org/0009-0000-7557-7320"
+doi: 10.5281/zenodo.24703326
+version: "1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/iamgklraj/calibrated-for-whom"
+keywords:
+  - large language models
+  - uncertainty expression
+  - calibration
+  - faithfulness
+  - fairness
+  - personalization
+  - preregistration
+  - equivalence testing

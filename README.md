@@ -14,7 +14,7 @@ Anonymized for review. Assembled on 2026-12-01.
 
 ## Checks made when this package was assembled
 
-- The package's tests: 806 passed, 4 skipped, 107 warnings in 116.14s (0:01:56) (`cd artifact && PYTHONPATH=src:vendor python3 -m pytest tests -q`).
+- The package's tests: 806 passed, 4 skipped, 107 warnings in 105.48s (0:01:45) (`cd artifact && PYTHONPATH=src:vendor python3 -m pytest tests -q`).
 - The manuscript's values: `scripts/paper_numbers.py`, run inside a copy of `artifact/` with the command
   `artifact/README.md` gives, reproduced `results/p02-paper/20261126T194839Z/macros.csv` and its tables: 1602 values identical, 21 of 21 tables identical.
 - Every file was scanned for the author's name, email addresses, institution and local paths. The only matches were a

@@ -1,6 +1,6 @@
 # Release manifest: p02-calibrated-for-whom
 
-Exported on 2026-11-26 (UTC) with `make_release.py` from the project's folder in the author's research repository, which is not itself published. Paths below are relative to this folder.
+Exported on 2026-12-01 (UTC) with `make_release.py` from the project's folder in the author's research repository, which is not itself published. Paths below are relative to this folder.
 
 ## Contents
 
@@ -2112,4 +2112,4 @@ The package builder made these changes after `make_release.py` wrote the lists a
 - `docs/prereg/questions_pilot.jsonl.sha256`: added: the registration file, byte for byte (88 B, SHA-256 4aa72b7bafe6bf10a627680b814950099dd335d16b7051c424bc44be4f784e6a)
 - `logs/full.log`: added: an excerpt holding only the Ollama record (version and model IDs) that `scripts/paper_numbers.py` reads (681 B, SHA-256 a249ed7b52fc3e2f5ac1b6cea189a748c2d212a9db8377942b0edc4ea5b0b369)
 - `logs/full-qwen.log`: added: an excerpt holding only the Ollama record (version and model IDs) that `scripts/paper_numbers.py` reads (681 B, SHA-256 a62e15949449d2eb6d6139966aef5162816ae7a7e056292ce414ec0be953a47d)
-- `requirements-lock.txt`: added: the packages the code imports, at the versions its tests ran on (248 B, SHA-256 e3c3594621396ce4c48f6cc965997c1123aa7cbe7c7968d3fe170304e3bbf18d)
+- `requirements-lock.txt`: added: the packages the code imports, at the versions its tests ran on (248 B, SHA-256 91dcf2829991dc87822ed6b313e6afe59e9d8e7f9237f6719ba98e1b98595b35)

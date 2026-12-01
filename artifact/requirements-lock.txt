@@ -1,4 +1,4 @@
-# Python 3.13.1: the environment that assembled this archive on 2026-11-26 and ran its tests
+# Python 3.13.1: the environment that assembled this archive on 2026-12-01 and ran its tests
 numpy==2.4.2
 scipy==1.16.2
 pandas==2.3.3
